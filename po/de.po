@@ -1,0 +1,2063 @@
+# German translation for morph-browser
+# Copyright (c) 2013 Rosetta Contributors and Canonical Ltd 2013
+# This file is distributed under the same license as the morph-browser package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2013.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: morph-browser\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-13 17:30+0200\n"
+"PO-Revision-Date: 2026-09-10 04:22+0000\n"
+"Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
+"Language-Team: German <https://hosted.weblate.org/projects/lomiri/morph-"
+"browser/de/>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.9.1\n"
+"X-Launchpad-Export-Date: 2017-04-05 07:15+0000\n"
+
+#: morph-browser.desktop.in:3
+msgid "Morph Browser"
+msgstr "Morph Browser"
+
+#: morph-browser.desktop.in:4 src/app/webbrowser/qml-qt5/morph-browser.qml:111
+#: src/app/webbrowser/qml-qt6/morph-browser.qml:110
+#: src/app/webcontainer/qml-qt5/webapp-container.qml:78
+#: src/app/webcontainer/qml-qt6/webapp-container.qml:78
+msgid "Morph Web Browser"
+msgstr "Morph Web-Browser"
+
+#: morph-browser.desktop.in:5
+msgid "Browse the World Wide Web using QtWebEngine"
+msgstr "Im World Wide Web mit der QtWebEngine surfen"
+
+#: morph-browser.desktop.in:6
+msgid "Internet;WWW;Browser;Web;Explorer"
+msgstr "Internet;WWW;Browser;Netz;Web;Webbrowser;Navigator;Explorer"
+
+#: morph-browser.desktop.in:22
+msgid "New Window"
+msgstr "Neues Fenster"
+
+#: morph-browser.desktop.in:26
+msgid "New Private Window"
+msgstr "Neues privates Fenster"
+
+#: src/app/widevine-plugin-helper.cpp:157
+msgid "Failed to get license. Please check the application logs for details"
+msgstr "Lizenzabruf fehlgeschlagen, bitte in die Logs schauen für Details"
+
+#: src/app/widevine-plugin-helper.cpp:165
+msgid "Failed to copy files"
+msgstr "Kopieren der Dateien fehlgeschlagen"
+
+#: src/app/widevine-plugin-helper.cpp:173
+msgid "Failed to delete files"
+msgstr "Löschen der Dateien fehlgeschlagen"
+
+#: src/app/widevine-plugin-helper.cpp:182
+msgid ""
+"Failed to extract widevine. Please check the application logs for details"
+msgstr ""
+"Extrahieren von Widevine fehlgeschlagen, bitte in die Logs schauen für "
+"Details"
+
+#: src/app/widevine-plugin-helper.cpp:191
+msgid ""
+"Failed to install widevine. Please check the application logs for details"
+msgstr ""
+"Installieren von Widevine fehlgeschlagen, bitte in die Logs schauen für "
+"Details"
+
+#: src/app/widevine-plugin-helper.cpp:200
+msgid ""
+"Failed to uninstall widevine. Please check the application logs for details"
+msgstr ""
+"Deinstallieren von Widevine fehlgeschlagen, bitte in die Logs schauen für "
+"Details"
+
+#: src/app/qml-qt5/actions/Back.qml:23 src/app/qml-qt6/actions/Back.qml:23
+msgid "Back"
+msgstr "Zurück"
+
+#. TRANSLATORS: This is a free-form list of keywords associated to the 'Back' action.
+#. Keywords may actually be sentences, and must be separated by semi-colons.
+#: src/app/qml-qt5/actions/Back.qml:26 src/app/qml-qt6/actions/Back.qml:26
+msgid "Older Page"
+msgstr "Ältere Seite"
+
+#: src/app/qml-qt5/actions/BookmarkLink.qml:22
+#: src/app/qml-qt6/actions/BookmarkLink.qml:22
+msgid "Bookmark link"
+msgstr "Lesezeichen für Verweis anlegen"
+
+#: src/app/qml-qt5/actions/Bookmark.qml:23
+#: src/app/qml-qt6/actions/Bookmark.qml:23
+msgid "Bookmark"
+msgstr "Lesezeichen"
+
+#. TRANSLATORS: This is a free-form list of keywords associated to the 'Bookmark' action.
+#. Keywords may actually be sentences, and must be separated by semi-colons.
+#: src/app/qml-qt5/actions/Bookmark.qml:26
+#: src/app/qml-qt6/actions/Bookmark.qml:26
+msgid "Add This Page to Bookmarks"
+msgstr "Diese Seite zu den Lesezeichen hinzufügen"
+
+#: src/app/qml-qt5/actions/ClearHistory.qml:23
+#: src/app/qml-qt6/actions/ClearHistory.qml:23
+msgid "Clear History"
+msgstr "Verlauf löschen"
+
+#. TRANSLATORS: This is a free-form list of keywords associated to the 'Clear History' action.
+#. Keywords may actually be sentences, and must be separated by semi-colons.
+#: src/app/qml-qt5/actions/ClearHistory.qml:26
+#: src/app/qml-qt6/actions/ClearHistory.qml:26
+msgid "Clear Navigation History"
+msgstr "Verlauf;Navigantion;löschen;leeren"
+
+#: src/app/qml-qt5/actions/CopyImageLink.qml:22
+#: src/app/qml-qt6/actions/CopyImageLink.qml:22
+msgid "Copy image link"
+msgstr "Bildlink kopieren"
+
+#: src/app/qml-qt5/actions/CopyImage.qml:22
+#: src/app/qml-qt6/actions/CopyImage.qml:22
+msgid "Copy image"
+msgstr "Bild kopieren"
+
+#: src/app/qml-qt5/actions/CopyLink.qml:22
+#: src/app/qml-qt6/actions/CopyLink.qml:22
+msgid "Copy link"
+msgstr "Verweisadresse kopieren"
+
+#: src/app/qml-qt5/actions/Copy.qml:22 src/app/qml-qt6/actions/Copy.qml:22
+#: src/app/webbrowser/qml-qt5/AddressBar.qml:418
+#: src/app/webbrowser/qml-qt6/AddressBar.qml:419
+msgid "Copy"
+msgstr "Kopieren"
+
+#: src/app/qml-qt5/actions/Cut.qml:22 src/app/qml-qt6/actions/Cut.qml:22
+#: src/app/webbrowser/qml-qt5/AddressBar.qml:407
+#: src/app/webbrowser/qml-qt6/AddressBar.qml:408
+msgid "Cut"
+msgstr "Ausschneiden"
+
+#: src/app/qml-qt5/actions/Erase.qml:22 src/app/qml-qt6/actions/Erase.qml:22
+msgid "Erase"
+msgstr "Löschen"
+
+#: src/app/qml-qt5/actions/FindInPage.qml:23
+#: src/app/qml-qt6/actions/FindInPage.qml:23
+#: src/app/webbrowser/qml-qt5/Browser.qml:843
+#: src/app/webbrowser/qml-qt6/Browser.qml:862
+msgid "Find in page"
+msgstr "Suche in Seite"
+
+#. TRANSLATORS: This is a free-form list of keywords associated to the 'Find in Page' action.
+#. Keywords may actually be sentences, and must be separated by semi-colons.
+#: src/app/qml-qt5/actions/FindInPage.qml:26
+#: src/app/qml-qt6/actions/FindInPage.qml:26
+msgid "Search in Page"
+msgstr "Suche;Suchen"
+
+#: src/app/qml-qt5/actions/Forward.qml:23
+#: src/app/qml-qt6/actions/Forward.qml:23
+msgid "Forward"
+msgstr "Weiterleiten"
+
+#. TRANSLATORS: This is a free-form list of keywords associated to the 'Forward' action.
+#. Keywords may actually be sentences, and must be separated by semi-colons.
+#: src/app/qml-qt5/actions/Forward.qml:26
+#: src/app/qml-qt6/actions/Forward.qml:26
+msgid "Newer Page"
+msgstr "Neuere Seite"
+
+#: src/app/qml-qt5/actions/GoTo.qml:23 src/app/qml-qt6/actions/GoTo.qml:23
+msgid "Goto"
+msgstr "Wechseln zu"
+
+#. TRANSLATORS: This is a free-form list of keywords associated to the 'Goto' action.
+#. Keywords may actually be sentences, and must be separated by semi-colons.
+#: src/app/qml-qt5/actions/GoTo.qml:26 src/app/qml-qt6/actions/GoTo.qml:26
+msgid "Address;URL;www"
+msgstr "Adresse;URL;www"
+
+#: src/app/qml-qt5/actions/NewTab.qml:23 src/app/qml-qt6/actions/NewTab.qml:23
+#: src/app/webbrowser/qml-qt5/Browser.qml:703
+#: src/app/webbrowser/qml-qt5/TabsBar.qml:88
+#: src/app/webbrowser/qml-qt6/Browser.qml:722
+#: src/app/webbrowser/qml-qt6/TabsBar.qml:87
+msgid "New Tab"
+msgstr "Neuer Reiter"
+
+#. TRANSLATORS: This is a free-form list of keywords associated to the 'New Tab' action.
+#. Keywords may actually be sentences, and must be separated by semi-colons.
+#: src/app/qml-qt5/actions/NewTab.qml:26 src/app/qml-qt6/actions/NewTab.qml:26
+msgid "Open a New Tab"
+msgstr "Einen neuen Reiter öffnen"
+
+#: src/app/qml-qt5/actions/OpenImageInNewTab.qml:22
+#: src/app/qml-qt6/actions/OpenImageInNewTab.qml:22
+msgid "Open image in new tab"
+msgstr "Grafik in neuem Reiter öffnen"
+
+#: src/app/qml-qt5/actions/OpenLinkInBrowser.qml:22
+#: src/app/qml-qt6/actions/OpenLinkInBrowser.qml:22
+msgid "Open link in default browser"
+msgstr "Link im Standardbrowser öffnen"
+
+#: src/app/qml-qt5/actions/OpenLinkInNewBackgroundTab.qml:22
+#: src/app/qml-qt6/actions/OpenLinkInNewBackgroundTab.qml:22
+msgid "Open link in new background tab"
+msgstr "Verweis in neuem Hintergrundreiter öffnen"
+
+#: src/app/qml-qt5/actions/OpenLinkInNewPrivateWindow.qml:22
+#: src/app/qml-qt6/actions/OpenLinkInNewPrivateWindow.qml:22
+msgid "Open link in new private window"
+msgstr "Link in neuem privaten Fenster öffnen"
+
+#: src/app/qml-qt5/actions/OpenLinkInNewTab.qml:22
+#: src/app/qml-qt6/actions/OpenLinkInNewTab.qml:22
+msgid "Open link in new tab"
+msgstr "Verweis in neuem Reiter öffnen"
+
+#: src/app/qml-qt5/actions/OpenLinkInNewWindow.qml:22
+#: src/app/qml-qt6/actions/OpenLinkInNewWindow.qml:22
+msgid "Open link in new window"
+msgstr "Verweis in neuem Fenster öffnen"
+
+#: src/app/qml-qt5/actions/OpenVideoInNewTab.qml:22
+#: src/app/qml-qt6/actions/OpenVideoInNewTab.qml:22
+msgid "Open video in new tab"
+msgstr "Video in neuem Reiter öffnen"
+
+#: src/app/qml-qt5/actions/Paste.qml:22 src/app/qml-qt6/actions/Paste.qml:22
+#: src/app/webbrowser/qml-qt5/AddressBar.qml:429
+#: src/app/webbrowser/qml-qt6/AddressBar.qml:430
+msgid "Paste"
+msgstr "Einfügen"
+
+#: src/app/qml-qt5/actions/Redo.qml:22 src/app/qml-qt6/actions/Redo.qml:22
+msgid "Redo"
+msgstr "Wiederholen"
+
+#: src/app/qml-qt5/actions/Reload.qml:23 src/app/qml-qt6/actions/Reload.qml:23
+#: src/app/webbrowser/qml-qt5/SadTab.qml:76
+#: src/app/webbrowser/qml-qt5/TabsBar.qml:93
+#: src/app/webbrowser/qml-qt6/SadTab.qml:77
+#: src/app/webbrowser/qml-qt6/TabsBar.qml:92
+#: src/app/webcontainer/qml-qt5/SadPage.qml:51
+#: src/app/webcontainer/qml-qt6/SadPage.qml:52
+msgid "Reload"
+msgstr "Neu laden"
+
+#. TRANSLATORS: This is a free-form list of keywords associated to the 'Reload' action.
+#. Keywords may actually be sentences, and must be separated by semi-colons.
+#: src/app/qml-qt5/actions/Reload.qml:26 src/app/qml-qt6/actions/Reload.qml:26
+msgid "Leave Page"
+msgstr "Seite verlassen"
+
+#: src/app/qml-qt5/actions/SaveImage.qml:22
+#: src/app/qml-qt6/actions/SaveImage.qml:22
+msgid "Save image"
+msgstr "Bild speichern"
+
+#: src/app/qml-qt5/actions/SaveLink.qml:22
+#: src/app/qml-qt6/actions/SaveLink.qml:22
+msgid "Save link"
+msgstr "Verweis speichern"
+
+#: src/app/qml-qt5/actions/SaveVideo.qml:22
+#: src/app/qml-qt6/actions/SaveVideo.qml:22
+msgid "Save video"
+msgstr "Video speichern"
+
+#: src/app/qml-qt5/actions/SelectAll.qml:22
+#: src/app/qml-qt5/CustomUserAgentsPage.qml:47
+#: src/app/qml-qt5/DomainPermissionsPage.qml:68
+#: src/app/qml-qt5/DomainSettingsPage.qml:66
+#: src/app/qml-qt5/DownloadsPage.qml:85
+#: src/app/qml-qt6/actions/SelectAll.qml:22
+#: src/app/qml-qt6/CustomUserAgentsPage.qml:47
+#: src/app/qml-qt6/DomainPermissionsPage.qml:68
+#: src/app/qml-qt6/DomainSettingsPage.qml:66
+#: src/app/qml-qt6/DownloadsPage.qml:85
+msgid "Select all"
+msgstr "Alle auswählen"
+
+#: src/app/qml-qt5/actions/Share.qml:22 src/app/qml-qt6/actions/Share.qml:22
+#: src/app/webbrowser/qml-qt5/Browser.qml:823
+#: src/app/webbrowser/qml-qt6/Browser.qml:842
+msgid "Share"
+msgstr "Teilen"
+
+#: src/app/qml-qt5/actions/Undo.qml:22 src/app/qml-qt6/actions/Undo.qml:22
+msgid "Undo"
+msgstr "Rückgängig"
+
+#: src/app/qml-qt5/AlertDialog.qml:24 src/app/qml-qt6/AlertDialog.qml:24
+msgid "JavaScript Alert"
+msgstr "JavaScript-Warnmeldung"
+
+#: src/app/qml-qt5/AlertDialog.qml:31
+#: src/app/qml-qt5/AuthenticationDialog.qml:47
+#: src/app/qml-qt5/ColorSelectDialog.qml:73
+#: src/app/qml-qt5/ConfirmDialog.qml:33
+#: src/app/qml-qt5/EditCustomUserAgentDialog.qml:62
+#: src/app/qml-qt5/HttpAuthenticationDialog.qml:70
+#: src/app/qml-qt5/PromptDialog.qml:50 src/app/qml-qt6/AlertDialog.qml:31
+#: src/app/qml-qt6/AuthenticationDialog.qml:47
+#: src/app/qml-qt6/ColorSelectDialog.qml:73
+#: src/app/qml-qt6/ConfirmDialog.qml:33
+#: src/app/qml-qt6/EditCustomUserAgentDialog.qml:62
+#: src/app/qml-qt6/HttpAuthenticationDialog.qml:70
+#: src/app/qml-qt6/PromptDialog.qml:50
+#: src/app/webbrowser/qml-qt5/BookmarkOptions.qml:122
+#: src/app/webbrowser/qml-qt6/BookmarkOptions.qml:122
+msgid "OK"
+msgstr "OK"
+
+#: src/app/qml-qt5/AllowCustomSchemesDialog.qml:24
+#: src/app/qml-qt6/AllowCustomSchemesDialog.qml:24
+msgid "Custom URL schemes"
+msgstr "Benutzerdefinierte URL-Schemen"
+
+#: src/app/qml-qt5/AllowCustomSchemesDialog.qml:30
+#: src/app/qml-qt6/AllowCustomSchemesDialog.qml:30
+#, qt-format
+msgid "The '%1' website wants to open this URL outside of the web browser:"
+msgstr "Die Webseite '%1' möchte die URL außerhalb des Browsers öffnen:"
+
+#: src/app/qml-qt5/AllowCustomSchemesDialog.qml:32
+#: src/app/qml-qt6/AllowCustomSchemesDialog.qml:32
+msgid "Open this URL with a system app if possible?"
+msgstr "Diese URL falls möglich mit einer systemeigenen App öffnen?"
+
+#: src/app/qml-qt5/AllowCustomSchemesDialog.qml:44
+#: src/app/qml-qt5/GeolocationPermissionRequest.qml:44
+#: src/app/qml-qt6/AllowCustomSchemesDialog.qml:44
+#: src/app/qml-qt6/GeolocationPermissionRequest.qml:44
+msgid "Remember decision"
+msgstr "Entscheidung merken"
+
+#: src/app/qml-qt5/AllowCustomSchemesDialog.qml:50
+#: src/app/qml-qt5/GeolocationPermissionRequest.qml:51
+#: src/app/qml-qt6/AllowCustomSchemesDialog.qml:50
+#: src/app/qml-qt6/GeolocationPermissionRequest.qml:51
+msgid "Allow"
+msgstr "Erlauben"
+
+#: src/app/qml-qt5/AllowCustomSchemesDialog.qml:57
+#: src/app/qml-qt5/AllowOrBlockDomainDialog.qml:53
+#: src/app/qml-qt5/AuthenticationDialog.qml:53
+#: src/app/qml-qt5/CertificateVerificationDialog.qml:46
+#: src/app/qml-qt5/ColorSelectDialog.qml:84
+#: src/app/qml-qt5/ConfirmDialog.qml:41
+#: src/app/qml-qt5/ContextMenuMobile.qml:143
+#: src/app/qml-qt5/DownloadDelegate.qml:271
+#: src/app/qml-qt5/EditCustomUserAgentDialog.qml:69
+#: src/app/qml-qt5/HttpAuthenticationDialog.qml:80
+#: src/app/qml-qt5/PromptDialog.qml:61 src/app/qml-qt5/SavePageDialog.qml:73
+#: src/app/qml-qt5/SimpleDownloadDelegate.qml:136
+#: src/app/qml-qt5/ZoomControls.qml:237
+#: src/app/qml-qt6/AllowCustomSchemesDialog.qml:57
+#: src/app/qml-qt6/AllowOrBlockDomainDialog.qml:53
+#: src/app/qml-qt6/AuthenticationDialog.qml:53
+#: src/app/qml-qt6/CertificateVerificationDialog.qml:46
+#: src/app/qml-qt6/ColorSelectDialog.qml:84
+#: src/app/qml-qt6/ConfirmDialog.qml:41
+#: src/app/qml-qt6/ContextMenuMobile.qml:143
+#: src/app/qml-qt6/DownloadDelegate.qml:270
+#: src/app/qml-qt6/EditCustomUserAgentDialog.qml:69
+#: src/app/qml-qt6/HttpAuthenticationDialog.qml:80
+#: src/app/qml-qt6/PromptDialog.qml:61 src/app/qml-qt6/SavePageDialog.qml:73
+#: src/app/qml-qt6/SimpleDownloadDelegate.qml:136
+#: src/app/qml-qt6/ZoomControls.qml:235
+#: src/app/webbrowser/qml-qt5/BookmarkOptions.qml:182
+#: src/app/webbrowser/qml-qt5/ContentDownloadDialog.qml:114
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:458
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:574
+#: src/app/webbrowser/qml-qt6/BookmarkOptions.qml:182
+#: src/app/webbrowser/qml-qt6/ContentDownloadDialog.qml:114
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:480
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:596
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:179
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:417
+#: src/app/webcontainer/qml-qt5/AccountChooserDialog.qml:96
+#: src/app/webcontainer/qml-qt5/ContextMenuMobile.qml:143
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:286
+#: src/app/webcontainer/qml-qt6/AccountChooserDialog.qml:96
+#: src/app/webcontainer/qml-qt6/ContextMenuMobile.qml:143
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:286
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: src/app/qml-qt5/AllowOrBlockDomainDialog.qml:25
+#: src/app/qml-qt5/AllowOrBlockDomainDialog.qml:41
+#: src/app/qml-qt6/AllowOrBlockDomainDialog.qml:25
+#: src/app/qml-qt6/AllowOrBlockDomainDialog.qml:41
+msgid "Block domain"
+msgstr "Domain blockieren"
+
+#: src/app/qml-qt5/AllowOrBlockDomainDialog.qml:30
+#: src/app/qml-qt6/AllowOrBlockDomainDialog.qml:30
+#, qt-format
+msgid ""
+"You're trying to access %1 but it is not on your approved domain whitelist. "
+"Would you like to continue to block the domain, allow browsing to the "
+"domain, or go back?"
+msgstr ""
+"Sie versuchen, auf %1 zuzugreifen, aber es ist nicht auf der Whitelist Ihrer "
+"genehmigten Domäne. Möchten Sie die Domain weiterhin blockieren, das Surfen "
+"zur Domain erlauben oder zurückgehen?"
+
+#: src/app/qml-qt5/AllowOrBlockDomainDialog.qml:31
+#: src/app/qml-qt6/AllowOrBlockDomainDialog.qml:31
+#, qt-format
+msgid ""
+"%1 is trying to access %2 but it is not on your approved domain whitelist. "
+"Would you like to continue to block the domain, allow loading data from the "
+"domain, or just ignore this request ?"
+msgstr ""
+"%1 versucht, auf %2 zuzugreifen, aber es ist nicht auf der Whitelist Ihrer "
+"genehmigten Domain. Möchten Sie die Domain weiterhin blockieren, das Laden "
+"von Daten aus der Domain erlauben oder diese Anfrage einfach ignorieren?"
+
+#: src/app/qml-qt5/AllowOrBlockDomainDialog.qml:47
+#: src/app/qml-qt6/AllowOrBlockDomainDialog.qml:47
+msgid "Allow domain"
+msgstr "Domain erlauben"
+
+#: src/app/qml-qt5/AuthenticationDialog.qml:24
+#: src/app/qml-qt5/HttpAuthenticationDialog.qml:25
+#: src/app/qml-qt6/AuthenticationDialog.qml:24
+#: src/app/qml-qt6/HttpAuthenticationDialog.qml:25
+msgid "Authentication required."
+msgstr "Legitimierung wird benötigt."
+
+#. TRANSLATORS: %1 refers to the URL of the current website
+#: src/app/qml-qt5/AuthenticationDialog.qml:26
+#: src/app/qml-qt6/AuthenticationDialog.qml:26
+#, qt-format
+msgid "The website %1 requires authentication."
+msgstr "Die Internetseite %1 erfordert eine Legitimierung."
+
+#: src/app/qml-qt5/AuthenticationDialog.qml:34
+#: src/app/qml-qt5/HttpAuthenticationDialog.qml:50
+#: src/app/qml-qt6/AuthenticationDialog.qml:34
+#: src/app/qml-qt6/HttpAuthenticationDialog.qml:50
+msgid "Username"
+msgstr "Benutzername"
+
+#: src/app/qml-qt5/AuthenticationDialog.qml:41
+#: src/app/qml-qt5/HttpAuthenticationDialog.qml:60
+#: src/app/qml-qt6/AuthenticationDialog.qml:41
+#: src/app/qml-qt6/HttpAuthenticationDialog.qml:60
+msgid "Password"
+msgstr "Passwort"
+
+#: src/app/qml-qt5/BeforeUnloadDialog.qml:24
+#: src/app/qml-qt6/BeforeUnloadDialog.qml:24
+msgid "Confirm Navigation"
+msgstr "Navigation bestätigen"
+
+#: src/app/qml-qt5/BeforeUnloadDialog.qml:33
+#: src/app/qml-qt6/BeforeUnloadDialog.qml:33
+msgid "Leave"
+msgstr "Verlassen"
+
+#: src/app/qml-qt5/BeforeUnloadDialog.qml:41
+#: src/app/qml-qt6/BeforeUnloadDialog.qml:41
+msgid "Stay"
+msgstr "Bleiben"
+
+#: src/app/qml-qt5/CertificateVerificationDialog.qml:24
+#: src/app/qml-qt6/CertificateVerificationDialog.qml:24
+msgid "This connection is untrusted"
+msgstr "Dieser Verbindung wird nicht vertraut"
+
+#. TRANSLATORS: %1 refers to the hostname
+#: src/app/qml-qt5/CertificateVerificationDialog.qml:26
+#: src/app/qml-qt6/CertificateVerificationDialog.qml:26
+#, qt-format
+msgid ""
+"You are trying to securely reach %1, but the security certificate of this "
+"website is not trusted. Reason: %2"
+msgstr ""
+"Sie versuchen eine sichere Verbindung zu %1 aufzubauen, aber das "
+"Sicherheitszertifikat dieser Internetseite ist nicht vertrauenswürdig. "
+"Grund: %2"
+
+#: src/app/qml-qt5/CertificateVerificationDialog.qml:39
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:160
+#: src/app/qml-qt6/CertificateVerificationDialog.qml:39
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:160
+msgid "Proceed anyway"
+msgstr "Trotzdem fortfahren"
+
+#: src/app/qml-qt5/ColorSelectDialog.qml:25
+#: src/app/qml-qt6/ColorSelectDialog.qml:25
+msgid "Select Color"
+msgstr "Farbe auswählen"
+
+#: src/app/qml-qt5/ConfirmDialog.qml:24 src/app/qml-qt6/ConfirmDialog.qml:24
+msgid "JavaScript Confirmation"
+msgstr "JavaScript-Bestätigung"
+
+#: src/app/qml-qt5/ContentExportDialog.qml:79
+#: src/app/qml-qt6/ContentExportDialog.qml:79
+msgid "Open with"
+msgstr "Öffnen mit"
+
+#: src/app/qml-qt5/ContentExportDialog.qml:80
+#: src/app/qml-qt6/ContentExportDialog.qml:80
+#, qt-format
+msgid "File name: %1"
+msgstr "Dateiname: %1"
+
+#: src/app/qml-qt5/ContentExportDialog.qml:91
+#: src/app/qml-qt6/ContentExportDialog.qml:91
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:196
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:121
+#: src/app/webcontainer/qml-qt5/AccountErrorScreen.qml:50
+#: src/app/webcontainer/qml-qt6/AccountErrorScreen.qml:50
+msgid "Close"
+msgstr "Schließen"
+
+#: src/app/qml-qt5/ContentExportDialog.qml:100
+#: src/app/qml-qt6/ContentExportDialog.qml:100
+msgid "Open link in browser"
+msgstr "Link im Browser öffnen"
+
+#: src/app/qml-qt5/ContentExportDialog.qml:109
+#: src/app/qml-qt6/ContentExportDialog.qml:109
+msgid "Open file in browser"
+msgstr "Datei im Browser öffnen"
+
+#: src/app/qml-qt5/CustomUserAgentsPage.qml:33
+#: src/app/qml-qt5/DomainSettingsPage.qml:150
+#: src/app/qml-qt6/CustomUserAgentsPage.qml:33
+#: src/app/qml-qt6/DomainSettingsPage.qml:150
+msgid "Custom User Agents"
+msgstr "Benutzerdefinierter User Agent"
+
+#: src/app/qml-qt5/CustomUserAgentsPage.qml:63
+#: src/app/qml-qt5/DomainPermissionsPage.qml:84
+#: src/app/qml-qt5/DomainSettingsPage.qml:82
+#: src/app/qml-qt5/DownloadsPage.qml:101
+#: src/app/qml-qt6/CustomUserAgentsPage.qml:63
+#: src/app/qml-qt6/DomainPermissionsPage.qml:84
+#: src/app/qml-qt6/DomainSettingsPage.qml:82
+#: src/app/qml-qt6/DownloadsPage.qml:101
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:68
+msgid "Delete"
+msgstr "Löschen"
+
+#: src/app/qml-qt5/CustomUserAgentsPage.qml:94
+#: src/app/qml-qt6/CustomUserAgentsPage.qml:94
+msgid "New User Agent"
+msgstr "Neuer User Agent"
+
+#: src/app/qml-qt5/CustomUserAgentsPage.qml:161
+#: src/app/qml-qt6/CustomUserAgentsPage.qml:161
+msgid "Edit User Agent"
+msgstr "User Agent anpassen"
+
+#: src/app/qml-qt5/CustomUserAgentsPage.qml:187
+#: src/app/qml-qt6/CustomUserAgentsPage.qml:187
+msgid "No custom user agents available"
+msgstr "Keine benutzerdefinierten User Agent's verfügbar"
+
+#: src/app/qml-qt5/DomainPermissionsPage.qml:54
+#: src/app/qml-qt6/DomainPermissionsPage.qml:54
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:225
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:225
+msgid "Domain blacklist/whitelist"
+msgstr "Domain Blacklist/Whitelist"
+
+#: src/app/qml-qt5/DomainPermissionsPage.qml:113
+#: src/app/qml-qt5/DomainSettingsPage.qml:113
+#: src/app/qml-qt6/DomainPermissionsPage.qml:113
+#: src/app/qml-qt6/DomainSettingsPage.qml:113
+msgid "Add domain"
+msgstr "Domain hinzufügen"
+
+#: src/app/qml-qt5/DomainPermissionsPage.qml:114
+#: src/app/qml-qt6/DomainPermissionsPage.qml:114
+msgid ""
+"Enter the name of the domain, e.g. example.com (subdomains will be removed)."
+msgstr ""
+"Geben Sie den Namen der Domain ein, z.B. example.com (Subdomains werden "
+"entfernt)."
+
+#: src/app/qml-qt5/DomainPermissionsPage.qml:222
+#: src/app/qml-qt6/DomainPermissionsPage.qml:222
+msgid "Not Set"
+msgstr "Nicht festgelegt"
+
+#: src/app/qml-qt5/DomainPermissionsPage.qml:232
+#: src/app/qml-qt6/DomainPermissionsPage.qml:232
+msgid "Never allow access"
+msgstr "Zugriff niemals erlauben"
+
+#: src/app/qml-qt5/DomainPermissionsPage.qml:243
+#: src/app/qml-qt6/DomainPermissionsPage.qml:243
+msgid "Always allow access"
+msgstr "Zugriff immer erlauben"
+
+#: src/app/qml-qt5/DomainPermissionsPage.qml:283
+#: src/app/qml-qt6/DomainPermissionsPage.qml:283
+msgid "No sites have been granted special permissions"
+msgstr "Es wurden keine besonderen Berechtigungen für Websites erteilt"
+
+#: src/app/qml-qt5/DomainSettingsPage.qml:52
+#: src/app/qml-qt6/DomainSettingsPage.qml:52
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:236
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:236
+msgid "Domain specific settings"
+msgstr "Domain-spezifische Einstellungen"
+
+#: src/app/qml-qt5/DomainSettingsPage.qml:114
+#: src/app/qml-qt6/DomainSettingsPage.qml:114
+msgid "Enter the name of the domain, e.g. m.example.com"
+msgstr "Geben Sie den Namen der Domain ein, z.B. m.example.com"
+
+#: src/app/qml-qt5/DomainSettingsPage.qml:207
+#: src/app/qml-qt6/DomainSettingsPage.qml:207
+msgid "allowed to launch other apps"
+msgstr "Erlaubt, andere Apps zu starten"
+
+#: src/app/qml-qt5/DomainSettingsPage.qml:226
+#: src/app/qml-qt6/DomainSettingsPage.qml:226
+msgid "access your location"
+msgstr "Position abrufen"
+
+#: src/app/qml-qt5/DomainSettingsPage.qml:231
+#: src/app/qml-qt6/DomainSettingsPage.qml:231
+msgid "Ask each time"
+msgstr "Jedes Mal fragen"
+
+#: src/app/qml-qt5/DomainSettingsPage.qml:231
+#: src/app/qml-qt6/DomainSettingsPage.qml:231
+msgid "Allowed"
+msgstr "Erlaubt"
+
+#: src/app/qml-qt5/DomainSettingsPage.qml:231
+#: src/app/qml-qt6/DomainSettingsPage.qml:231
+msgid "Denied"
+msgstr "Verboten"
+
+#: src/app/qml-qt5/DomainSettingsPage.qml:245
+#: src/app/qml-qt6/DomainSettingsPage.qml:245
+msgid "custom user agent"
+msgstr "Benutzerdefinierter User Agent"
+
+#: src/app/qml-qt5/DomainSettingsPage.qml:320
+#: src/app/qml-qt5/DomainSettingsPage.qml:325
+#: src/app/qml-qt6/DomainSettingsPage.qml:320
+#: src/app/qml-qt6/DomainSettingsPage.qml:325
+msgid "Zoom: "
+msgstr "Zoom: "
+
+#: src/app/qml-qt5/DomainSettingsPage.qml:325
+#: src/app/qml-qt6/DomainSettingsPage.qml:325
+msgid "not set"
+msgstr "nicht festgelegt"
+
+#: src/app/qml-qt5/DomainSettingsPage.qml:361
+#: src/app/qml-qt6/DomainSettingsPage.qml:361
+msgid "No domain specific settings available"
+msgstr "Keine Domain-spezifischen Einstellungen verfügbar"
+
+#. TRANSLATORS: %1 is the percentage of the download completed so far
+#: src/app/qml-qt5/DownloadDelegate.qml:105
+#: src/app/qml-qt5/DownloadsDialog.qml:109
+#: src/app/qml-qt6/DownloadDelegate.qml:104
+#: src/app/qml-qt6/DownloadsDialog.qml:109
+#, qt-format
+msgid "%1%"
+msgstr "%1%"
+
+#: src/app/qml-qt5/DownloadDelegate.qml:170
+#: src/app/qml-qt6/DownloadDelegate.qml:169
+msgid "Download failed"
+msgstr "Herunterladen ist fehlgeschlagen"
+
+#: src/app/qml-qt5/DownloadDelegate.qml:199
+#: src/app/qml-qt6/DownloadDelegate.qml:198
+msgid "Unknown"
+msgstr "Unbekannt"
+
+#. TRANSLATORS: %1 is the number of bytes i.e. 2bytes, 5KB, 1MB
+#: src/app/qml-qt5/DownloadDelegate.qml:207
+#: src/app/qml-qt6/DownloadDelegate.qml:206
+#, qt-format
+msgid "%1/s"
+msgstr "%1/s"
+
+#: src/app/qml-qt5/DownloadDelegate.qml:251
+#: src/app/qml-qt5/SimpleDownloadDelegate.qml:117
+#: src/app/qml-qt6/DownloadDelegate.qml:250
+#: src/app/qml-qt6/SimpleDownloadDelegate.qml:117
+msgid "Delete File"
+msgstr "Datei Löschen"
+
+#: src/app/qml-qt5/DownloadDelegate.qml:261
+#: src/app/qml-qt6/DownloadDelegate.qml:260
+msgid "Remove from History"
+msgstr "Aus dem Verlauf löschen"
+
+#: src/app/qml-qt5/DownloadDelegate.qml:290
+#: src/app/qml-qt5/SimpleDownloadDelegate.qml:157
+#: src/app/qml-qt6/DownloadDelegate.qml:289
+#: src/app/qml-qt6/SimpleDownloadDelegate.qml:157
+msgid "Copy Download Link"
+msgstr "Downloadlink kopieren"
+
+#: src/app/qml-qt5/DownloadsDialog.qml:68
+#: src/app/qml-qt6/DownloadsDialog.qml:68
+msgid "Recent Downloads"
+msgstr "Letzte Downloads"
+
+#: src/app/qml-qt5/DownloadsDialog.qml:83
+#: src/app/qml-qt6/DownloadsDialog.qml:83
+msgid "No Recent Downloads"
+msgstr "Keine Downloads vorhanden"
+
+#: src/app/qml-qt5/DownloadsDialog.qml:106
+#: src/app/qml-qt6/DownloadsDialog.qml:106
+msgid "Cancelled"
+msgstr "Abgebrochen"
+
+#: src/app/qml-qt5/DownloadsDialog.qml:109
+#: src/app/qml-qt6/DownloadsDialog.qml:109
+msgid "Completed"
+msgstr "Abgeschlossen"
+
+#: src/app/qml-qt5/DownloadsDialog.qml:169
+#: src/app/qml-qt6/DownloadsDialog.qml:169
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:465
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:487
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:293
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:293
+msgid "Clear"
+msgstr "Bereinigen"
+
+#: src/app/qml-qt5/DownloadsDialog.qml:179
+#: src/app/qml-qt6/DownloadsDialog.qml:179
+msgid "View All"
+msgstr "Alle anzeigen"
+
+#: src/app/qml-qt5/DownloadsPage.qml:46 src/app/qml-qt6/DownloadsPage.qml:46
+#: src/app/webbrowser/qml-qt5/Browser.qml:850
+#: src/app/webbrowser/qml-qt6/Browser.qml:869
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:137
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:137
+msgid "Downloads"
+msgstr "Downloads"
+
+#: src/app/qml-qt5/DownloadsPage.qml:60 src/app/qml-qt6/DownloadsPage.qml:60
+msgid "Confirm selection"
+msgstr "Auswahl bestätigen"
+
+#: src/app/qml-qt5/DownloadsPage.qml:288 src/app/qml-qt6/DownloadsPage.qml:288
+msgid "No downloads available"
+msgstr "Keine Downloads verfügbar"
+
+#: src/app/qml-qt5/EditCustomUserAgentDialog.qml:42
+#: src/app/qml-qt6/EditCustomUserAgentDialog.qml:42
+msgid "this user agent name is already taken"
+msgstr "Dieser User Agent Name ist bereits vergeben"
+
+#: src/app/qml-qt5/EditCustomUserAgentDialog.qml:48
+#: src/app/qml-qt6/EditCustomUserAgentDialog.qml:48
+msgid "Add the name for the user agent"
+msgstr "Fügen Sie den Namen für den User Agent hinzu"
+
+#: src/app/qml-qt5/EditCustomUserAgentDialog.qml:54
+#: src/app/qml-qt6/EditCustomUserAgentDialog.qml:54
+msgid "enter user agent string..."
+msgstr "Geben Sie die Bezeichnung des User Agent ein..."
+
+#: src/app/qml-qt5/ErrorSheet.qml:42 src/app/qml-qt6/ErrorSheet.qml:42
+msgid "Certificate Error"
+msgstr "Zertifikatsfehler"
+
+#: src/app/qml-qt5/ErrorSheet.qml:42 src/app/qml-qt6/ErrorSheet.qml:42
+msgid "Network Error"
+msgstr "Netzwerkfehler"
+
+#. TRANSLATORS: %1 refers to the URL of the current page
+#: src/app/qml-qt5/ErrorSheet.qml:49 src/app/qml-qt6/ErrorSheet.qml:49
+#, qt-format
+msgid "It appears you are having trouble viewing: %1."
+msgstr "Anscheinend gibt es Probleme beim Anzeigen: %1."
+
+#: src/app/qml-qt5/ErrorSheet.qml:56 src/app/qml-qt6/ErrorSheet.qml:56
+#, qt-format
+msgid "Error: %1"
+msgstr "Fehler: %1"
+
+#: src/app/qml-qt5/ErrorSheet.qml:62
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:173
+#: src/app/qml-qt6/ErrorSheet.qml:62
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:173
+msgid "Back to safety"
+msgstr "Zurück zu sicherer Internetseite"
+
+#: src/app/qml-qt5/ErrorSheet.qml:70 src/app/qml-qt6/ErrorSheet.qml:70
+msgid "Please check your network settings and try refreshing the page."
+msgstr ""
+"Bitte überprüfen Sie Ihre Netzwerkeinstellungen und versuchen Sie, die Seite "
+"neu zu laden."
+
+#: src/app/qml-qt5/ErrorSheet.qml:77 src/app/qml-qt6/ErrorSheet.qml:77
+msgid "Refresh page"
+msgstr "Seite neu laden"
+
+#: src/app/qml-qt5/GeolocationPermissionRequest.qml:29
+#: src/app/qml-qt6/GeolocationPermissionRequest.qml:29
+msgid "Permission Request"
+msgstr "Zugriffsanfrage"
+
+#: src/app/qml-qt5/GeolocationPermissionRequest.qml:30
+#: src/app/qml-qt6/GeolocationPermissionRequest.qml:30
+msgid "This page wants to know your device’s location."
+msgstr "Diese Seite möchte Ihren Standort erfahren."
+
+#: src/app/qml-qt5/GeolocationPermissionRequest.qml:57
+#: src/app/qml-qt6/GeolocationPermissionRequest.qml:57
+msgid "Deny"
+msgstr "Verbieten"
+
+#. TRANSLATORS: %1 refers to the URL of the current website and %2 is a string that the website sends with more information about the authentication challenge (technically called "realm")
+#: src/app/qml-qt5/HttpAuthenticationDialog.qml:27
+#: src/app/qml-qt6/HttpAuthenticationDialog.qml:27
+#, qt-format
+msgid "The website at %1 requires authentication. The website says \"%2\""
+msgstr ""
+"Die Webseite unter %1 erfordert eine Authentifizierung. Die Webseite meldet "
+"\"%2\""
+
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:55
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:55
+msgid "This site security certificate is not trusted.\n"
+msgstr "Das Sicherheitszertifikat dieser Seite ist nicht vertrauenswürdig.\n"
+
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:63
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:63
+msgid "Learn more"
+msgstr "Mehr erfahren"
+
+#. TRANSLATORS: %1 refers to the SSL certificate's serial number
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:87
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:87
+#, qt-format
+msgid ""
+"Serial number:\n"
+"%1"
+msgstr ""
+"Seriennummer:\n"
+"%1"
+
+#. TRANSLATORS: %1 refers to the SSL certificate's subject display name
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:94
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:94
+#, qt-format
+msgid ""
+"Subject:\n"
+"%1"
+msgstr ""
+"Betreff:\n"
+"%1"
+
+#. TRANSLATORS: %1 refers to the SSL certificate's subject's address
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:102
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:102
+#, qt-format
+msgid ""
+"Subject address:\n"
+"%1"
+msgstr ""
+"Betreffadresse:\n"
+"%1"
+
+#. TRANSLATORS: %1 refers to the SSL certificate's issuer display name
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:113
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:113
+#, qt-format
+msgid ""
+"Issuer:\n"
+"%1"
+msgstr ""
+"Herausgeber:\n"
+"%1"
+
+#. TRANSLATORS: %1 refers to the SSL certificate's issuer's address
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:121
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:121
+#, qt-format
+msgid ""
+"Issuer address:\n"
+"%1"
+msgstr ""
+"Herausgeberadresse:\n"
+"%1"
+
+#. TRANSLATORS: %1 refers to the SSL certificate's start date
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:132
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:132
+#, qt-format
+msgid ""
+"Valid from:\n"
+"%1"
+msgstr ""
+"Gültig seit:\n"
+"%1"
+
+#. TRANSLATORS: %1 refers to the SSL certificate's expiry date
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:139
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:139
+#, qt-format
+msgid ""
+"Valid until:\n"
+"%1"
+msgstr ""
+"Gültig bis:\n"
+"%1"
+
+#. TRANSLATORS: %1 refers to the SSL certificate's SHA1 fingerprint
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:146
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:146
+#, qt-format
+msgid ""
+"Fingerprint (SHA1):\n"
+"%1"
+msgstr ""
+"Fingerabdruck (SHA1):\n"
+"%1"
+
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:153
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:153
+msgid ""
+"You should not proceed, especially if you have never seen this warning "
+"before for this site."
+msgstr ""
+"Sie sollten nicht fortfahren, besonders wenn Sie diese Warnung noch nie für "
+"diese Seite gesehen haben."
+
+#: src/app/qml-qt5/MediaAccessDialog.qml:39
+#: src/app/qml-qt6/MediaAccessDialog.qml:39
+msgid "Permission"
+msgstr "Berechtigung"
+
+#: src/app/qml-qt5/MediaAccessDialog.qml:46
+#: src/app/qml-qt6/MediaAccessDialog.qml:46
+msgid "Allow this domain to access your camera and microphone?"
+msgstr "Dieser Domain den Zugriff zur Kamera und Mikrofon erlauben?"
+
+#: src/app/qml-qt5/MediaAccessDialog.qml:47
+#: src/app/qml-qt6/MediaAccessDialog.qml:47
+msgid "Allow this domain to access your camera?"
+msgstr "Dieser Domain den Zugriff zur Kamera erlauben?"
+
+#: src/app/qml-qt5/MediaAccessDialog.qml:48
+#: src/app/qml-qt6/MediaAccessDialog.qml:48
+msgid "Allow this domain to access your microphone?"
+msgstr "Dieser Domain den Zugriff zum Mikrofon erlauben?"
+
+#: src/app/qml-qt5/MediaAccessDialog.qml:77
+#: src/app/qml-qt6/MediaAccessDialog.qml:77
+msgid "Yes"
+msgstr "Ja"
+
+#: src/app/qml-qt5/MediaAccessDialog.qml:85
+#: src/app/qml-qt6/MediaAccessDialog.qml:85
+msgid "No"
+msgstr "Nein"
+
+#: src/app/qml-qt5/PromptDialog.qml:25 src/app/qml-qt6/PromptDialog.qml:25
+msgid "JavaScript Prompt"
+msgstr "JavaScript-Meldung"
+
+#: src/app/qml-qt5/ProxyAuthenticationDialog.qml:22
+#: src/app/qml-qt6/ProxyAuthenticationDialog.qml:22
+msgid "Proxy authentication required."
+msgstr "Proxy-Legitimierung benötigt."
+
+#. TRANSLATORS: %1 refers to the proxy address, %2 refers to the proxy port
+#: src/app/qml-qt5/ProxyAuthenticationDialog.qml:24
+#: src/app/qml-qt6/ProxyAuthenticationDialog.qml:24
+#, qt-format
+msgid "The website %1:%2 requires authentication."
+msgstr "Die Internetseite %1:%2 erfordert eine Legitimierung."
+
+#: src/app/qml-qt5/SavePageDialog.qml:24 src/app/qml-qt6/SavePageDialog.qml:24
+msgid "Save page as HTML / PDF"
+msgstr "Seite als HTML / PDF speichern"
+
+#: src/app/qml-qt5/SavePageDialog.qml:41 src/app/qml-qt6/SavePageDialog.qml:41
+msgid "No save actions are available"
+msgstr "Es sind keine Speichern-Funktionen verfügbar"
+
+#: src/app/qml-qt5/SavePageDialog.qml:46 src/app/qml-qt6/SavePageDialog.qml:46
+msgid "Save as HTML"
+msgstr "Als HTML speichern"
+
+#: src/app/qml-qt5/SavePageDialog.qml:54 src/app/qml-qt6/SavePageDialog.qml:54
+#: src/app/webbrowser/qml-qt5/ContentDownloadDialog.qml:102
+#: src/app/webbrowser/qml-qt6/ContentDownloadDialog.qml:102
+msgid "Download"
+msgstr "Herunterladen"
+
+#: src/app/qml-qt5/SavePageDialog.qml:64 src/app/qml-qt6/SavePageDialog.qml:64
+msgid "Save as PDF"
+msgstr "Als PDF speichern"
+
+#: src/app/qml-qt5/SimpleDownloadDelegate.qml:128
+#: src/app/qml-qt6/SimpleDownloadDelegate.qml:128
+msgid "Remove from List"
+msgstr "Aus der Liste entfernen"
+
+#: src/app/qml-qt5/WebViewImpl.qml:702 src/app/qml-qt6/WebViewImpl.qml:756
+#: src/app/webbrowser/qml-qt5/Browser.qml:897
+#: src/app/webbrowser/qml-qt6/Browser.qml:923
+msgid "Zoom"
+msgstr "Zoom"
+
+#: src/app/qml-qt5/ZoomControls.qml:61 src/app/qml-qt6/ZoomControls.qml:59
+msgid "Zoom Out"
+msgstr "Verkleinern"
+
+#: src/app/qml-qt5/ZoomControls.qml:68 src/app/qml-qt6/ZoomControls.qml:66
+msgid "Reset"
+msgstr "Zurücksetzen"
+
+#: src/app/qml-qt5/ZoomControls.qml:68 src/app/qml-qt6/ZoomControls.qml:66
+msgid "fit"
+msgstr "einpassen"
+
+#: src/app/qml-qt5/ZoomControls.qml:75 src/app/qml-qt6/ZoomControls.qml:73
+msgid "Zoom In"
+msgstr "Vergrößern"
+
+#: src/app/qml-qt5/ZoomControls.qml:82 src/app/qml-qt6/ZoomControls.qml:80
+#: src/app/webbrowser/qml-qt5/BookmarkOptions.qml:164
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:550
+#: src/app/webbrowser/qml-qt6/BookmarkOptions.qml:164
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:572
+msgid "Save"
+msgstr "Speichern"
+
+#: src/app/qml-qt5/ZoomControls.qml:100 src/app/qml-qt6/ZoomControls.qml:98
+msgid "Current Zoom"
+msgstr "Aktueller Zoom"
+
+#: src/app/qml-qt5/ZoomControls.qml:101 src/app/qml-qt6/ZoomControls.qml:99
+msgid "domain"
+msgstr "Domain"
+
+#: src/app/qml-qt5/ZoomControls.qml:101 src/app/qml-qt6/ZoomControls.qml:99
+msgid "default"
+msgstr "Standard"
+
+#: src/app/qml-qt5/ZoomControls.qml:101 src/app/qml-qt6/ZoomControls.qml:99
+msgid "auto-fit"
+msgstr "Auto-Breite"
+
+#: src/app/qml-qt5/ZoomControls.qml:190 src/app/qml-qt6/ZoomControls.qml:188
+msgid "Save Zoom"
+msgstr "Zoomfaktor speichern"
+
+#: src/app/qml-qt5/ZoomControls.qml:192 src/app/qml-qt6/ZoomControls.qml:190
+msgid "the current web app"
+msgstr "Die aktuelle Web-App"
+
+#: src/app/qml-qt5/ZoomControls.qml:195 src/app/qml-qt6/ZoomControls.qml:193
+#, qt-format
+msgid ""
+"The current zoom level (%1%) can be saved in %2 either for the current "
+"domain or as the default zoom level."
+msgstr ""
+"Der aktuelle Zoomfaktor (%1 %) kann in %2 gespeichert werden, entweder für "
+"die aktuelle Domain oder als Standardzoomfaktor."
+
+#: src/app/qml-qt5/ZoomControls.qml:197 src/app/qml-qt6/ZoomControls.qml:195
+#, qt-format
+msgid "The current zoom level (%1%) can be saved in %2 for the current domain."
+msgstr ""
+"Der aktuelle Zoomfaktor (%1 %) kann in %2 gespeichert werden für die "
+"aktuelle Domain."
+
+#: src/app/qml-qt5/ZoomControls.qml:199 src/app/qml-qt6/ZoomControls.qml:197
+#, qt-format
+msgid ""
+"The current zoom level (%1%) can be saved in %2 as the default zoom level."
+msgstr ""
+"Der aktuelle Zoomfaktor (%1 %) kann in %2 gespeichert werden als "
+"Standardzoomfaktor."
+
+#: src/app/qml-qt5/ZoomControls.qml:206 src/app/qml-qt6/ZoomControls.qml:204
+msgid "Save for domain"
+msgstr "Speichern für Domain"
+
+#: src/app/qml-qt5/ZoomControls.qml:219 src/app/qml-qt6/ZoomControls.qml:217
+msgid "Save as default"
+msgstr "Als Standard speichern"
+
+#: src/app/webbrowser/qml-qt5/AddressBar.qml:287
+#: src/app/webbrowser/qml-qt6/AddressBar.qml:288
+msgid "find in page"
+msgstr "Suche in Seite"
+
+#: src/app/webbrowser/qml-qt5/AddressBar.qml:288
+#: src/app/webbrowser/qml-qt6/AddressBar.qml:289
+msgid "search or enter an address"
+msgstr "Suchen oder eine Adresse eingeben"
+
+#: src/app/webbrowser/qml-qt5/AddressBar.qml:440
+#: src/app/webbrowser/qml-qt6/AddressBar.qml:441
+msgid "Paste and Go"
+msgstr "Einfügen und los"
+
+#: src/app/webbrowser/qml-qt5/BookmarkOptions.qml:66
+#: src/app/webbrowser/qml-qt6/BookmarkOptions.qml:66
+msgid "Bookmark Added"
+msgstr "Lesezeichen hinzugefügt"
+
+#. TRANSLATORS: Field where the title of bookmarked URL can be changed
+#: src/app/webbrowser/qml-qt5/BookmarkOptions.qml:71
+#: src/app/webbrowser/qml-qt6/BookmarkOptions.qml:71
+msgid "Name"
+msgstr "Name"
+
+#. TRANSLATORS: Field to choose the folder where bookmarked URL will be saved in
+#: src/app/webbrowser/qml-qt5/BookmarkOptions.qml:89
+#: src/app/webbrowser/qml-qt6/BookmarkOptions.qml:89
+msgid "Save in"
+msgstr "Speichern unter"
+
+#: src/app/webbrowser/qml-qt5/BookmarkOptions.qml:96
+#: src/app/webbrowser/qml-qt5/BookmarksFoldersView.qml:137
+#: src/app/webbrowser/qml-qt5/BookmarksFoldersViewWide.qml:105
+#: src/app/webbrowser/qml-qt6/BookmarkOptions.qml:96
+#: src/app/webbrowser/qml-qt6/BookmarksFoldersView.qml:137
+#: src/app/webbrowser/qml-qt6/BookmarksFoldersViewWide.qml:105
+msgid "All Bookmarks"
+msgstr "Alle Lesezeichen"
+
+#: src/app/webbrowser/qml-qt5/BookmarkOptions.qml:114
+#: src/app/webbrowser/qml-qt5/BookmarkOptions.qml:154
+#: src/app/webbrowser/qml-qt6/BookmarkOptions.qml:114
+#: src/app/webbrowser/qml-qt6/BookmarkOptions.qml:154
+msgid "New Folder"
+msgstr "Neuer Ordner"
+
+#: src/app/webbrowser/qml-qt5/BookmarkOptions.qml:136
+#: src/app/webbrowser/qml-qt6/BookmarkOptions.qml:136
+msgid "Create new folder"
+msgstr "Neuen Ordner erstellen"
+
+#: src/app/webbrowser/qml-qt5/BookmarksFoldersView.qml:195
+#: src/app/webbrowser/qml-qt5/BookmarksFoldersViewWide.qml:148
+#: src/app/webbrowser/qml-qt5/NewTabView.qml:252
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:90
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:486
+#: src/app/webbrowser/qml-qt6/BookmarksFoldersView.qml:195
+#: src/app/webbrowser/qml-qt6/BookmarksFoldersViewWide.qml:148
+#: src/app/webbrowser/qml-qt6/NewTabView.qml:251
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:90
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:508
+msgid "Homepage"
+msgstr "Startseite"
+
+#: src/app/webbrowser/qml-qt5/BookmarksView.qml:33
+#: src/app/webbrowser/qml-qt5/BookmarksViewWide.qml:33
+#: src/app/webbrowser/qml-qt5/Browser.qml:831
+#: src/app/webbrowser/qml-qt5/NewTabView.qml:130
+#: src/app/webbrowser/qml-qt5/NewTabViewWide.qml:139
+#: src/app/webbrowser/qml-qt6/BookmarksView.qml:32
+#: src/app/webbrowser/qml-qt6/BookmarksViewWide.qml:32
+#: src/app/webbrowser/qml-qt6/Browser.qml:850
+#: src/app/webbrowser/qml-qt6/NewTabView.qml:129
+#: src/app/webbrowser/qml-qt6/NewTabViewWide.qml:138
+msgid "Bookmarks"
+msgstr "Lesezeichen"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:242
+#: src/app/webbrowser/qml-qt6/Browser.qml:242
+#: src/app/webcontainer/qml-qt5/WebViewImplOxide.qml:302
+#: src/app/webcontainer/qml-qt6/WebViewImplOxide.qml:302
+msgid "Blocked domain"
+msgstr "Blockierte Domain"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:243
+#: src/app/webbrowser/qml-qt6/Browser.qml:243
+#: src/app/webcontainer/qml-qt5/WebViewImplOxide.qml:303
+#: src/app/webcontainer/qml-qt6/WebViewImplOxide.qml:303
+#, qt-format
+msgid "Blocked navigation request to domain %1."
+msgstr "Blockierte Navigationsanforderung an die Domäne %1."
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:269
+#: src/app/webbrowser/qml-qt6/Browser.qml:269
+#: src/app/webcontainer/qml-qt5/WebViewImplOxide.qml:329
+#: src/app/webcontainer/qml-qt6/WebViewImplOxide.qml:329
+msgid "Whitelisted domain"
+msgstr "Whitelisted Domain"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:270
+#: src/app/webbrowser/qml-qt6/Browser.qml:270
+#, qt-format
+msgid ""
+"domain %1 is now whitelisted, it will be active on the next page reload."
+msgstr ""
+"Domain %1 ist nun auf der Whitelist, sie wird beim Neuladen der nächsten "
+"Seite aktiv sein."
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:660
+#: src/app/webbrowser/qml-qt6/Browser.qml:679
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:106
+msgid "Done"
+msgstr "Fertig"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:685
+#: src/app/webbrowser/qml-qt6/Browser.qml:704
+msgid "Reopen Tab"
+msgstr "Reiter neu öffnen"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:811
+#: src/app/webbrowser/qml-qt6/Browser.qml:830
+msgid "New window"
+msgstr "Neues Fenster"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:817
+#: src/app/webbrowser/qml-qt6/Browser.qml:836
+msgid "New private window"
+msgstr "Neues privates Fenster"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:837
+#: src/app/webbrowser/qml-qt5/HistoryView.qml:31
+#: src/app/webbrowser/qml-qt5/HistoryViewWide.qml:36
+#: src/app/webbrowser/qml-qt6/Browser.qml:856
+#: src/app/webbrowser/qml-qt6/HistoryView.qml:30
+#: src/app/webbrowser/qml-qt6/HistoryViewWide.qml:35
+msgid "History"
+msgstr "Verlauf"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:857
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:45
+#: src/app/webbrowser/qml-qt6/Browser.qml:876
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:45
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:863
+#: src/app/webbrowser/qml-qt6/Browser.qml:882
+msgid "View source"
+msgstr "Quelltext anzeigen"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:876
+#: src/app/webbrowser/qml-qt6/Browser.qml:895
+msgid "Save as HTML / PDF"
+msgstr "Als HTML / PDF speichern"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:904
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:140
+#: src/app/webbrowser/qml-qt6/Browser.qml:930
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:140
+msgid "Set Desktop mode"
+msgstr "Desktop-Modus einstellen"
+
+#. TRANSLATORS: %1 refers to the current number of tabs opened
+#: src/app/webbrowser/qml-qt5/Browser.qml:1104
+#: src/app/webbrowser/qml-qt5/Browser.qml:1142
+#: src/app/webbrowser/qml-qt6/Browser.qml:1130
+#: src/app/webbrowser/qml-qt6/Browser.qml:1168
+#, qt-format
+msgid "(%1)"
+msgstr "(%1)"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:1985
+#: src/app/webbrowser/qml-qt6/Browser.qml:2011
+msgid "the file is already in the downloads folder."
+msgstr "die Datei befindet sich bereits im Downloads-Ordner."
+
+#: src/app/webbrowser/qml-qt5/ContentDownloadDialog.qml:83
+#: src/app/webbrowser/qml-qt6/ContentDownloadDialog.qml:83
+msgid ""
+"Choose an application to open this file or add it to the downloads folder."
+msgstr ""
+"Anwendung zum Öffnen der Datei auswählen oder im Download-Ordner speichern."
+
+#: src/app/webbrowser/qml-qt5/ContentDownloadDialog.qml:89
+#: src/app/webbrowser/qml-qt6/ContentDownloadDialog.qml:89
+msgid "Choose an application"
+msgstr "Eine Anwendung auswählen"
+
+#: src/app/webbrowser/qml-qt5/ExpandedHistoryView.qml:135
+#: src/app/webbrowser/qml-qt6/ExpandedHistoryView.qml:135
+#, qt-format
+msgid "%1 page"
+msgid_plural "%1 pages"
+msgstr[0] "%1 Seite"
+msgstr[1] "%1 Seiten"
+
+#: src/app/webbrowser/qml-qt5/HistorySectionDelegate.qml:26
+#: src/app/webbrowser/qml-qt6/HistorySectionDelegate.qml:26
+msgid "Last Visited"
+msgstr "Zuletzt besucht"
+
+#: src/app/webbrowser/qml-qt5/HistorySectionDelegate.qml:48
+#: src/app/webbrowser/qml-qt5/HistoryViewWide.qml:258
+#: src/app/webbrowser/qml-qt6/HistorySectionDelegate.qml:48
+#: src/app/webbrowser/qml-qt6/HistoryViewWide.qml:257
+msgid "Yesterday"
+msgstr "Gestern"
+
+#: src/app/webbrowser/qml-qt5/HistoryViewWide.qml:161
+#: src/app/webbrowser/qml-qt6/HistoryViewWide.qml:160
+msgid "search history"
+msgstr "Verlauf durchsuchen"
+
+#: src/app/webbrowser/qml-qt5/HistoryViewWide.qml:242
+#: src/app/webbrowser/qml-qt6/HistoryViewWide.qml:241
+msgid "All History"
+msgstr "Vollständiger Verlauf"
+
+#: src/app/webbrowser/qml-qt5/HistoryViewWide.qml:256
+#: src/app/webbrowser/qml-qt5/HistoryViewWide.qml:349
+#: src/app/webbrowser/qml-qt6/HistoryViewWide.qml:255
+#: src/app/webbrowser/qml-qt6/HistoryViewWide.qml:348
+msgid "Today"
+msgstr "Heute"
+
+#. TRANSLATORS: %1 refers to the current page’s title
+#: src/app/webbrowser/qml-qt5/morph-browser.qml:109
+#: src/app/webbrowser/qml-qt6/morph-browser.qml:108
+#: src/app/webcontainer/qml-qt5/webapp-container.qml:76
+#: src/app/webcontainer/qml-qt6/webapp-container.qml:76
+#, qt-format
+msgid "%1 - Morph Web Browser"
+msgstr "%1 - Morph Web-Browser"
+
+#: src/app/webbrowser/qml-qt5/NewPrivateTabView.qml:41
+#: src/app/webbrowser/qml-qt6/NewPrivateTabView.qml:41
+msgid "This is a private tab"
+msgstr "Dies ist ein privater Reiter"
+
+#: src/app/webbrowser/qml-qt5/NewPrivateTabView.qml:56
+#: src/app/webbrowser/qml-qt6/NewPrivateTabView.qml:56
+msgid ""
+"Pages that you view in this tab won't appear in your browser history.\n"
+"Bookmarks you create will be preserved, however."
+msgstr ""
+"Seiten, die Sie in diesem Reiter ansehen, erscheinen nicht in Ihrem Browser-"
+"Verlauf.\n"
+"Lesezeichen, die Sie anlegen, werden jedoch beibehalten."
+
+#: src/app/webbrowser/qml-qt5/NewTabView.qml:142
+#: src/app/webbrowser/qml-qt6/NewTabView.qml:141
+msgid "Less"
+msgstr "Weniger"
+
+#: src/app/webbrowser/qml-qt5/NewTabView.qml:142
+#: src/app/webbrowser/qml-qt6/NewTabView.qml:141
+msgid "More"
+msgstr "Mehr"
+
+#: src/app/webbrowser/qml-qt5/NewTabView.qml:326
+#: src/app/webbrowser/qml-qt5/NewTabViewWide.qml:138
+#: src/app/webbrowser/qml-qt6/NewTabView.qml:325
+#: src/app/webbrowser/qml-qt6/NewTabViewWide.qml:137
+msgid "Top sites"
+msgstr "Beliebte Seiten"
+
+#: src/app/webbrowser/qml-qt5/NewTabView.qml:357
+#: src/app/webbrowser/qml-qt6/NewTabView.qml:356
+msgid "You haven't visited any site yet"
+msgstr "Sie haben bisher noch keine Seite besucht"
+
+#: src/app/webbrowser/qml-qt5/SadTab.qml:47
+#: src/app/webbrowser/qml-qt6/SadTab.qml:48
+msgid "The rendering process has been closed for this tab."
+msgstr "Der Ladeprozess wurde für diesen Reiter abgebrochen."
+
+#: src/app/webbrowser/qml-qt5/SadTab.qml:60
+#: src/app/webbrowser/qml-qt6/SadTab.qml:61
+#, qt-format
+msgid "Something went wrong while displaying %1."
+msgstr "Etwas ist beim Anzeigen von %1 schiefgegangen."
+
+#: src/app/webbrowser/qml-qt5/SadTab.qml:70
+#: src/app/webbrowser/qml-qt6/SadTab.qml:71
+msgid "Close tab"
+msgstr "Reiter schließen"
+
+#: src/app/webbrowser/qml-qt5/SecurityCertificatePopover.qml:70
+#: src/app/webbrowser/qml-qt6/SecurityCertificatePopover.qml:70
+msgid "This site has insecure content"
+msgstr "Diese Seite enthält unsichere Inhalte"
+
+#: src/app/webbrowser/qml-qt5/SecurityCertificatePopover.qml:71
+#: src/app/webbrowser/qml-qt6/SecurityCertificatePopover.qml:71
+msgid "Identity Not Verified"
+msgstr "Identität nicht verifiziert"
+
+#: src/app/webbrowser/qml-qt5/SecurityCertificatePopover.qml:79
+#: src/app/webbrowser/qml-qt6/SecurityCertificatePopover.qml:79
+msgid "The identity of this website has not been verified."
+msgstr "Die Identität dieser Website wurde nicht verifiziert."
+
+#: src/app/webbrowser/qml-qt5/SecurityCertificatePopover.qml:109
+#: src/app/webbrowser/qml-qt6/SecurityCertificatePopover.qml:109
+#, qt-format
+msgid "You are connected to %1 via HTTPS. The certificate is valid."
+msgstr "Sie sind über HTTPS mit %1 verbunden. Das Zertifikat ist gültig."
+
+#: src/app/webbrowser/qml-qt5/SettingsDeviceSelector.qml:42
+#: src/app/webbrowser/qml-qt6/SettingsDeviceSelector.qml:42
+msgid "Default"
+msgstr "Standard"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:74
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:277
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:74
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:288
+msgid "Search engine"
+msgstr "Suchmaschine"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:91
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:504
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:91
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:526
+msgid "New Tab Page"
+msgstr "Neue Reiter Seite"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:119
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:119
+msgid "Restore previous session at startup"
+msgstr "Vorige Sitzung beim Start wiederherstellen"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:120
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:120
+msgid "not available because of startup in private mode"
+msgstr "nicht verfügbar da im privaten Modus gestartet"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:159
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:159
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:58
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:58
+msgid "Automatic fit to width"
+msgstr "Automatisch an Breite anpassen"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:160
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:160
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:59
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:59
+msgid "Adjusts the width of the website to the window"
+msgstr "Passt die breite der Webseite an das Fenster an"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:179
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:179
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:78
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:78
+msgid "Default Zoom"
+msgstr "Standard-Zoom"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:218
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:218
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:117
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:117
+msgid "Load Images"
+msgstr "Bilder laden"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:219
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:219
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:118
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:118
+msgid "Automatically load images on web pages"
+msgstr "Bilder auf Internetseiten automatisch laden"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:238
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:320
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:249
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:342
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:151
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:192
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:151
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:192
+msgid "Privacy & permissions"
+msgstr "Datenschutz & Zugriffsrechte"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:249
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:260
+msgid "Reset browser settings"
+msgstr "Browsereinstellungen zurücksetzen"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:334
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:356
+msgid "Start in private mode"
+msgstr "Im privaten Modus starten"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:358
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:380
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:206
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:206
+msgid "Only allow browsing to whitelisted websites"
+msgstr "Nur das Surfen auf Whitelist-Webseiten erlauben"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:398
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:589
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:420
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:611
+msgid "Camera & microphone"
+msgstr "Kamera & Mikrofon"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:407
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:429
+msgid "Clear browsing history"
+msgstr "Browserverlauf löschen"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:411
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:433
+msgid "Clear browsing history?"
+msgstr "Browserverlauf löschen?"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:419
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:441
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:247
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:247
+msgid "Clear cache"
+msgstr "Cache leeren"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:422
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:444
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:250
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:250
+msgid "Clear cache?"
+msgstr "Cache leeren?"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:430
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:452
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:258
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:258
+msgid "Clear all cookies"
+msgstr "Alle Cookies löschen"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:433
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:455
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:261
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:261
+msgid "Clear all Cookies?"
+msgstr "Alle Cookies löschen?"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:516
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:538
+msgid "Custom homepage"
+msgstr "Benutzerdefinierte Startseite"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:601
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:623
+msgid "Microphone"
+msgstr "Mikrofon"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:622
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:644
+msgid "Camera"
+msgstr "Kamera"
+
+#: src/app/webbrowser/qml-qt5/TabComponent.qml:285
+#: src/app/webbrowser/qml-qt6/TabComponent.qml:286
+msgid "Swipe Up To Exit Full Screen"
+msgstr "Nach oben wischen, um das Vollbild zu beenden"
+
+#: src/app/webbrowser/qml-qt5/TabComponent.qml:286
+#: src/app/webbrowser/qml-qt6/TabComponent.qml:287
+msgid "Press ESC To Exit Full Screen"
+msgstr "ESC drücken, um das Vollbild zu beenden"
+
+#: src/app/webbrowser/qml-qt5/TabPreview.qml:113
+#: src/app/webbrowser/qml-qt6/TabPreview.qml:113
+msgid "Tap to view"
+msgstr "Tippen zum Betrachten"
+
+#: src/app/webbrowser/qml-qt5/TabsBar.qml:64
+#: src/app/webbrowser/qml-qt5/TabsList.qml:100
+#: src/app/webbrowser/qml-qt6/TabsBar.qml:63
+#: src/app/webbrowser/qml-qt6/TabsList.qml:100
+msgid "New tab"
+msgstr "Neuer Tab"
+
+#: src/app/webbrowser/qml-qt5/TabsBar.qml:99
+#: src/app/webbrowser/qml-qt6/TabsBar.qml:98
+msgid "Move to New Window"
+msgstr "Zum neuen Fenster wechseln"
+
+#: src/app/webbrowser/qml-qt5/TabsBar.qml:116
+#: src/app/webbrowser/qml-qt6/TabsBar.qml:115
+msgid "Close Tab"
+msgstr "Reiter schließen"
+
+#: src/app/webbrowser/qml-qt5/UrlPreviewDelegate.qml:138
+#: src/app/webbrowser/qml-qt6/UrlPreviewDelegate.qml:137
+msgid "Remove"
+msgstr "Entfernen"
+
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:238
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:32
+msgid "Plugins"
+msgstr "Erweiterungen"
+
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:239
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:79
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:453
+msgid "Widevine"
+msgstr "Widevine"
+
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:81
+msgid "DRM content"
+msgstr "DRM Inhalte"
+
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:82
+msgid "Widevine package is not available for this architecture"
+msgstr "Widevine ist für diese Architektur nicht verfügbar"
+
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:142
+msgid "Need to reload the app for changes to take effect."
+msgstr "Zum Anwenden der Änderungen muss die App neu gestartet werden."
+
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:145
+msgid "Close app now"
+msgstr "App jetzt schließen"
+
+#. TRANSLATORS: Later is in response to "Close the app now"
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:152
+msgid "Later"
+msgstr "Später"
+
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:166
+msgid "Uninstall Widevine"
+msgstr "Widevine deinstallieren"
+
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:167
+msgid "Are you sure you want to uninstall the plugin?"
+msgstr "Bist du sicher, dass du die Erweiterung deinstallieren möchtest?"
+
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:170
+msgid "Uninstall"
+msgstr "Deinstallieren"
+
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:193
+msgid "Uninstalling failed."
+msgstr "Deinstallation fehlgeschlagen."
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:35
+msgid "Widevine install wizard"
+msgstr "Widevine Installationsassistent"
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:49
+msgid "Continue"
+msgstr "Fortfahren"
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:76
+msgid "Agree"
+msgstr "Zustimmen"
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:156
+msgid "Install Widevine"
+msgstr "Widevine installieren"
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:163
+msgid ""
+"Widevine is a plugin that lets you play DRM-protected content, such as music "
+"and movies from streaming services."
+msgstr ""
+"Widevine ist eine Erweiterung, welche das Abspielen von DRM-geschützten "
+"Inhalten erlaubt wie z.B. Musik oder Filme von Streaming-Diensten."
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:170
+msgid ""
+"Widevine is not licensed for use with Morph Browser. The plugin will be "
+"extracted from a proprietary package. Proceed only if you accept this risk."
+msgstr ""
+"Widevine ist nicht für die Verwendung mit dem Morph-Browser lizenziert. Die "
+"Erweiterung wird aus einem proprietären Paket installiert. Nur fortfahren, "
+"wenn die damit verbundenen Risiken akzeptiert werden."
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:176
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:201
+msgid "Warning!"
+msgstr "Warnung!"
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:184
+msgid ""
+"Installing Widevine requires downloading about 150 MB of data. A stable "
+"Internet connection is required and the download may take some time."
+msgstr ""
+"Für die Installation von Widevine müssen etwa 150 MB Daten heruntergeladen "
+"werden. Dafür wird eine stabile Internetverbindung benötigt und es kann eine "
+"Weile dauern."
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:193
+#, qt-format
+msgid "The file containing the Widevine plugin will be downloaded from %1."
+msgstr ""
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:212
+msgid ""
+"Download on any data connection (including mobile). Data charges may apply."
+msgstr ""
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:244
+msgid "License agreement"
+msgstr "Lizenzvereinbarung"
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:251
+msgid ""
+"The download is complete. Please read the following license agreement "
+"carefully before installing Widevine."
+msgstr ""
+"Herunterladen abgeschlossen. Bitte vor der Installation von Widevine die "
+"folgende Lizenzvereinbarung durchlesen."
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:258
+msgid "Widevine license"
+msgstr "Widevine Lizenz"
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:286
+msgid "Downloading"
+msgstr "Herunterladen"
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:310
+msgid "Installing"
+msgstr "Installieren"
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:338
+msgid "Installation completed."
+msgstr "Installation abgeschlossen."
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:345
+msgid "Morph has to be restarted for the changes to take effect."
+msgstr "Morph muss neu gestartet werden bevor die Änderungen aktiv werden."
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:442
+msgid "Next"
+msgstr "Weiter"
+
+#: src/app/webcontainer/qml-qt5/AccountChooserDialog.qml:62
+#: src/app/webcontainer/qml-qt6/AccountChooserDialog.qml:62
+msgid ""
+"No accounts have been linked to this webapp; press the item below to add an "
+"account."
+msgstr ""
+"Kein Konto wurde mit diesem »Webapp« verbunden; bitte unten auf den Knopf "
+"drücken, um ein Konto hinzuzufügen."
+
+#: src/app/webcontainer/qml-qt5/AccountChooserDialog.qml:78
+#: src/app/webcontainer/qml-qt6/AccountChooserDialog.qml:78
+msgid "Add account"
+msgstr "Konto hinzufügen"
+
+#: src/app/webcontainer/qml-qt5/AccountChooserDialog.qml:87
+#: src/app/webcontainer/qml-qt6/AccountChooserDialog.qml:87
+msgid "Don't use an account"
+msgstr "Kein Konto verwenden"
+
+#: src/app/webcontainer/qml-qt5/AccountErrorScreen.qml:39
+#: src/app/webcontainer/qml-qt6/AccountErrorScreen.qml:39
+msgid "Account error"
+msgstr "Kontofehler"
+
+#: src/app/webcontainer/qml-qt5/AccountsLogic.qml:63
+#: src/app/webcontainer/qml-qt6/AccountsLogic.qml:63
+msgid ""
+"Account window could not be opened. You can only create one account at a "
+"time; please try again after closing all other account windows."
+msgstr ""
+"Das Kontofenster konnte nicht geöffnet werden. Sie können nur ein Konto "
+"gleichzeitig erstellen; bitte versuchen Sie es erneut, nachdem Sie alle "
+"anderen Kontofenster geschlossen haben."
+
+#: src/app/webcontainer/qml-qt5/AccountsLogic.qml:214
+#: src/app/webcontainer/qml-qt6/AccountsLogic.qml:214
+msgid "Authentication failed"
+msgstr "Legitimierung fehlgeschlagen"
+
+#. TRANSLATORS: %1 refers to the application name, %2 refers to the account provider
+#: src/app/webcontainer/qml-qt5/AccountsSplashScreen.qml:45
+#: src/app/webcontainer/qml-qt6/AccountsSplashScreen.qml:45
+#, qt-format
+msgid "<b>%1</b> needs to access your %2 online account."
+msgstr "<b>%1</b> muss auf Ihre %2-Internetkonto zugreifen."
+
+#. TRANSLATORS: %1 refers to the application name, %2 refers to the account provider
+#: src/app/webcontainer/qml-qt5/AccountsSplashScreen.qml:55
+#: src/app/webcontainer/qml-qt6/AccountsSplashScreen.qml:55
+#, qt-format
+msgid "<b>%1</b> would like to access your %2 online account."
+msgstr "<b>%1</b> möchte auf Ihre %2-Internetkonto zugreifen."
+
+#: src/app/webcontainer/qml-qt5/AccountsSplashScreen.qml:64
+#: src/app/webcontainer/qml-qt6/AccountsSplashScreen.qml:64
+msgid ""
+"Choose an account now, or skip this step and choose an online account later."
+msgstr ""
+"Bitte jetzt ein Konto auswählen oder diesen Schritt überspringen und später "
+"ein Internetkonto auswählen."
+
+#: src/app/webcontainer/qml-qt5/AccountsSplashScreen.qml:77
+#: src/app/webcontainer/qml-qt6/AccountsSplashScreen.qml:77
+msgid "Close the app"
+msgstr "Anwendung schließen"
+
+#: src/app/webcontainer/qml-qt5/AccountsSplashScreen.qml:77
+#: src/app/webcontainer/qml-qt6/AccountsSplashScreen.qml:77
+msgid "Skip"
+msgstr "Überspringen"
+
+#: src/app/webcontainer/qml-qt5/AccountsSplashScreen.qml:84
+#: src/app/webcontainer/qml-qt6/AccountsSplashScreen.qml:84
+msgid "Choose account"
+msgstr "Konto wählen"
+
+#: src/app/webcontainer/qml-qt5/SadPage.qml:45
+#: src/app/webcontainer/qml-qt6/SadPage.qml:46
+msgid "Oops, something went wrong."
+msgstr "Hoppla, etwas ist schiefgelaufen."
+
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:38
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:38
+msgid "WebappContainer Settings"
+msgstr "WebappContainer-Einstellungen"
+
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:163
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:163
+msgid "Reset webapp settings"
+msgstr "Webapp-Einstellungen zurücksetzen"
+
+#: src/app/webcontainer/qml-qt5/WebViewImplOxide.qml:330
+#: src/app/webcontainer/qml-qt6/WebViewImplOxide.qml:330
+#, qt-format
+msgid "domain %1 is now whitelisted, please reload the page."
+msgstr "Domain %1 ist nun in der Whitelist. Bitte die Seite neu laden."
+
+#~ msgid "/usr/share/morph-browser/morph-browser.svg"
+#~ msgstr "/usr/share/morph-browser/morph-browser.svg"
+
+#, qt-format
+#~ msgid ""
+#~ "The site '%1' is trying to open the following URL with a custom scheme:"
+#~ msgstr ""
+#~ "Die Seite '%1' versuchte die folgende URL mit einem benutzerdefiniertem "
+#~ "Schema zu öffnen:"
+
+#~ msgid ""
+#~ "This will try to dispatch this url to a system app if possible. Do you "
+#~ "want to proceed?"
+#~ msgstr ""
+#~ "Dies wird versuchen diese URL nach Möglichkeit an eine System-App zu "
+#~ "senden. Möchten Sie fortfahren?"
+
+#~ msgid "Pause"
+#~ msgstr "Pause"
+
+#~ msgid "Resume"
+#~ msgstr "Fortsetzen"
+
+#~ msgid "none"
+#~ msgstr "keiner"
+
+#, qt-format
+#~ msgid ""
+#~ "domain zoom (currently %1 and can be removed with reset button or from "
+#~ "domain specific settings in privacy settings)"
+#~ msgstr ""
+#~ "Domain-Zoom (aktuell %1 und kann mit dem Zurücksetzen-Button oder über "
+#~ "die domainspezifischen Einstellungen in den Privatsphäreeinstellungen "
+#~ "gelöscht werden)"
+
+#~ msgid " and resets domain zoom"
+#~ msgstr " und setzt Domain-Zoom zurück"
+
+#, qt-format
+#~ msgid "default zoom (currently %1%, can be changed from settings menu%2)"
+#~ msgstr "Standardzoomfaktor (aktuell %1, einstellbar im Einstellungsmenü %2)"
+
+#~ msgid "or"
+#~ msgstr "oder"
+
+#~ msgid ""
+#~ "Set current zoom as default zoom for %1 ? (You can change it in the "
+#~ "settings menu)"
+#~ msgstr ""
+#~ "Setzt den aktuellen Zoom als Standardzoom für %1? (Es kann im "
+#~ "Einstellungsmenü geändert werden)"
+
+#~ msgid ""
+#~ "You attempted to reach %1 but the server presented a security certificate "
+#~ "which does not match the identity of the site."
+#~ msgstr ""
+#~ "Sie haben versucht %1 zu erreichen, aber der Server hat ein "
+#~ "Sicherheitszertifikat vorgelegt, welches nicht zur Identität dieser Seite "
+#~ "passt."
+
+#~ msgid ""
+#~ "You attempted to reach %1 but the server presented a security certificate "
+#~ "which has expired."
+#~ msgstr ""
+#~ "Sie haben versucht %1 zu erreichen, aber der Server hat ein abgelaufenes "
+#~ "Sicherheitszertifikat vorgelegt."
+
+#~ msgid ""
+#~ "You attempted to reach %1 but the server presented a security certificate "
+#~ "which contains invalid dates."
+#~ msgstr ""
+#~ "Sie haben versucht %1 zu erreichen, aber der Server hat ein "
+#~ "Sicherheitszertifikat vorgelegt, welches nicht gültige Daten enthält."
+
+#~ msgid ""
+#~ "You attempted to reach %1 but the server presented a security certificate "
+#~ "issued by an entity that is not trusted."
+#~ msgstr ""
+#~ "Sie haben versucht %1 zu erreichen, aber der Server hat ein "
+#~ "Sicherheitszertifikat vorgelegt, dessen Herausgeber nicht vertraut wird."
+
+#~ msgid ""
+#~ "You attempted to reach %1 but the server presented a security certificate "
+#~ "that has been revoked."
+#~ msgstr ""
+#~ "Sie haben versucht %1 zu erreichen, aber der Server hat ein gesperrtes "
+#~ "Sicherheitszertifikat vorgelegt."
+
+#~ msgid ""
+#~ "You attempted to reach %1 but the server presented an invalid security "
+#~ "certificate."
+#~ msgstr ""
+#~ "Sie haben versucht %1 zu erreichen, aber der Server hat ein ungültiges "
+#~ "Sicherheitszertifikat vorgelegt."
+
+#~ msgid ""
+#~ "You attempted to reach %1 but the server presented an insecure security "
+#~ "certificate."
+#~ msgstr ""
+#~ "Sie haben versucht %1 zu erreichen, aber der Server hat ein unsicheres "
+#~ "Sicherheitszertifikat vorgelegt."
+
+#~ msgid ""
+#~ "This site security certificate is not trusted\n"
+#~ "You attempted to reach %1 but the server presented a security certificate "
+#~ "which failed our security checks for an unknown reason."
+#~ msgstr ""
+#~ "Das Sicherheitszertifikat dieser Seite ist nicht vertrauenswürdig\n"
+#~ "Sie haben versucht %1 zu erreichen, aber der Server hat ein "
+#~ "Sicherheitszertifikat vorgelegt, welches unsere Sicherheitsüberprüfungen "
+#~ "aus einem unbekannten Grund nicht bestand."
+
+#~ msgid "%1 (embedded in %2)"
+#~ msgstr "%1 (eingebettet in %2)"
+
+#~ msgid "%1/%2"
+#~ msgstr "%1/%2"
+
+#~ msgid ""
+#~ "The system is low on memory and can't display this webpage. Try closing "
+#~ "unneeded tabs and reloading."
+#~ msgstr ""
+#~ "Das System hat wenig Speicher zur Verfügung und kann die Internetseite "
+#~ "nicht anzeigen. Versuchen Sie nicht benötigte Reiter zu schließen und "
+#~ "erneut zu laden."
+
+#~ msgid "Server certificate does not match the identity of the site."
+#~ msgstr ""
+#~ "Das Server-Zertifikat stimmt nicht mit der Identität der Seite überein."
+
+#~ msgid "Server certificate has expired."
+#~ msgstr "Das Server-Zertifikat ist abgelaufen."
+
+#~ msgid "Server certificate contains invalid dates."
+#~ msgstr "Das Server-Zertifikat enthält ungültige Datumsangaben."
+
+#~ msgid "Server certificate is issued by an entity that is not trusted."
+#~ msgstr ""
+#~ "Das Server-Zertifikat wurde von einer Instanz ausgestellt, der nicht "
+#~ "vertraut wird."
+
+#~ msgid "Server certificate has been revoked."
+#~ msgstr "Das Server-Zertifikat wurde für ungültig erklärt."
+
+#~ msgid "Server certificate is invalid."
+#~ msgstr "Das Server-Zertifikat ist ungültig."
+
+#~ msgid "Server certificate is insecure."
+#~ msgstr "Das Server-Zertifikat ist unsicher."
+
+#~ msgid "Server certificate failed our security checks for an unknown reason."
+#~ msgstr ""
+#~ "Das Server-Zertifikat hat unsere Sicherheitsprüfungen aus unbekannten "
+#~ "Gründen nicht bestanden."
+
+#~ msgid "You are connected to"
+#~ msgstr "Sie sind verbunden mit"
+
+#~ msgid "Which is run by"
+#~ msgstr "Was betrieben wird von"
+
+#~ msgid "Ubuntu Web Browser"
+#~ msgstr "Ubuntus Internet-Browser"
+
+#~ msgid ""
+#~ "Ubuntu suggests you check your network settings and try refreshing the "
+#~ "page."
+#~ msgstr ""
+#~ "Ubuntu empfiehlt, dass Sie die Netzwerkeinstellungen prüfen und "
+#~ "versuchen, die Seite neu zu laden."
+
+#~ msgid "Select an account"
+#~ msgstr "Konto auswählen"
+
+#~ msgid "Skip account creation step"
+#~ msgstr "Kontoerstellung überspringen"
+
+#~ msgid "see more"
+#~ msgstr "Mehr sehen"
+
+#~ msgid "see less"
+#~ msgstr "Weniger sehen"
+
+#~ msgid "Share…"
+#~ msgstr "Teilen …"
+
+#~ msgid "Delete all history?"
+#~ msgstr "Den ganzen Verlauf löschen?"
+
+#~ msgid "Add"
+#~ msgstr "Neu"
+
+#~ msgid "Please choose a file"
+#~ msgstr "Bitte eine Datei auswählen"
+
+#~ msgid "No local account found for "
+#~ msgstr "Keine lokales Konto gefunden für "
+
+#~ msgid "Privacy"
+#~ msgstr "Datenschutz"
+
+#~ msgid "Going to public mode will close all private tabs"
+#~ msgstr "Das Wechseln zum öffentlichen Modus schließt alle privaten Reiter"
+
+#~ msgid "Private Mode"
+#~ msgstr "Privater Modus"
+
+#~ msgid "Allow opening new tabs in background"
+#~ msgstr "Öffnen von neuen Reitern im Hintergrund erlauben"
+
+#~ msgid "Open a New Private Window"
+#~ msgstr "Ein neues privates Fenster öffnen"
+
+#~ msgid "Open a New Window"
+#~ msgstr "Ein neues Fenster öffnen"

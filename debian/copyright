@@ -1,0 +1,945 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Source: https://gitlab.com/ubports/development/core/morph-browser
+Upstream-Name: Morph Browser
+
+Files: click-hooks/hook-utils.cpp
+ click-hooks/hook-utils.h
+ click-hooks/hook.cpp
+ doc/SharedWebContext.qdoc
+ doc/WebContext.qdoc
+ doc/WebView.qdoc
+ doc/morph-web.qdoc
+ src/Morph/Web/assets/smartbanners.js
+ src/Morph/Web/plugin.cpp
+ src/Morph/Web/plugin.h
+ src/Morph/Web/qml/ItemSelector02.qml
+ src/Morph/Web/qml/MorphSharedWebContext.qml
+ src/Morph/Web/qml/MorphWebContext.qml
+ src/Morph/Web/qml/MorphWebView.qml
+ src/Morph/Web/qml/UserAgent02.qml
+ src/app/browserapplication.cpp
+ src/app/browserapplication.h
+ src/app/config.h.in
+ src/app/domain-utils.h
+ src/app/downloads-model.cpp
+ src/app/downloads-model.h
+ src/app/favicon-fetcher.cpp
+ src/app/favicon-fetcher.h
+ src/app/file-operations.cpp
+ src/app/file-operations.h
+ src/app/meminfo.cpp
+ src/app/meminfo.h
+ src/app/mime-database.cpp
+ src/app/mime-database.h
+ src/app/qml/AlertDialog.qml
+ src/app/qml/AuthenticationDialog.qml
+ src/app/qml/BeforeUnloadDialog.qml
+ src/app/qml/BrowserPage.qml
+ src/app/qml/BrowserView.qml
+ src/app/qml/BrowserWindow.qml
+ src/app/qml/CertificateVerificationDialog.qml
+ src/app/qml/ChromeBase.qml
+ src/app/qml/ChromeButton.qml
+ src/app/qml/ChromeController.qml
+ src/app/qml/ChromeStateTracker.qml
+ src/app/qml/ColorSelectDialog.qml
+ src/app/qml/ConfirmDialog.qml
+ src/app/qml/ContentHandler.qml
+ src/app/qml/ContentPickerDialog.qml
+ src/app/qml/ContentShareDialog.qml
+ src/app/qml/ContextMenuMobile.qml
+ src/app/qml/DownloadDelegate.qml
+ src/app/qml/DownloadsPage.qml
+ src/app/qml/ErrorSheet.qml
+ src/app/qml/Favicon.qml
+ src/app/qml/FileExtensionMapper.js
+ src/app/qml/FileUtils.js
+ src/app/qml/FilteredKeyboardModel.qml
+ src/app/qml/GeolocationPermissionRequest.qml
+ src/app/qml/HttpAuthenticationDialog.qml
+ src/app/qml/IndeterminateProgressBar.qml
+ src/app/qml/InvalidCertificateErrorSheet.qml
+ src/app/qml/KeyboardRectangle.qml
+ src/app/qml/MediaAccessDialog.qml
+ src/app/qml/MimeTypeMapper.js
+ src/app/qml/ModalDialog.qml
+ src/app/qml/PromptDialog.qml
+ src/app/qml/ProxyAuthenticationDialog.qml
+ src/app/qml/SavePageDialog.qml
+ src/app/qml/ScrollTracker.qml
+ src/app/qml/Share.qml
+ src/app/qml/ThinProgressBar.qml
+ src/app/qml/Thumbnailer.qml
+ src/app/qml/WebProcessMonitor.qml
+ src/app/qml/WebViewImpl.qml
+ src/app/qml/actions/Back.qml
+ src/app/qml/actions/Bookmark.qml
+ src/app/qml/actions/BookmarkLink.qml
+ src/app/qml/actions/ClearHistory.qml
+ src/app/qml/actions/Copy.qml
+ src/app/qml/actions/CopyImage.qml
+ src/app/qml/actions/CopyImageLink.qml
+ src/app/qml/actions/CopyLink.qml
+ src/app/qml/actions/Cut.qml
+ src/app/qml/actions/Erase.qml
+ src/app/qml/actions/FindInPage.qml
+ src/app/qml/actions/Forward.qml
+ src/app/qml/actions/GoTo.qml
+ src/app/qml/actions/NewTab.qml
+ src/app/qml/actions/OpenImageInNewTab.qml
+ src/app/qml/actions/OpenLinkInBrowser.qml
+ src/app/qml/actions/OpenLinkInNewBackgroundTab.qml
+ src/app/qml/actions/OpenLinkInNewPrivateWindow.qml
+ src/app/qml/actions/OpenLinkInNewTab.qml
+ src/app/qml/actions/OpenLinkInNewWindow.qml
+ src/app/qml/actions/OpenVideoInNewTab.qml
+ src/app/qml/actions/Paste.qml
+ src/app/qml/actions/Redo.qml
+ src/app/qml/actions/Reload.qml
+ src/app/qml/actions/SaveImage.qml
+ src/app/qml/actions/SaveLink.qml
+ src/app/qml/actions/SaveVideo.qml
+ src/app/qml/actions/SelectAll.qml
+ src/app/qml/actions/Share.qml
+ src/app/qml/actions/Undo.qml
+ src/app/session-storage.cpp
+ src/app/session-storage.h
+ src/app/single-instance-manager.cpp
+ src/app/single-instance-manager.h
+ src/app/webbrowser/bookmarks-folder-model.cpp
+ src/app/webbrowser/bookmarks-folder-model.h
+ src/app/webbrowser/bookmarks-folderlist-model.cpp
+ src/app/webbrowser/bookmarks-folderlist-model.h
+ src/app/webbrowser/bookmarks-model.cpp
+ src/app/webbrowser/bookmarks-model.h
+ src/app/webbrowser/history-domain-model.cpp
+ src/app/webbrowser/history-domain-model.h
+ src/app/webbrowser/history-domainlist-model.cpp
+ src/app/webbrowser/history-domainlist-model.h
+ src/app/webbrowser/history-lastvisitdatelist-model.cpp
+ src/app/webbrowser/history-lastvisitdatelist-model.h
+ src/app/webbrowser/history-model.cpp
+ src/app/webbrowser/history-model.h
+ src/app/webbrowser/limit-proxy-model.cpp
+ src/app/webbrowser/limit-proxy-model.h
+ src/app/webbrowser/morph-browser.cpp
+ src/app/webbrowser/morph-browser.h
+ src/app/webbrowser/qml/AddressBar.qml
+ src/app/webbrowser/qml/BookmarkOptions.qml
+ src/app/webbrowser/qml/BookmarksFoldersView.qml
+ src/app/webbrowser/qml/BookmarksFoldersViewWide.qml
+ src/app/webbrowser/qml/BookmarksModelUtils.js
+ src/app/webbrowser/qml/BookmarksView.qml
+ src/app/webbrowser/qml/BookmarksViewWide.qml
+ src/app/webbrowser/qml/BottomEdgeHandle.qml
+ src/app/webbrowser/qml/Browser.qml
+ src/app/webbrowser/qml/BrowserTab.qml
+ src/app/webbrowser/qml/Chrome.qml
+ src/app/webbrowser/qml/ContentDownloadDialog.qml
+ src/app/webbrowser/qml/ContextMenuWide.qml
+ src/app/webbrowser/qml/DraggableUrlDelegateWide.qml
+ src/app/webbrowser/qml/ExpandedHistoryView.qml
+ src/app/webbrowser/qml/Highlight.js
+ src/app/webbrowser/qml/HistorySectionDelegate.qml
+ src/app/webbrowser/qml/HistoryView.qml
+ src/app/webbrowser/qml/HistoryViewWide.qml
+ src/app/webbrowser/qml/HistoryViewWithExpansion.qml
+ src/app/webbrowser/qml/HoveredUrlLabel.qml
+ src/app/webbrowser/qml/ListViewHighlight.qml
+ src/app/webbrowser/qml/NavigationBar.qml
+ src/app/webbrowser/qml/NewPrivateTabView.qml
+ src/app/webbrowser/qml/NewTabView.qml
+ src/app/webbrowser/qml/NewTabViewWide.qml
+ src/app/webbrowser/qml/PreviewManager.qml
+ src/app/webbrowser/qml/SadTab.qml
+ src/app/webbrowser/qml/SearchEngines.qml
+ src/app/webbrowser/qml/SearchSuggestions.qml
+ src/app/webbrowser/qml/SecurityCertificatePopover.qml
+ src/app/webbrowser/qml/SettingsDeviceSelector.qml
+ src/app/webbrowser/qml/SettingsPage.qml
+ src/app/webbrowser/qml/Suggestion.qml
+ src/app/webbrowser/qml/Suggestions.qml
+ src/app/webbrowser/qml/TabChrome.qml
+ src/app/webbrowser/qml/TabComponent.qml
+ src/app/webbrowser/qml/TabItem.qml
+ src/app/webbrowser/qml/TabPreview.qml
+ src/app/webbrowser/qml/TabsBar.qml
+ src/app/webbrowser/qml/TabsList.qml
+ src/app/webbrowser/qml/Toolbar.qml
+ src/app/webbrowser/qml/ToolbarAction.qml
+ src/app/webbrowser/qml/TopSitesModel.qml
+ src/app/webbrowser/qml/UrlDelegate.qml
+ src/app/webbrowser/qml/UrlDelegateWide.qml
+ src/app/webbrowser/qml/UrlPreviewDelegate.qml
+ src/app/webbrowser/qml/UrlPreviewGrid.qml
+ src/app/webbrowser/qml/morph-browser.qml
+ src/app/webbrowser/reparenter.cpp
+ src/app/webbrowser/reparenter.h
+ src/app/webbrowser/searchengine.cpp
+ src/app/webbrowser/searchengine.h
+ src/app/webbrowser/tabs-model.cpp
+ src/app/webbrowser/tabs-model.h
+ src/app/webbrowser/text-search-filter-model.cpp
+ src/app/webbrowser/text-search-filter-model.h
+ src/app/webcontainer/assets/webapp-specific-page-metadata-collector.js
+ src/app/webcontainer/chrome-cookie-store.cpp
+ src/app/webcontainer/chrome-cookie-store.h
+ src/app/webcontainer/cookie-store.cpp
+ src/app/webcontainer/cookie-store.h
+ src/app/webcontainer/intent-parser.cpp
+ src/app/webcontainer/intent-parser.h
+ src/app/webcontainer/local-cookie-store.cpp
+ src/app/webcontainer/local-cookie-store.h
+ src/app/webcontainer/online-accounts-cookie-store.cpp
+ src/app/webcontainer/online-accounts-cookie-store.h
+ src/app/webcontainer/oxide-cookie-helper.cpp
+ src/app/webcontainer/oxide-cookie-helper.h
+ src/app/webcontainer/qml/AccountChooserDialog.qml
+ src/app/webcontainer/qml/AccountErrorScreen.qml
+ src/app/webcontainer/qml/AccountItem.qml
+ src/app/webcontainer/qml/AccountsLogic.qml
+ src/app/webcontainer/qml/AccountsPage.qml
+ src/app/webcontainer/qml/AccountsSplashScreen.qml
+ src/app/webcontainer/qml/Chrome.qml
+ src/app/webcontainer/qml/ColorUtils.js
+ src/app/webcontainer/qml/ContentDownloadDialog.qml
+ src/app/webcontainer/qml/ContentPickerDialog.qml
+ src/app/webcontainer/qml/ContextMenuMobile.qml
+ src/app/webcontainer/qml/ContextMenuWide.qml
+ src/app/webcontainer/qml/OnlineAccountsController.qml
+ src/app/webcontainer/qml/PopupWindowController.qml
+ src/app/webcontainer/qml/PopupWindowOverlay.qml
+ src/app/webcontainer/qml/SadPage.qml
+ src/app/webcontainer/qml/SplashScreen.qml
+ src/app/webcontainer/qml/WebApp.qml
+ src/app/webcontainer/qml/WebViewImplOxide.qml
+ src/app/webcontainer/qml/WebappContainerWebview.qml
+ src/app/webcontainer/qml/WebappWebview.qml
+ src/app/webcontainer/qml/webapp-container.qml
+ src/app/webcontainer/scheme-filter.cpp
+ src/app/webcontainer/scheme-filter.h
+ src/app/webcontainer/session-utils.cpp
+ src/app/webcontainer/session-utils.h
+ src/app/webcontainer/url-pattern-utils.cpp
+ src/app/webcontainer/url-pattern-utils.h
+ src/app/webcontainer/webapp-container-helper.cpp
+ src/app/webcontainer/webapp-container-helper.h
+ src/app/webcontainer/webapp-container.cpp
+ src/app/webcontainer/webapp-container.h
+ tests/unittests/bookmarks-folder-model/tst_BookmarksFolderModelTests.cpp
+ tests/unittests/bookmarks-folderlist-model/tst_BookmarksFolderListModelTests.cpp
+ tests/unittests/bookmarks-model/tst_BookmarksModelTests.cpp
+ tests/unittests/container-url-patterns/tst_ContainerUrlPatternsTests.cpp
+ tests/unittests/cookie-store/tst_CookieStore.cpp
+ tests/unittests/domain-utils/tst_DomainUtilsTests.cpp
+ tests/unittests/downloads-model/tst_DownloadsModelTests.cpp
+ tests/unittests/favicon-fetcher/tst_FaviconFetcherTests.cpp
+ tests/unittests/history-domain-model/tst_HistoryDomainModelTests.cpp
+ tests/unittests/history-domainlist-model/tst_HistoryDomainListModelTests.cpp
+ tests/unittests/history-lastvisitdatelist-model/tst_HistoryLastVisitDateListModelTests.cpp
+ tests/unittests/history-model/tst_HistoryModelTests.cpp
+ tests/unittests/intent-filter/tst_IntentFilterTests.cpp
+ tests/unittests/limit-proxy-model/tst_LimitProxyModelTests.cpp
+ tests/unittests/meminfo/tst_MemInfoTests.cpp
+ tests/unittests/oxide-cookie-helper/tst_OxideCookieHelper.cpp
+ tests/unittests/qml/ReparenterFakeContainer.qml
+ tests/unittests/qml/ReparenterFakeTab.qml
+ tests/unittests/qml/WebbrowserTestCase.qml
+ tests/unittests/qml/tst_AddressBar.qml
+ tests/unittests/qml/tst_BookmarksFoldersViewWide.qml
+ tests/unittests/qml/tst_BookmarksView.qml
+ tests/unittests/qml/tst_BookmarksViewWide.qml
+ tests/unittests/qml/tst_BrowserPage.qml
+ tests/unittests/qml/tst_BrowserTab.qml
+ tests/unittests/qml/tst_BrowserWindow.qml
+ tests/unittests/qml/tst_ChromeController.qml
+ tests/unittests/qml/tst_FileExtensionMapper.qml
+ tests/unittests/qml/tst_HistoryView.qml
+ tests/unittests/qml/tst_HistoryViewWide.qml
+ tests/unittests/qml/tst_HoveredUrlLabel.qml
+ tests/unittests/qml/tst_MorphWebView.qml
+ tests/unittests/qml/tst_NewTabView.qml
+ tests/unittests/qml/tst_NewTabViewWide.qml
+ tests/unittests/qml/tst_PreviewManager.qml
+ tests/unittests/qml/tst_QmlTests.cpp
+ tests/unittests/qml/tst_Reparenter.qml
+ tests/unittests/qml/tst_SearchEngines.qml
+ tests/unittests/qml/tst_SettingsPage.qml
+ tests/unittests/qml/tst_Suggestions.qml
+ tests/unittests/qml/tst_WebProcessMonitor.qml
+ tests/unittests/search-engine/tst_SearchEngineTests.cpp
+ tests/unittests/session-storage/tst_SessionStorageTests.cpp
+ tests/unittests/session-utils/tst_SessionUtilsTests.cpp
+ tests/unittests/single-instance-manager/tst_SingleInstanceManagerTests.cpp
+ tests/unittests/tabs-model/tst_TabsModelTests.cpp
+ tests/unittests/text-search-filter-model/tst_TextSearchFilterModelTests.cpp
+ tests/unittests/url-utils/tst_UrlUtilsTests.cpp
+ tests/unittests/webapp-container-color-helper/tst_WebappContainerColorTests.cpp
+ tests/unittests/webapp-container-hook/tst_WebappContainerHookTests.cpp
+Copyright: 2013, Canonical Ltd.
+  2013-2014, Canonical Ltd.
+  2013-2015, Canonical Ltd.
+  2013-2016, Canonical Ltd.
+  2013-2017, Canonical Ltd.
+  2014, 2016, Canonical Ltd.
+  2014, Canonical Ltd.
+  2014-2015, Canonical Ltd.
+  2014-2016, Canonical Ltd.
+  2014-2017, Canonical Ltd.
+  2015, Canonical Ltd.
+  2015-2016, Canonical Ltd.
+  2015-2017, Canonical Ltd.
+  2016, Canonical Ltd.
+License: GPL-3
+
+Files: .gitignore
+ AUTHORS
+ CMakeLists.txt
+ ChangeLog
+ README.md
+ click-hooks/CMakeLists.txt
+ click-hooks/webapp-container.hook.in
+ clickable.yaml
+ cmake/ParseArguments.cmake
+ cmake/qt5.cmake
+ cmake/ubuntu-arm-linux-gnueabihf.cmake
+ cmake_uninstall.cmake.in
+ doc/CMakeLists.txt
+ doc/css/custom.css
+ doc/morph-web.qdocconf
+ morph-browser-splash.svg
+ morph-browser.svg
+ po/CMakeLists.txt
+ po/LINGUAS
+ po/POTFILES.in
+ src/CMakeLists.txt
+ src/Morph/CMakeLists.txt
+ src/Morph/Web/CMakeLists.txt
+ src/Morph/Web/assets/scrollbar-theme.js
+ src/Morph/Web/assets/select_overrides.js
+ src/Morph/Web/qml/qmldir
+ src/app/CMakeLists.txt
+ src/app/input-method-handler.cpp
+ src/app/input-method-handler.h
+ src/app/qml/ActiveDownloadsSingleton.qml
+ src/app/qml/ZoomControls.qml
+ src/app/qml/qmldir
+ src/app/webbrowser/CMakeLists.txt
+ src/app/webbrowser/manifest.json.in
+ src/app/webbrowser/morph-browser-content-hub.json
+ src/app/webbrowser/morph-browser.apparmor
+ src/app/webbrowser/morph-browser.desktop.in.in
+ src/app/webbrowser/morph-browser.url-dispatcher
+ src/app/webbrowser/qml/qmldir
+ src/app/webbrowser/scripts/widevine_tool.sh.in
+ src/app/webbrowser/searchengines/baidu.xml
+ src/app/webbrowser/searchengines/bing.xml
+ src/app/webbrowser/searchengines/brave.xml
+ src/app/webbrowser/searchengines/duckduckgo-html-only.xml
+ src/app/webbrowser/searchengines/duckduckgo.xml
+ src/app/webbrowser/searchengines/ecosia.xml
+ src/app/webbrowser/searchengines/google.xml
+ src/app/webbrowser/searchengines/lilo.xml
+ src/app/webbrowser/searchengines/metager-de.xml
+ src/app/webbrowser/searchengines/metager-en.xml
+ src/app/webbrowser/searchengines/qwant.xml
+ src/app/webbrowser/searchengines/qwantjunior.xml
+ src/app/webbrowser/searchengines/startpage.xml
+ src/app/webbrowser/searchengines/wikipedia.xml
+ src/app/webbrowser/searchengines/yahoo.xml
+ src/app/webcontainer/CMakeLists.txt
+ tests/CMakeLists.txt
+ tests/unittests/CMakeLists.txt
+ tests/unittests/bookmarks-folder-model/CMakeLists.txt
+ tests/unittests/bookmarks-folderlist-model/CMakeLists.txt
+ tests/unittests/bookmarks-model/CMakeLists.txt
+ tests/unittests/container-url-patterns/CMakeLists.txt
+ tests/unittests/cookie-store/CMakeLists.txt
+ tests/unittests/domain-utils/CMakeLists.txt
+ tests/unittests/downloads-model/CMakeLists.txt
+ tests/unittests/favicon-fetcher/CMakeLists.txt
+ tests/unittests/history-domain-model/CMakeLists.txt
+ tests/unittests/history-domainlist-model/CMakeLists.txt
+ tests/unittests/history-lastvisitdatelist-model/CMakeLists.txt
+ tests/unittests/history-model/CMakeLists.txt
+ tests/unittests/intent-filter/CMakeLists.txt
+ tests/unittests/limit-proxy-model/CMakeLists.txt
+ tests/unittests/meminfo/CMakeLists.txt
+ tests/unittests/oxide-cookie-helper/CMakeLists.txt
+ tests/unittests/qml/CMakeLists.txt
+ tests/unittests/search-engine/CMakeLists.txt
+ tests/unittests/session-storage/CMakeLists.txt
+ tests/unittests/session-utils/CMakeLists.txt
+ tests/unittests/single-instance-manager/CMakeLists.txt
+ tests/unittests/tabs-model/CMakeLists.txt
+ tests/unittests/text-search-filter-model/CMakeLists.txt
+ tests/unittests/url-utils/CMakeLists.txt
+ tests/unittests/webapp-container-color-helper/CMakeLists.txt
+ tests/unittests/webapp-container-hook/CMakeLists.txt
+Copyright: 2013-2017, Canonical Ltd.
+License: GPL-3
+Comment:
+ Files listed above lack license headers. Assuming same copyright
+ holder and license as used for the majority of other code files.
+
+Files: src/Morph/Web/assets/handle@27.png
+ src/app/assets/stock_link.svg
+ src/app/webbrowser/assets/bottom_edge_hint@27.png
+ src/app/webbrowser/assets/broken_lock@27.png
+ src/app/webbrowser/assets/private-browsing-exit.svg
+ src/app/webbrowser/assets/stock_website.png
+ src/app/webbrowser/assets/tab-artwork.png
+ src/app/webbrowser/assets/tab-error@27.png
+ src/app/webbrowser/assets/tab-shadow-narrow@27.png
+ src/app/webbrowser/assets/toolbar-dropshadow.png
+ src/app/webcontainer/assets/stock_link.svg
+ src/app/webcontainer/assets/tab-error@27.png
+Copyright: 2013 Canonical Ltd.
+License: CC-BY-SA-3.0
+Comment:
+ In upstream's debian/ folder, these files are attribute
+ as given above. The upstream sources don't necessarily provide
+ this information.
+
+Files: po/*.po
+ po/morph-browser.pot
+Copyright: 2013-2014, Rosetta Contributors and Canonical Ltd.
+ 2013-2017, Canonical Ltd.
+ 2013, Rosetta Contributors and Canonical Ltd.
+ 2014, Rosetta Contributors and Canonical Ltd.
+ 2015, Rosetta Contributors and Canonical Ltd.
+ 2016, Rosetta Contributors and Canonical Ltd.
+ 2017, Rosetta Contributors and Canonical Ltd.
+ 2019-2022, UBports Foundation
+License: GPL-3
+Comment:
+ Applying same license as use for majority of code files.
+ .
+ Assuming 2019-2022 as 'years' for copyright holdership
+ of the UBports Foundation.
+
+Files: src/Morph/Web/qml/MorphSelectOverrideDialog.qml
+ src/app/browser-utils.cpp
+ src/app/browser-utils.h
+ src/app/domain-permissions-model.cpp
+ src/app/domain-permissions-model.h
+ src/app/domain-settings-model.cpp
+ src/app/domain-settings-model.h
+ src/app/domain-settings-sorted-model.cpp
+ src/app/domain-settings-sorted-model.h
+ src/app/domain-settings-user-agents-model.cpp
+ src/app/domain-settings-user-agents-model.h
+ src/app/qml/AllowCustomSchemesDialog.qml
+ src/app/qml/AllowOrBlockDomainDialog.qml
+ src/app/qml/ContentExportDialog.qml
+ src/app/qml/CustomUserAgentsPage.qml
+ src/app/qml/CustomizedRadioButton.qml
+ src/app/qml/DomainPermissionsPage.qml
+ src/app/qml/DomainSettingsPage.qml
+ src/app/qml/EditCustomUserAgentDialog.qml
+ src/app/qml/IconWithColorOverlay.qml
+ src/app/qml/NavHistoryPopup.qml
+ src/app/qml/SimpleDownloadDelegate.qml
+ src/app/qml/RedrawOrchestrator.qml
+ src/app/webbrowser/qml/SettingsPluginsPage.qml
+ src/app/webbrowser/qml/widevine/WidevineInstallerWizard.qml
+ src/app/webcontainer/qml/WebappSettingsPage.qml
+ src/app/widevine-plugin-helper-consts.h.in
+ src/app/widevine-plugin-helper.cpp
+ src/app/widevine-plugin-helper.h
+Copyright: 2020, UBports Foundation
+  2021, UBports Foundation
+  2026, UBports Foundation
+License: GPL-3
+
+Files: cmake/EnableCoverageReport.cmake
+ cmake/FindLcov.cmake
+ cmake/Findgcovr.cmake
+Copyright: 2010, Johannes Wienke <jwienke at techfak dot uni-bielefeld dot de>
+  2011, Johannes Wienke <jwienke at techfak dot uni-bielefeld dot de>
+License: GPL-2+
+
+Files: src/app/webbrowser/assets/readability-readerable.js
+ src/app/webbrowser/assets/readability.js
+Copyright: 2010, Arc90 Inc
+License: Apache-2.0
+
+Files: src/app/qml/DownloadsDialog.qml
+Copyright: 2015-2016, Canonical Ltd.
+  2021, UBports Foundation
+License: GPL-3
+
+Files: src/app/url-utils.cpp
+ src/app/url-utils.h
+Copyright: 2019, Chris Clime
+License: GPL-3
+
+Files: src/app/webbrowser/scripts/widevine_fixup.py
+Copyright: 2023, David Buchanan
+License: Expat
+
+Files: doc/css/qtquick.css
+Copyright: 2013, Canonical Ltd.
+License: LGPL-3
+
+Files: doc/css/base.css
+Copyright: 2011, Canonical Ltd.
+License: LGPL-3
+Comment:
+ Assuming same license as for qtquick.css
+
+Files: debian/*
+Copyright: 2013-2017, Canonical Ltd.
+  2023-2026, Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
+License: GPL-3
+
+License: Apache-2.0
+ Licensed under the Apache License, Version 2.0 (the "License");
+ you may not use this file except in compliance with the License.
+ You may obtain a copy of the License at
+ .
+     http://www.apache.org/licenses/LICENSE-2.0
+ .
+ Unless required by applicable law or agreed to in writing, software
+ distributed under the License is distributed on an "AS IS" BASIS,
+ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ See the License for the specific language governing permissions and
+ limitations under the License.
+ .
+ On Debian systems, the complete text of the Apache 2.0 license can be found
+ in `/usr/share/common-licenses/Apache-2.0'.
+
+License: CC-BY-SA-3.0
+ Creative Commons Legal Code
+ .
+ Attribution-ShareAlike 3.0 Unported
+ .
+     CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE
+     LEGAL SERVICES. DISTRIBUTION OF THIS LICENSE DOES NOT CREATE AN
+     ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS
+     INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES
+     REGARDING THE INFORMATION PROVIDED, AND DISCLAIMS LIABILITY FOR
+     DAMAGES RESULTING FROM ITS USE.
+ .
+ License
+ .
+ THE WORK (AS DEFINED BELOW) IS PROVIDED UNDER THE TERMS OF THIS CREATIVE
+ COMMONS PUBLIC LICENSE ("CCPL" OR "LICENSE"). THE WORK IS PROTECTED BY
+ COPYRIGHT AND/OR OTHER APPLICABLE LAW. ANY USE OF THE WORK OTHER THAN AS
+ AUTHORIZED UNDER THIS LICENSE OR COPYRIGHT LAW IS PROHIBITED.
+ .
+ BY EXERCISING ANY RIGHTS TO THE WORK PROVIDED HERE, YOU ACCEPT AND AGREE
+ TO BE BOUND BY THE TERMS OF THIS LICENSE. TO THE EXTENT THIS LICENSE MAY
+ BE CONSIDERED TO BE A CONTRACT, THE LICENSOR GRANTS YOU THE RIGHTS
+ CONTAINED HERE IN CONSIDERATION OF YOUR ACCEPTANCE OF SUCH TERMS AND
+ CONDITIONS.
+ .
+ 1. Definitions
+ .
+  a. "Adaptation" means a work based upon the Work, or upon the Work and
+     other pre-existing works, such as a translation, adaptation,
+     derivative work, arrangement of music or other alterations of a
+     literary or artistic work, or phonogram or performance and includes
+     cinematographic adaptations or any other form in which the Work may be
+     recast, transformed, or adapted including in any form recognizably
+     derived from the original, except that a work that constitutes a
+     Collection will not be considered an Adaptation for the purpose of
+     this License. For the avoidance of doubt, where the Work is a musical
+     work, performance or phonogram, the synchronization of the Work in
+     timed-relation with a moving image ("synching") will be considered an
+     Adaptation for the purpose of this License.
+  b. "Collection" means a collection of literary or artistic works, such as
+     encyclopedias and anthologies, or performances, phonograms or
+     broadcasts, or other works or subject matter other than works listed
+     in Section 1(f) below, which, by reason of the selection and
+     arrangement of their contents, constitute intellectual creations, in
+     which the Work is included in its entirety in unmodified form along
+     with one or more other contributions, each constituting separate and
+     independent works in themselves, which together are assembled into a
+     collective whole. A work that constitutes a Collection will not be
+     considered an Adaptation (as defined below) for the purposes of this
+     License.
+  c. "Creative Commons Compatible License" means a license that is listed
+     at https://creativecommons.org/compatiblelicenses that has been
+     approved by Creative Commons as being essentially equivalent to this
+     License, including, at a minimum, because that license: (i) contains
+     terms that have the same purpose, meaning and effect as the License
+     Elements of this License; and, (ii) explicitly permits the relicensing
+     of adaptations of works made available under that license under this
+     License or a Creative Commons jurisdiction license with the same
+     License Elements as this License.
+  d. "Distribute" means to make available to the public the original and
+     copies of the Work or Adaptation, as appropriate, through sale or
+     other transfer of ownership.
+  e. "License Elements" means the following high-level license attributes
+     as selected by Licensor and indicated in the title of this License:
+     Attribution, ShareAlike.
+  f. "Licensor" means the individual, individuals, entity or entities that
+     offer(s) the Work under the terms of this License.
+  g. "Original Author" means, in the case of a literary or artistic work,
+     the individual, individuals, entity or entities who created the Work
+     or if no individual or entity can be identified, the publisher; and in
+     addition (i) in the case of a performance the actors, singers,
+     musicians, dancers, and other persons who act, sing, deliver, declaim,
+     play in, interpret or otherwise perform literary or artistic works or
+     expressions of folklore; (ii) in the case of a phonogram the producer
+     being the person or legal entity who first fixes the sounds of a
+     performance or other sounds; and, (iii) in the case of broadcasts, the
+     organization that transmits the broadcast.
+  h. "Work" means the literary and/or artistic work offered under the terms
+     of this License including without limitation any production in the
+     literary, scientific and artistic domain, whatever may be the mode or
+     form of its expression including digital form, such as a book,
+     pamphlet and other writing; a lecture, address, sermon or other work
+     of the same nature; a dramatic or dramatico-musical work; a
+     choreographic work or entertainment in dumb show; a musical
+     composition with or without words; a cinematographic work to which are
+     assimilated works expressed by a process analogous to cinematography;
+     a work of drawing, painting, architecture, sculpture, engraving or
+     lithography; a photographic work to which are assimilated works
+     expressed by a process analogous to photography; a work of applied
+     art; an illustration, map, plan, sketch or three-dimensional work
+     relative to geography, topography, architecture or science; a
+     performance; a broadcast; a phonogram; a compilation of data to the
+     extent it is protected as a copyrightable work; or a work performed by
+     a variety or circus performer to the extent it is not otherwise
+     considered a literary or artistic work.
+  i. "You" means an individual or entity exercising rights under this
+     License who has not previously violated the terms of this License with
+     respect to the Work, or who has received express permission from the
+     Licensor to exercise rights under this License despite a previous
+     violation.
+  j. "Publicly Perform" means to perform public recitations of the Work and
+     to communicate to the public those public recitations, by any means or
+     process, including by wire or wireless means or public digital
+     performances; to make available to the public Works in such a way that
+     members of the public may access these Works from a place and at a
+     place individually chosen by them; to perform the Work to the public
+     by any means or process and the communication to the public of the
+     performances of the Work, including by public digital performance; to
+     broadcast and rebroadcast the Work by any means including signs,
+     sounds or images.
+  k. "Reproduce" means to make copies of the Work by any means including
+     without limitation by sound or visual recordings and the right of
+     fixation and reproducing fixations of the Work, including storage of a
+     protected performance or phonogram in digital form or other electronic
+     medium.
+ .
+ 2. Fair Dealing Rights. Nothing in this License is intended to reduce,
+ limit, or restrict any uses free from copyright or rights arising from
+ limitations or exceptions that are provided for in connection with the
+ copyright protection under copyright law or other applicable laws.
+ .
+ 3. License Grant. Subject to the terms and conditions of this License,
+ Licensor hereby grants You a worldwide, royalty-free, non-exclusive,
+ perpetual (for the duration of the applicable copyright) license to
+ exercise the rights in the Work as stated below:
+ .
+  a. to Reproduce the Work, to incorporate the Work into one or more
+     Collections, and to Reproduce the Work as incorporated in the
+     Collections;
+  b. to create and Reproduce Adaptations provided that any such Adaptation,
+     including any translation in any medium, takes reasonable steps to
+     clearly label, demarcate or otherwise identify that changes were made
+     to the original Work. For example, a translation could be marked "The
+     original work was translated from English to Spanish," or a
+     modification could indicate "The original work has been modified.";
+  c. to Distribute and Publicly Perform the Work including as incorporated
+     in Collections; and,
+  d. to Distribute and Publicly Perform Adaptations.
+  e. For the avoidance of doubt:
+ .
+      i. Non-waivable Compulsory License Schemes. In those jurisdictions in
+         which the right to collect royalties through any statutory or
+         compulsory licensing scheme cannot be waived, the Licensor
+         reserves the exclusive right to collect such royalties for any
+         exercise by You of the rights granted under this License;
+     ii. Waivable Compulsory License Schemes. In those jurisdictions in
+         which the right to collect royalties through any statutory or
+         compulsory licensing scheme can be waived, the Licensor waives the
+         exclusive right to collect such royalties for any exercise by You
+         of the rights granted under this License; and,
+    iii. Voluntary License Schemes. The Licensor waives the right to
+         collect royalties, whether individually or, in the event that the
+         Licensor is a member of a collecting society that administers
+         voluntary licensing schemes, via that society, from any exercise
+         by You of the rights granted under this License.
+ .
+ The above rights may be exercised in all media and formats whether now
+ known or hereafter devised. The above rights include the right to make
+ such modifications as are technically necessary to exercise the rights in
+ other media and formats. Subject to Section 8(f), all rights not expressly
+ granted by Licensor are hereby reserved.
+ .
+ 4. Restrictions. The license granted in Section 3 above is expressly made
+ subject to and limited by the following restrictions:
+ .
+  a. You may Distribute or Publicly Perform the Work only under the terms
+     of this License. You must include a copy of, or the Uniform Resource
+     Identifier (URI) for, this License with every copy of the Work You
+     Distribute or Publicly Perform. You may not offer or impose any terms
+     on the Work that restrict the terms of this License or the ability of
+     the recipient of the Work to exercise the rights granted to that
+     recipient under the terms of the License. You may not sublicense the
+     Work. You must keep intact all notices that refer to this License and
+     to the disclaimer of warranties with every copy of the Work You
+     Distribute or Publicly Perform. When You Distribute or Publicly
+     Perform the Work, You may not impose any effective technological
+     measures on the Work that restrict the ability of a recipient of the
+     Work from You to exercise the rights granted to that recipient under
+     the terms of the License. This Section 4(a) applies to the Work as
+     incorporated in a Collection, but this does not require the Collection
+     apart from the Work itself to be made subject to the terms of this
+     License. If You create a Collection, upon notice from any Licensor You
+     must, to the extent practicable, remove from the Collection any credit
+     as required by Section 4(c), as requested. If You create an
+     Adaptation, upon notice from any Licensor You must, to the extent
+     practicable, remove from the Adaptation any credit as required by
+     Section 4(c), as requested.
+  b. You may Distribute or Publicly Perform an Adaptation only under the
+     terms of: (i) this License; (ii) a later version of this License with
+     the same License Elements as this License; (iii) a Creative Commons
+     jurisdiction license (either this or a later license version) that
+     contains the same License Elements as this License (e.g.,
+     Attribution-ShareAlike 3.0 US)); (iv) a Creative Commons Compatible
+     License. If you license the Adaptation under one of the licenses
+     mentioned in (iv), you must comply with the terms of that license. If
+     you license the Adaptation under the terms of any of the licenses
+     mentioned in (i), (ii) or (iii) (the "Applicable License"), you must
+     comply with the terms of the Applicable License generally and the
+     following provisions: (I) You must include a copy of, or the URI for,
+     the Applicable License with every copy of each Adaptation You
+     Distribute or Publicly Perform; (II) You may not offer or impose any
+     terms on the Adaptation that restrict the terms of the Applicable
+     License or the ability of the recipient of the Adaptation to exercise
+     the rights granted to that recipient under the terms of the Applicable
+     License; (III) You must keep intact all notices that refer to the
+     Applicable License and to the disclaimer of warranties with every copy
+     of the Work as included in the Adaptation You Distribute or Publicly
+     Perform; (IV) when You Distribute or Publicly Perform the Adaptation,
+     You may not impose any effective technological measures on the
+     Adaptation that restrict the ability of a recipient of the Adaptation
+     from You to exercise the rights granted to that recipient under the
+     terms of the Applicable License. This Section 4(b) applies to the
+     Adaptation as incorporated in a Collection, but this does not require
+     the Collection apart from the Adaptation itself to be made subject to
+     the terms of the Applicable License.
+  c. If You Distribute, or Publicly Perform the Work or any Adaptations or
+     Collections, You must, unless a request has been made pursuant to
+     Section 4(a), keep intact all copyright notices for the Work and
+     provide, reasonable to the medium or means You are utilizing: (i) the
+     name of the Original Author (or pseudonym, if applicable) if supplied,
+     and/or if the Original Author and/or Licensor designate another party
+     or parties (e.g., a sponsor institute, publishing entity, journal) for
+     attribution ("Attribution Parties") in Licensor's copyright notice,
+     terms of service or by other reasonable means, the name of such party
+     or parties; (ii) the title of the Work if supplied; (iii) to the
+     extent reasonably practicable, the URI, if any, that Licensor
+     specifies to be associated with the Work, unless such URI does not
+     refer to the copyright notice or licensing information for the Work;
+     and (iv) , consistent with Ssection 3(b), in the case of an
+     Adaptation, a credit identifying the use of the Work in the Adaptation
+     (e.g., "French translation of the Work by Original Author," or
+     "Screenplay based on original Work by Original Author"). The credit
+     required by this Section 4(c) may be implemented in any reasonable
+     manner; provided, however, that in the case of a Adaptation or
+     Collection, at a minimum such credit will appear, if a credit for all
+     contributing authors of the Adaptation or Collection appears, then as
+     part of these credits and in a manner at least as prominent as the
+     credits for the other contributing authors. For the avoidance of
+     doubt, You may only use the credit required by this Section for the
+     purpose of attribution in the manner set out above and, by exercising
+     Your rights under this License, You may not implicitly or explicitly
+     assert or imply any connection with, sponsorship or endorsement by the
+     Original Author, Licensor and/or Attribution Parties, as appropriate,
+     of You or Your use of the Work, without the separate, express prior
+     written permission of the Original Author, Licensor and/or Attribution
+     Parties.
+  d. Except as otherwise agreed in writing by the Licensor or as may be
+     otherwise permitted by applicable law, if You Reproduce, Distribute or
+     Publicly Perform the Work either by itself or as part of any
+     Adaptations or Collections, You must not distort, mutilate, modify or
+     take other derogatory action in relation to the Work which would be
+     prejudicial to the Original Author's honor or reputation. Licensor
+     agrees that in those jurisdictions (e.g. Japan), in which any exercise
+     of the right granted in Section 3(b) of this License (the right to
+     make Adaptations) would be deemed to be a distortion, mutilation,
+     modification or other derogatory action prejudicial to the Original
+     Author's honor and reputation, the Licensor will waive or not assert,
+     as appropriate, this Section, to the fullest extent permitted by the
+     applicable national law, to enable You to reasonably exercise Your
+     right under Section 3(b) of this License (right to make Adaptations)
+     but not otherwise.
+ .
+ 5. Representations, Warranties and Disclaimer
+ .
+ UNLESS OTHERWISE MUTUALLY AGREED TO BY THE PARTIES IN WRITING, LICENSOR
+ OFFERS THE WORK AS-IS AND MAKES NO REPRESENTATIONS OR WARRANTIES OF ANY
+ KIND CONCERNING THE WORK, EXPRESS, IMPLIED, STATUTORY OR OTHERWISE,
+ INCLUDING, WITHOUT LIMITATION, WARRANTIES OF TITLE, MERCHANTIBILITY,
+ FITNESS FOR A PARTICULAR PURPOSE, NONINFRINGEMENT, OR THE ABSENCE OF
+ LATENT OR OTHER DEFECTS, ACCURACY, OR THE PRESENCE OF ABSENCE OF ERRORS,
+ WHETHER OR NOT DISCOVERABLE. SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION
+ OF IMPLIED WARRANTIES, SO SUCH EXCLUSION MAY NOT APPLY TO YOU.
+ .
+ 6. Limitation on Liability. EXCEPT TO THE EXTENT REQUIRED BY APPLICABLE
+ LAW, IN NO EVENT WILL LICENSOR BE LIABLE TO YOU ON ANY LEGAL THEORY FOR
+ ANY SPECIAL, INCIDENTAL, CONSEQUENTIAL, PUNITIVE OR EXEMPLARY DAMAGES
+ ARISING OUT OF THIS LICENSE OR THE USE OF THE WORK, EVEN IF LICENSOR HAS
+ BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+ .
+ 7. Termination
+ .
+  a. This License and the rights granted hereunder will terminate
+     automatically upon any breach by You of the terms of this License.
+     Individuals or entities who have received Adaptations or Collections
+     from You under this License, however, will not have their licenses
+     terminated provided such individuals or entities remain in full
+     compliance with those licenses. Sections 1, 2, 5, 6, 7, and 8 will
+     survive any termination of this License.
+  b. Subject to the above terms and conditions, the license granted here is
+     perpetual (for the duration of the applicable copyright in the Work).
+     Notwithstanding the above, Licensor reserves the right to release the
+     Work under different license terms or to stop distributing the Work at
+     any time; provided, however that any such election will not serve to
+     withdraw this License (or any other license that has been, or is
+     required to be, granted under the terms of this License), and this
+     License will continue in full force and effect unless terminated as
+     stated above.
+ .
+ 8. Miscellaneous
+ .
+  a. Each time You Distribute or Publicly Perform the Work or a Collection,
+     the Licensor offers to the recipient a license to the Work on the same
+     terms and conditions as the license granted to You under this License.
+  b. Each time You Distribute or Publicly Perform an Adaptation, Licensor
+     offers to the recipient a license to the original Work on the same
+     terms and conditions as the license granted to You under this License.
+  c. If any provision of this License is invalid or unenforceable under
+     applicable law, it shall not affect the validity or enforceability of
+     the remainder of the terms of this License, and without further action
+     by the parties to this agreement, such provision shall be reformed to
+     the minimum extent necessary to make such provision valid and
+     enforceable.
+  d. No term or provision of this License shall be deemed waived and no
+     breach consented to unless such waiver or consent shall be in writing
+     and signed by the party to be charged with such waiver or consent.
+  e. This License constitutes the entire agreement between the parties with
+     respect to the Work licensed here. There are no understandings,
+     agreements or representations with respect to the Work not specified
+     here. Licensor shall not be bound by any additional provisions that
+     may appear in any communication from You. This License may not be
+     modified without the mutual written agreement of the Licensor and You.
+  f. The rights granted under, and the subject matter referenced, in this
+     License were drafted utilizing the terminology of the Berne Convention
+     for the Protection of Literary and Artistic Works (as amended on
+     September 28, 1979), the Rome Convention of 1961, the WIPO Copyright
+     Treaty of 1996, the WIPO Performances and Phonograms Treaty of 1996
+     and the Universal Copyright Convention (as revised on July 24, 1971).
+     These rights and subject matter take effect in the relevant
+     jurisdiction in which the License terms are sought to be enforced
+     according to the corresponding provisions of the implementation of
+     those treaty provisions in the applicable national law. If the
+     standard suite of rights granted under applicable copyright law
+     includes additional rights not granted under this License, such
+     additional rights are deemed to be included in the License; this
+     License is not intended to restrict the license of any rights under
+     applicable law.
+ .
+ .
+ Creative Commons Notice
+ .
+     Creative Commons is not a party to this License, and makes no warranty
+     whatsoever in connection with the Work. Creative Commons will not be
+     liable to You or any party on any legal theory for any damages
+     whatsoever, including without limitation any general, special,
+     incidental or consequential damages arising in connection to this
+     license. Notwithstanding the foregoing two (2) sentences, if Creative
+     Commons has expressly identified itself as the Licensor hereunder, it
+     shall have all rights and obligations of Licensor.
+ .
+     Except for the limited purpose of indicating to the public that the
+     Work is licensed under the CCPL, Creative Commons does not authorize
+     the use by either party of the trademark "Creative Commons" or any
+     related trademark or logo of Creative Commons without the prior
+     written consent of Creative Commons. Any permitted use will be in
+     compliance with Creative Commons' then-current trademark usage
+     guidelines, as may be published on its website or otherwise made
+     available upon request from time to time. For the avoidance of doubt,
+     this trademark restriction does not form part of the License.
+ .
+     Creative Commons may be contacted at https://creativecommons.org/.
+
+License: Expat
+ Permission is hereby granted, free of charge, to any person obtaining
+ a copy of this software and associated documentation files (the
+ "Software"), to deal in the Software without restriction, including
+ without limitation the rights to use, copy, modify, merge, publish,
+ distribute, sublicense, and/or sell copies of the Software, and to
+ permit persons to whom the Software is furnished to do so, subject to
+ the following conditions:
+ .
+ The above copyright notice and this permission notice (including the
+ next paragraph) shall be included in all copies or substantial
+ portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+ NONINFRINGEMENT.  IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS
+ BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+License: GPL-2+
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or
+ (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ You should have received a copy of the GNU General Public License
+ along with this program; if not, write to the
+ Free Software Foundation, Inc.,
+ 31 Milk Street, # 960789, Boston, MA 02196, USA.
+ .
+ On Debian systems, the complete text of the GNU General
+ Public License can be found in `/usr/share/common-licenses/GPL-2'.
+
+License: GPL-3
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation, version 3 of the License.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ You should have received a copy of the GNU General Public License
+ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+ .
+ On Debian systems, the full text of the GNU General Public License
+ version 3 can be found in the file /usr/share/common-licenses/GPL-3.
+
+License: LGPL-3
+ This package is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Lesser General Public
+ License as published by the Free Software Foundation; either
+ version 3 of the License.
+ .
+ This package is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ You should have received a copy of the GNU General Public License
+ along with this program. If not, see <http://www.gnu.org/licenses/>.
+ .
+ On Debian systems, the complete text of the GNU Lesser General
+ Public License can be found in "/usr/share/common-licenses/LGPL-3".

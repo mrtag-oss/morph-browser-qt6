@@ -1,0 +1,106 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+if [ -z "${1:-}" ]; then
+    echo "Command argument is empty"
+    echo "Choose: extract, install, uninstall, clean, license"
+
+    exit 127
+fi
+
+if [ -z "${XDG_CACHE_HOME:-}" ]; then
+    XDG_CACHE_HOME="$HOME/.cache"
+fi
+
+if [ -z "${XDG_DATA_HOME:-}" ]; then
+    XDG_DATA_HOME="$HOME/.local/share"
+fi
+
+WIDEVINE_FILES_DIR="$XDG_CACHE_HOME/morph-browser/widevine-files"
+
+cleanup() {
+    rm -rf "$WIDEVINE_FILES_DIR"
+}
+
+if [ "$1" = "extract" ]; then
+    mkdir -p "$WIDEVINE_FILES_DIR"
+
+    # Fast path 1: If a local libwidevinecdm.so path was passed directly, copy its WidevineCdm directory
+    if [ -n "${2:-}" ] && [ -f "$2" ] && [[ "$(basename "$2")" == "libwidevinecdm.so" ]]; then
+        CANDIDATE_DIR="$(dirname "$2")"
+        CDM_ROOT=""
+        for _ in 1 2 3 4; do
+            if [ -f "$CANDIDATE_DIR/manifest.json" ] || [ -d "$CANDIDATE_DIR/_platform_specific" ]; then
+                CDM_ROOT="$CANDIDATE_DIR"
+                break
+            fi
+            CANDIDATE_DIR="$(dirname "$CANDIDATE_DIR")"
+        done
+        if [ -n "$CDM_ROOT" ] && [ -d "$CDM_ROOT" ]; then
+            echo "Found local WidevineCdm at $CDM_ROOT, copying..."
+            rm -rf "$WIDEVINE_FILES_DIR/WidevineCdm"
+            cp -rL "$CDM_ROOT" "$WIDEVINE_FILES_DIR/WidevineCdm"
+            exit 0
+        fi
+    fi
+
+    # Fast path 2: If Google Chrome with WidevineCdm is already installed on the system, copy it!
+    if [ -d "/opt/google/chrome/WidevineCdm" ] && [ -f "/opt/google/chrome/WidevineCdm/_platform_specific/linux_x64/libwidevinecdm.so" ]; then
+        echo "Found system Google Chrome WidevineCdm, copying..."
+        rm -rf "$WIDEVINE_FILES_DIR/WidevineCdm"
+        cp -rL "/opt/google/chrome/WidevineCdm" "$WIDEVINE_FILES_DIR/WidevineCdm"
+        exit 0
+    fi
+
+    if [ -z "${2:-}" ]; then
+        echo "Command extract requires second argument with the source archive path"
+        exit 2
+    fi
+
+$<$<STREQUAL:@WIDEVINE_ARCH@,x86_64>:
+    if [ "$2" != "$WIDEVINE_FILES_DIR/browser.deb" ] && [ -f "$2" ]; then
+        cp "$2" "$WIDEVINE_FILES_DIR/browser.deb" || mv "$2" "$WIDEVINE_FILES_DIR/browser.deb"
+    fi
+    rm -rf "$WIDEVINE_FILES_DIR/UnpackedBrowser" "$WIDEVINE_FILES_DIR/WidevineCdm"
+    mkdir -p "$WIDEVINE_FILES_DIR/UnpackedBrowser"
+    cd "$WIDEVINE_FILES_DIR"
+    ar x "$WIDEVINE_FILES_DIR/browser.deb"
+    DATA_TAR=""
+    for f in "$WIDEVINE_FILES_DIR"/data.tar.*; do
+        if [ -f "$f" ]; then
+            DATA_TAR="$f"
+            break
+        fi
+    done
+    if [ -z "$DATA_TAR" ]; then
+        echo "Failed to locate data.tar.* inside browser.deb"
+        exit 3
+    fi
+    tar xf "$DATA_TAR" -C "$WIDEVINE_FILES_DIR/UnpackedBrowser" ./opt/google/chrome/WidevineCdm || tar xf "$DATA_TAR" -C "$WIDEVINE_FILES_DIR/UnpackedBrowser" opt/google/chrome/WidevineCdm
+    mv "$WIDEVINE_FILES_DIR/UnpackedBrowser/opt/google/chrome/WidevineCdm" "$WIDEVINE_FILES_DIR/WidevineCdm"
+    rm -f "$WIDEVINE_FILES_DIR"/data.tar.* "$WIDEVINE_FILES_DIR"/control.tar.* "$WIDEVINE_FILES_DIR/debian-binary" "$WIDEVINE_FILES_DIR/browser.deb"
+    rm -rf "$WIDEVINE_FILES_DIR/UnpackedBrowser"
+>
+$<$<STREQUAL:@WIDEVINE_ARCH@,aarch64>:
+    mv "$2" "$WIDEVINE_FILES_DIR/lacros.squashfs"
+    mkdir -p "$WIDEVINE_FILES_DIR/squashfs-root"
+    unsquashfs -d "$WIDEVINE_FILES_DIR/squashfs-root" "$WIDEVINE_FILES_DIR/lacros.squashfs" "WidevineCdm/*"
+    python3 "$(dirname "$0")/widevine_fixup.py" "$WIDEVINE_FILES_DIR/squashfs-root/WidevineCdm/_platform_specific/cros_arm64/libwidevinecdm.so" "$WIDEVINE_FILES_DIR/squashfs-root/WidevineCdm/_platform_specific/cros_arm64/libwidevinecdm.so"
+    mv "$WIDEVINE_FILES_DIR/squashfs-root/WidevineCdm" "$WIDEVINE_FILES_DIR/WidevineCdm"
+>
+elif [ "$1" = "clean" ]; then
+    cleanup
+elif [ "$1" = "install" ]; then
+    mkdir -p "$XDG_DATA_HOME/morph-browser"
+    rm -rf "$XDG_DATA_HOME/morph-browser/WidevineCdm"
+    mv "$WIDEVINE_FILES_DIR/WidevineCdm" "$XDG_DATA_HOME/morph-browser/WidevineCdm"
+    cleanup
+elif [ "$1" = "uninstall" ]; then
+    rm -rf "$XDG_DATA_HOME/morph-browser/WidevineCdm"
+elif [ "$1" = "license" ]; then
+    if [ -f "$WIDEVINE_FILES_DIR/WidevineCdm/LICENSE" ]; then
+        cat "$WIDEVINE_FILES_DIR/WidevineCdm/LICENSE"
+    else
+        echo "Google Chrome Widevine Content Decryption Module License Agreement"
+    fi
+fi

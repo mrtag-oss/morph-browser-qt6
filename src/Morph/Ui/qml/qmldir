@@ -1,0 +1,48 @@
+module Morph.Ui
+plugin morph-ui-plugin
+
+singleton PopupUtils 1.0 PopupUtils.qml
+Action 1.0 Action.qml
+ActionBar 1.0 ActionBar.qml
+ActionList 1.0 ActionList.qml
+ActionManager 1.0 ActionManager.qml
+AbstractButton 1.0 AbstractButton.qml
+ActivityIndicator 1.0 ActivityIndicator.qml
+Button 1.0 Button.qml
+CheckBox 1.0 CheckBox.qml
+Dialog 1.0 Dialog.qml
+Icon 1.0 Icon.qml
+InverseMouseArea 1.0 InverseMouseArea.qml
+Label 1.0 Label.qml
+LayoutPadding 1.0 LayoutPadding.qml
+ListItem 1.0 ListItem.qml
+ListItemActions 1.0 ListItemActions.qml
+ListItemLayout 1.0 ListItemLayout.qml
+MorphNumberAnimation 1.0 MorphNumberAnimation.qml
+MorphShape 1.0 MorphShape.qml
+OptionSelector 1.0 OptionSelector.qml
+OptionSelectorDelegate 1.0 OptionSelectorDelegate.qml
+OrientationHelper 1.0 OrientationHelper.qml
+Page 1.0 Page.qml
+PageHeader 1.0 PageHeader.qml
+Popover 1.0 Popover.qml
+PopupBase 1.0 PopupBase.qml
+ActionSelectionPopover 1.0 ActionSelectionPopover.qml
+ProgressBar 1.0 ProgressBar.qml
+ProgressionSlot 1.0 ProgressionSlot.qml
+Scrollbar 1.0 Scrollbar.qml
+ScrollView 1.0 ScrollView.qml
+Sections 1.0 Sections.qml
+StyleHints 1.0 StyleHints.qml
+StyledItem 1.0 StyledItem.qml
+SwipeArea 1.0 SwipeArea.qml
+Switch 1.0 Switch.qml
+TabsBar 1.0 TabsBar.qml
+TextArea 1.0 TextArea.qml
+TextField 1.0 TextField.qml
+ThinDivider 1.0 ThinDivider.qml
+Standard 1.0 Standard.qml
+Empty 1.0 Empty.qml
+Base 1.0 Base.qml
+Subtitled 1.0 Subtitled.qml
+Caption 1.0 Caption.qml

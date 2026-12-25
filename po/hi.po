@@ -1,0 +1,1822 @@
+# Hindi translation for morph-browser
+# Copyright (c) 2013 Rosetta Contributors and Canonical Ltd 2013
+# This file is distributed under the same license as the morph-browser package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2013.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: morph-browser\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-13 17:30+0200\n"
+"PO-Revision-Date: 2026-07-10 12:01+0000\n"
+"Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
+"Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/morph-"
+"browser/hi/>\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.7.1.dev0\n"
+"X-Launchpad-Export-Date: 2017-04-05 07:15+0000\n"
+
+#: morph-browser.desktop.in:3
+msgid "Morph Browser"
+msgstr "मोर्फ ब्राउज़र"
+
+#: morph-browser.desktop.in:4 src/app/webbrowser/qml-qt5/morph-browser.qml:111
+#: src/app/webbrowser/qml-qt6/morph-browser.qml:110
+#: src/app/webcontainer/qml-qt5/webapp-container.qml:78
+#: src/app/webcontainer/qml-qt6/webapp-container.qml:78
+msgid "Morph Web Browser"
+msgstr "मॉर्फ वेब ब्राउज़र"
+
+#: morph-browser.desktop.in:5
+msgid "Browse the World Wide Web using QtWebEngine"
+msgstr "QtWeb Engine का उपयोग करके वर्ल्ड वाइड वेब ब्राउज़ करें"
+
+#: morph-browser.desktop.in:6
+msgid "Internet;WWW;Browser;Web;Explorer"
+msgstr "इंटरनेट;वेब वेव;ब्राउزر;वेब;इंटर्नेट एक्सप्लोरर"
+
+#: morph-browser.desktop.in:22
+msgid "New Window"
+msgstr "न्यू विंडो"
+
+#: morph-browser.desktop.in:26
+msgid "New Private Window"
+msgstr "नया खाली जानचक्र"
+
+#: src/app/widevine-plugin-helper.cpp:157
+msgid "Failed to get license. Please check the application logs for details"
+msgstr ""
+
+#: src/app/widevine-plugin-helper.cpp:165
+msgid "Failed to copy files"
+msgstr ""
+
+#: src/app/widevine-plugin-helper.cpp:173
+msgid "Failed to delete files"
+msgstr ""
+
+#: src/app/widevine-plugin-helper.cpp:182
+msgid ""
+"Failed to extract widevine. Please check the application logs for details"
+msgstr ""
+
+#: src/app/widevine-plugin-helper.cpp:191
+msgid ""
+"Failed to install widevine. Please check the application logs for details"
+msgstr ""
+
+#: src/app/widevine-plugin-helper.cpp:200
+msgid ""
+"Failed to uninstall widevine. Please check the application logs for details"
+msgstr ""
+
+#: src/app/qml-qt5/actions/Back.qml:23 src/app/qml-qt6/actions/Back.qml:23
+msgid "Back"
+msgstr "पीछे"
+
+#. TRANSLATORS: This is a free-form list of keywords associated to the 'Back' action.
+#. Keywords may actually be sentences, and must be separated by semi-colons.
+#: src/app/qml-qt5/actions/Back.qml:26 src/app/qml-qt6/actions/Back.qml:26
+msgid "Older Page"
+msgstr "पुरानी पृष्ठ"
+
+#: src/app/qml-qt5/actions/BookmarkLink.qml:22
+#: src/app/qml-qt6/actions/BookmarkLink.qml:22
+msgid "Bookmark link"
+msgstr "बुकमार्क लिंक (Bookmark link)"
+
+#: src/app/qml-qt5/actions/Bookmark.qml:23
+#: src/app/qml-qt6/actions/Bookmark.qml:23
+msgid "Bookmark"
+msgstr "मार्कअप"
+
+#. TRANSLATORS: This is a free-form list of keywords associated to the 'Bookmark' action.
+#. Keywords may actually be sentences, and must be separated by semi-colons.
+#: src/app/qml-qt5/actions/Bookmark.qml:26
+#: src/app/qml-qt6/actions/Bookmark.qml:26
+msgid "Add This Page to Bookmarks"
+msgstr "\"यह पृष्ठ किताबों में याद रखने वाला सूची में जोड़ें\""
+
+#: src/app/qml-qt5/actions/ClearHistory.qml:23
+#: src/app/qml-qt6/actions/ClearHistory.qml:23
+msgid "Clear History"
+msgstr "साफ़ इतिहास"
+
+#. TRANSLATORS: This is a free-form list of keywords associated to the 'Clear History' action.
+#. Keywords may actually be sentences, and must be separated by semi-colons.
+#: src/app/qml-qt5/actions/ClearHistory.qml:26
+#: src/app/qml-qt6/actions/ClearHistory.qml:26
+msgid "Clear Navigation History"
+msgstr "स्पष्ट नेविगेशन इतिहास"
+
+#: src/app/qml-qt5/actions/CopyImageLink.qml:22
+#: src/app/qml-qt6/actions/CopyImageLink.qml:22
+msgid "Copy image link"
+msgstr "कॉपी इमेज लिंक"
+
+#: src/app/qml-qt5/actions/CopyImage.qml:22
+#: src/app/qml-qt6/actions/CopyImage.qml:22
+msgid "Copy image"
+msgstr "कॉपी छवि"
+
+#: src/app/qml-qt5/actions/CopyLink.qml:22
+#: src/app/qml-qt6/actions/CopyLink.qml:22
+msgid "Copy link"
+msgstr "कॉपी लिंक"
+
+#: src/app/qml-qt5/actions/Copy.qml:22 src/app/qml-qt6/actions/Copy.qml:22
+#: src/app/webbrowser/qml-qt5/AddressBar.qml:418
+#: src/app/webbrowser/qml-qt6/AddressBar.qml:419
+msgid "Copy"
+msgstr "कॉपी"
+
+#: src/app/qml-qt5/actions/Cut.qml:22 src/app/qml-qt6/actions/Cut.qml:22
+#: src/app/webbrowser/qml-qt5/AddressBar.qml:407
+#: src/app/webbrowser/qml-qt6/AddressBar.qml:408
+msgid "Cut"
+msgstr "काटना"
+
+#: src/app/qml-qt5/actions/Erase.qml:22 src/app/qml-qt6/actions/Erase.qml:22
+msgid "Erase"
+msgstr "मिटाएं"
+
+#: src/app/qml-qt5/actions/FindInPage.qml:23
+#: src/app/qml-qt6/actions/FindInPage.qml:23
+#: src/app/webbrowser/qml-qt5/Browser.qml:843
+#: src/app/webbrowser/qml-qt6/Browser.qml:862
+msgid "Find in page"
+msgstr "पृष्ठ पर खोज करें"
+
+#. TRANSLATORS: This is a free-form list of keywords associated to the 'Find in Page' action.
+#. Keywords may actually be sentences, and must be separated by semi-colons.
+#: src/app/qml-qt5/actions/FindInPage.qml:26
+#: src/app/qml-qt6/actions/FindInPage.qml:26
+msgid "Search in Page"
+msgstr "खोज पृष्ठ"
+
+#: src/app/qml-qt5/actions/Forward.qml:23
+#: src/app/qml-qt6/actions/Forward.qml:23
+msgid "Forward"
+msgstr "अग्र"
+
+#. TRANSLATORS: This is a free-form list of keywords associated to the 'Forward' action.
+#. Keywords may actually be sentences, and must be separated by semi-colons.
+#: src/app/qml-qt5/actions/Forward.qml:26
+#: src/app/qml-qt6/actions/Forward.qml:26
+msgid "Newer Page"
+msgstr "नया पेज"
+
+#: src/app/qml-qt5/actions/GoTo.qml:23 src/app/qml-qt6/actions/GoTo.qml:23
+msgid "Goto"
+msgstr "जाना"
+
+#. TRANSLATORS: This is a free-form list of keywords associated to the 'Goto' action.
+#. Keywords may actually be sentences, and must be separated by semi-colons.
+#: src/app/qml-qt5/actions/GoTo.qml:26 src/app/qml-qt6/actions/GoTo.qml:26
+msgid "Address;URL;www"
+msgstr "स्थान;वेबसाइट;वेब"
+
+#: src/app/qml-qt5/actions/NewTab.qml:23 src/app/qml-qt6/actions/NewTab.qml:23
+#: src/app/webbrowser/qml-qt5/Browser.qml:703
+#: src/app/webbrowser/qml-qt5/TabsBar.qml:88
+#: src/app/webbrowser/qml-qt6/Browser.qml:722
+#: src/app/webbrowser/qml-qt6/TabsBar.qml:87
+msgid "New Tab"
+msgstr "नया टैब"
+
+#. TRANSLATORS: This is a free-form list of keywords associated to the 'New Tab' action.
+#. Keywords may actually be sentences, and must be separated by semi-colons.
+#: src/app/qml-qt5/actions/NewTab.qml:26 src/app/qml-qt6/actions/NewTab.qml:26
+msgid "Open a New Tab"
+msgstr "नया टैब खोलें"
+
+#: src/app/qml-qt5/actions/OpenImageInNewTab.qml:22
+#: src/app/qml-qt6/actions/OpenImageInNewTab.qml:22
+msgid "Open image in new tab"
+msgstr "छवि को नए टैब में खोलें"
+
+#: src/app/qml-qt5/actions/OpenLinkInBrowser.qml:22
+#: src/app/qml-qt6/actions/OpenLinkInBrowser.qml:22
+msgid "Open link in default browser"
+msgstr "लिंक को डिफ़ॉल्ट ब्राउज़र में खोलें"
+
+#: src/app/qml-qt5/actions/OpenLinkInNewBackgroundTab.qml:22
+#: src/app/qml-qt6/actions/OpenLinkInNewBackgroundTab.qml:22
+msgid "Open link in new background tab"
+msgstr "लिंक को नए बैकग्राउंड टैब में खोलें"
+
+#: src/app/qml-qt5/actions/OpenLinkInNewPrivateWindow.qml:22
+#: src/app/qml-qt6/actions/OpenLinkInNewPrivateWindow.qml:22
+msgid "Open link in new private window"
+msgstr "लिंक को नई निजी विंडो में खोलें"
+
+#: src/app/qml-qt5/actions/OpenLinkInNewTab.qml:22
+#: src/app/qml-qt6/actions/OpenLinkInNewTab.qml:22
+msgid "Open link in new tab"
+msgstr "नए टैब में लिंक खोलें"
+
+#: src/app/qml-qt5/actions/OpenLinkInNewWindow.qml:22
+#: src/app/qml-qt6/actions/OpenLinkInNewWindow.qml:22
+msgid "Open link in new window"
+msgstr "नई विंडो में लिंक खोलें"
+
+#: src/app/qml-qt5/actions/OpenVideoInNewTab.qml:22
+#: src/app/qml-qt6/actions/OpenVideoInNewTab.qml:22
+msgid "Open video in new tab"
+msgstr "वीडियो खोलने के लिए नया टैब"
+
+#: src/app/qml-qt5/actions/Paste.qml:22 src/app/qml-qt6/actions/Paste.qml:22
+#: src/app/webbrowser/qml-qt5/AddressBar.qml:429
+#: src/app/webbrowser/qml-qt6/AddressBar.qml:430
+msgid "Paste"
+msgstr "पेस्ट"
+
+#: src/app/qml-qt5/actions/Redo.qml:22 src/app/qml-qt6/actions/Redo.qml:22
+msgid "Redo"
+msgstr "फिर से"
+
+#: src/app/qml-qt5/actions/Reload.qml:23 src/app/qml-qt6/actions/Reload.qml:23
+#: src/app/webbrowser/qml-qt5/SadTab.qml:76
+#: src/app/webbrowser/qml-qt5/TabsBar.qml:93
+#: src/app/webbrowser/qml-qt6/SadTab.qml:77
+#: src/app/webbrowser/qml-qt6/TabsBar.qml:92
+#: src/app/webcontainer/qml-qt5/SadPage.qml:51
+#: src/app/webcontainer/qml-qt6/SadPage.qml:52
+msgid "Reload"
+msgstr "पुनर्लोड"
+
+#. TRANSLATORS: This is a free-form list of keywords associated to the 'Reload' action.
+#. Keywords may actually be sentences, and must be separated by semi-colons.
+#: src/app/qml-qt5/actions/Reload.qml:26 src/app/qml-qt6/actions/Reload.qml:26
+msgid "Leave Page"
+msgstr "पेज छोड़ें"
+
+#: src/app/qml-qt5/actions/SaveImage.qml:22
+#: src/app/qml-qt6/actions/SaveImage.qml:22
+msgid "Save image"
+msgstr "बचाएं तस्वीर"
+
+#: src/app/qml-qt5/actions/SaveLink.qml:22
+#: src/app/qml-qt6/actions/SaveLink.qml:22
+msgid "Save link"
+msgstr "बैकअप लिंक सेव करें"
+
+#: src/app/qml-qt5/actions/SaveVideo.qml:22
+#: src/app/qml-qt6/actions/SaveVideo.qml:22
+msgid "Save video"
+msgstr "वीडियो सेव करें"
+
+#: src/app/qml-qt5/actions/SelectAll.qml:22
+#: src/app/qml-qt5/CustomUserAgentsPage.qml:47
+#: src/app/qml-qt5/DomainPermissionsPage.qml:68
+#: src/app/qml-qt5/DomainSettingsPage.qml:66
+#: src/app/qml-qt5/DownloadsPage.qml:85
+#: src/app/qml-qt6/actions/SelectAll.qml:22
+#: src/app/qml-qt6/CustomUserAgentsPage.qml:47
+#: src/app/qml-qt6/DomainPermissionsPage.qml:68
+#: src/app/qml-qt6/DomainSettingsPage.qml:66
+#: src/app/qml-qt6/DownloadsPage.qml:85
+msgid "Select all"
+msgstr "चुनने का सभी"
+
+#: src/app/qml-qt5/actions/Share.qml:22 src/app/qml-qt6/actions/Share.qml:22
+#: src/app/webbrowser/qml-qt5/Browser.qml:823
+#: src/app/webbrowser/qml-qt6/Browser.qml:842
+msgid "Share"
+msgstr "साझा करें"
+
+#: src/app/qml-qt5/actions/Undo.qml:22 src/app/qml-qt6/actions/Undo.qml:22
+msgid "Undo"
+msgstr "वापस करना"
+
+#: src/app/qml-qt5/AlertDialog.qml:24 src/app/qml-qt6/AlertDialog.qml:24
+msgid "JavaScript Alert"
+msgstr "नोटिफिकेशन आहार"
+
+#: src/app/qml-qt5/AlertDialog.qml:31
+#: src/app/qml-qt5/AuthenticationDialog.qml:47
+#: src/app/qml-qt5/ColorSelectDialog.qml:73
+#: src/app/qml-qt5/ConfirmDialog.qml:33
+#: src/app/qml-qt5/EditCustomUserAgentDialog.qml:62
+#: src/app/qml-qt5/HttpAuthenticationDialog.qml:70
+#: src/app/qml-qt5/PromptDialog.qml:50 src/app/qml-qt6/AlertDialog.qml:31
+#: src/app/qml-qt6/AuthenticationDialog.qml:47
+#: src/app/qml-qt6/ColorSelectDialog.qml:73
+#: src/app/qml-qt6/ConfirmDialog.qml:33
+#: src/app/qml-qt6/EditCustomUserAgentDialog.qml:62
+#: src/app/qml-qt6/HttpAuthenticationDialog.qml:70
+#: src/app/qml-qt6/PromptDialog.qml:50
+#: src/app/webbrowser/qml-qt5/BookmarkOptions.qml:122
+#: src/app/webbrowser/qml-qt6/BookmarkOptions.qml:122
+msgid "OK"
+msgstr "ठीक है"
+
+#: src/app/qml-qt5/AllowCustomSchemesDialog.qml:24
+#: src/app/qml-qt6/AllowCustomSchemesDialog.qml:24
+msgid "Custom URL schemes"
+msgstr "नियमित रूप से उपयोग किए जाने वाले यूआरएल स्कीम"
+
+#: src/app/qml-qt5/AllowCustomSchemesDialog.qml:30
+#: src/app/qml-qt6/AllowCustomSchemesDialog.qml:30
+#, qt-format
+msgid "The '%1' website wants to open this URL outside of the web browser:"
+msgstr "'%1' वेबसाइट इस URL को वेब ब्राउज़र के बाहर खोलना चाहती है:"
+
+#: src/app/qml-qt5/AllowCustomSchemesDialog.qml:32
+#: src/app/qml-qt6/AllowCustomSchemesDialog.qml:32
+msgid "Open this URL with a system app if possible?"
+msgstr "यदि संभव हो तो इस URL को किसी सिस्टम ऐप से खोलें ?"
+
+#: src/app/qml-qt5/AllowCustomSchemesDialog.qml:44
+#: src/app/qml-qt5/GeolocationPermissionRequest.qml:44
+#: src/app/qml-qt6/AllowCustomSchemesDialog.qml:44
+#: src/app/qml-qt6/GeolocationPermissionRequest.qml:44
+msgid "Remember decision"
+msgstr "निर्णय याद रखें"
+
+#: src/app/qml-qt5/AllowCustomSchemesDialog.qml:50
+#: src/app/qml-qt5/GeolocationPermissionRequest.qml:51
+#: src/app/qml-qt6/AllowCustomSchemesDialog.qml:50
+#: src/app/qml-qt6/GeolocationPermissionRequest.qml:51
+msgid "Allow"
+msgstr "अधिकृत"
+
+#: src/app/qml-qt5/AllowCustomSchemesDialog.qml:57
+#: src/app/qml-qt5/AllowOrBlockDomainDialog.qml:53
+#: src/app/qml-qt5/AuthenticationDialog.qml:53
+#: src/app/qml-qt5/CertificateVerificationDialog.qml:46
+#: src/app/qml-qt5/ColorSelectDialog.qml:84
+#: src/app/qml-qt5/ConfirmDialog.qml:41
+#: src/app/qml-qt5/ContextMenuMobile.qml:143
+#: src/app/qml-qt5/DownloadDelegate.qml:271
+#: src/app/qml-qt5/EditCustomUserAgentDialog.qml:69
+#: src/app/qml-qt5/HttpAuthenticationDialog.qml:80
+#: src/app/qml-qt5/PromptDialog.qml:61 src/app/qml-qt5/SavePageDialog.qml:73
+#: src/app/qml-qt5/SimpleDownloadDelegate.qml:136
+#: src/app/qml-qt5/ZoomControls.qml:237
+#: src/app/qml-qt6/AllowCustomSchemesDialog.qml:57
+#: src/app/qml-qt6/AllowOrBlockDomainDialog.qml:53
+#: src/app/qml-qt6/AuthenticationDialog.qml:53
+#: src/app/qml-qt6/CertificateVerificationDialog.qml:46
+#: src/app/qml-qt6/ColorSelectDialog.qml:84
+#: src/app/qml-qt6/ConfirmDialog.qml:41
+#: src/app/qml-qt6/ContextMenuMobile.qml:143
+#: src/app/qml-qt6/DownloadDelegate.qml:270
+#: src/app/qml-qt6/EditCustomUserAgentDialog.qml:69
+#: src/app/qml-qt6/HttpAuthenticationDialog.qml:80
+#: src/app/qml-qt6/PromptDialog.qml:61 src/app/qml-qt6/SavePageDialog.qml:73
+#: src/app/qml-qt6/SimpleDownloadDelegate.qml:136
+#: src/app/qml-qt6/ZoomControls.qml:235
+#: src/app/webbrowser/qml-qt5/BookmarkOptions.qml:182
+#: src/app/webbrowser/qml-qt5/ContentDownloadDialog.qml:114
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:458
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:574
+#: src/app/webbrowser/qml-qt6/BookmarkOptions.qml:182
+#: src/app/webbrowser/qml-qt6/ContentDownloadDialog.qml:114
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:480
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:596
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:179
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:417
+#: src/app/webcontainer/qml-qt5/AccountChooserDialog.qml:96
+#: src/app/webcontainer/qml-qt5/ContextMenuMobile.qml:143
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:286
+#: src/app/webcontainer/qml-qt6/AccountChooserDialog.qml:96
+#: src/app/webcontainer/qml-qt6/ContextMenuMobile.qml:143
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:286
+msgid "Cancel"
+msgstr "રद्द"
+
+#: src/app/qml-qt5/AllowOrBlockDomainDialog.qml:25
+#: src/app/qml-qt5/AllowOrBlockDomainDialog.qml:41
+#: src/app/qml-qt6/AllowOrBlockDomainDialog.qml:25
+#: src/app/qml-qt6/AllowOrBlockDomainDialog.qml:41
+msgid "Block domain"
+msgstr "ब्लॉक डोमेन"
+
+#: src/app/qml-qt5/AllowOrBlockDomainDialog.qml:30
+#: src/app/qml-qt6/AllowOrBlockDomainDialog.qml:30
+#, qt-format
+msgid ""
+"You're trying to access %1 but it is not on your approved domain whitelist. "
+"Would you like to continue to block the domain, allow browsing to the "
+"domain, or go back?"
+msgstr ""
+"आप %1 तक पहुंचा प्रयास कर रहे हैं, लेकिन यह अपनी अनुमति वाली डोमेन व्हाइटलिस्ट में नहीं है। "
+"आपको इस डोमेन को ब्लॉक करना, इसे देखने की अनुमति देना, या वापस जाना चाहते हैं?"
+
+#: src/app/qml-qt5/AllowOrBlockDomainDialog.qml:31
+#: src/app/qml-qt6/AllowOrBlockDomainDialog.qml:31
+#, qt-format
+msgid ""
+"%1 is trying to access %2 but it is not on your approved domain whitelist. "
+"Would you like to continue to block the domain, allow loading data from the "
+"domain, or just ignore this request ?"
+msgstr ""
+"%1 की जांच कर रहा है कि %2 को पहुँचाने की कोशिश कर रहा है, लेकिन यह आपके प्राधिकृत "
+"डोमेन व्हाइटलिस्ट में नहीं है। आप इस डोमेन पर आगे से ब्लॉक करना चाहते हैं या डेटा लोड करने "
+"देना चाहते हैं, या केवल इस अनुरोध को नजरअंदाज करना चाहेंगे?"
+
+#: src/app/qml-qt5/AllowOrBlockDomainDialog.qml:47
+#: src/app/qml-qt6/AllowOrBlockDomainDialog.qml:47
+msgid "Allow domain"
+msgstr "अपना डोमेन"
+
+#: src/app/qml-qt5/AuthenticationDialog.qml:24
+#: src/app/qml-qt5/HttpAuthenticationDialog.qml:25
+#: src/app/qml-qt6/AuthenticationDialog.qml:24
+#: src/app/qml-qt6/HttpAuthenticationDialog.qml:25
+msgid "Authentication required."
+msgstr "पुनरावृत्ति की आवश्यकता है।"
+
+#. TRANSLATORS: %1 refers to the URL of the current website
+#: src/app/qml-qt5/AuthenticationDialog.qml:26
+#: src/app/qml-qt6/AuthenticationDialog.qml:26
+#, qt-format
+msgid "The website %1 requires authentication."
+msgstr "द वेबसाइट %1 की सुरक्षा के लिए पहचान प्रदान करने की आवश्यकता है।"
+
+#: src/app/qml-qt5/AuthenticationDialog.qml:34
+#: src/app/qml-qt5/HttpAuthenticationDialog.qml:50
+#: src/app/qml-qt6/AuthenticationDialog.qml:34
+#: src/app/qml-qt6/HttpAuthenticationDialog.qml:50
+msgid "Username"
+msgstr "नाम"
+
+#: src/app/qml-qt5/AuthenticationDialog.qml:41
+#: src/app/qml-qt5/HttpAuthenticationDialog.qml:60
+#: src/app/qml-qt6/AuthenticationDialog.qml:41
+#: src/app/qml-qt6/HttpAuthenticationDialog.qml:60
+msgid "Password"
+msgstr "पासवर्ड"
+
+#: src/app/qml-qt5/BeforeUnloadDialog.qml:24
+#: src/app/qml-qt6/BeforeUnloadDialog.qml:24
+msgid "Confirm Navigation"
+msgstr "नेविगेशन सत्यापित करना"
+
+#: src/app/qml-qt5/BeforeUnloadDialog.qml:33
+#: src/app/qml-qt6/BeforeUnloadDialog.qml:33
+msgid "Leave"
+msgstr "चलो (Chalo)"
+
+#: src/app/qml-qt5/BeforeUnloadDialog.qml:41
+#: src/app/qml-qt6/BeforeUnloadDialog.qml:41
+msgid "Stay"
+msgstr "रुकना"
+
+#: src/app/qml-qt5/CertificateVerificationDialog.qml:24
+#: src/app/qml-qt6/CertificateVerificationDialog.qml:24
+msgid "This connection is untrusted"
+msgstr "ये कनेक्शन अनिश्चित है"
+
+#. TRANSLATORS: %1 refers to the hostname
+#: src/app/qml-qt5/CertificateVerificationDialog.qml:26
+#: src/app/qml-qt6/CertificateVerificationDialog.qml:26
+#, qt-format
+msgid ""
+"You are trying to securely reach %1, but the security certificate of this "
+"website is not trusted. Reason: %2"
+msgstr ""
+"आप %1 सुरक्षित रूप से पहुंचने की कोशिश कर रहे हैं, लेकिन इस वेबसाइट का सुरक्षा प्रमाणपत्र इस "
+"बात पर शक नहीं करता है। कारण: %2"
+
+#: src/app/qml-qt5/CertificateVerificationDialog.qml:39
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:160
+#: src/app/qml-qt6/CertificateVerificationDialog.qml:39
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:160
+msgid "Proceed anyway"
+msgstr "सब कुछ जल्दी करें"
+
+#: src/app/qml-qt5/ColorSelectDialog.qml:25
+#: src/app/qml-qt6/ColorSelectDialog.qml:25
+msgid "Select Color"
+msgstr "रंग चुनें"
+
+#: src/app/qml-qt5/ConfirmDialog.qml:24 src/app/qml-qt6/ConfirmDialog.qml:24
+msgid "JavaScript Confirmation"
+msgstr "पुष्टि के लिए सत्यापित करें"
+
+#: src/app/qml-qt5/ContentExportDialog.qml:79
+#: src/app/qml-qt6/ContentExportDialog.qml:79
+msgid "Open with"
+msgstr "Khुलna shuru kare"
+
+#: src/app/qml-qt5/ContentExportDialog.qml:80
+#: src/app/qml-qt6/ContentExportDialog.qml:80
+#, qt-format
+msgid "File name: %1"
+msgstr "फ़ाइल नाम: %1"
+
+#: src/app/qml-qt5/ContentExportDialog.qml:91
+#: src/app/qml-qt6/ContentExportDialog.qml:91
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:196
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:121
+#: src/app/webcontainer/qml-qt5/AccountErrorScreen.qml:50
+#: src/app/webcontainer/qml-qt6/AccountErrorScreen.qml:50
+msgid "Close"
+msgstr "बंद"
+
+#: src/app/qml-qt5/ContentExportDialog.qml:100
+#: src/app/qml-qt6/ContentExportDialog.qml:100
+msgid "Open link in browser"
+msgstr "ओपन लिंक़ इन ब्राउज़र में खोलें"
+
+#: src/app/qml-qt5/ContentExportDialog.qml:109
+#: src/app/qml-qt6/ContentExportDialog.qml:109
+msgid "Open file in browser"
+msgstr "खोलें डाउनलोड फ़ाइल ब्राउज़र में"
+
+#: src/app/qml-qt5/CustomUserAgentsPage.qml:33
+#: src/app/qml-qt5/DomainSettingsPage.qml:150
+#: src/app/qml-qt6/CustomUserAgentsPage.qml:33
+#: src/app/qml-qt6/DomainSettingsPage.qml:150
+msgid "Custom User Agents"
+msgstr "व्यक्तिगत उपयोगकर्ता एजेंट"
+
+#: src/app/qml-qt5/CustomUserAgentsPage.qml:63
+#: src/app/qml-qt5/DomainPermissionsPage.qml:84
+#: src/app/qml-qt5/DomainSettingsPage.qml:82
+#: src/app/qml-qt5/DownloadsPage.qml:101
+#: src/app/qml-qt6/CustomUserAgentsPage.qml:63
+#: src/app/qml-qt6/DomainPermissionsPage.qml:84
+#: src/app/qml-qt6/DomainSettingsPage.qml:82
+#: src/app/qml-qt6/DownloadsPage.qml:101
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:68
+msgid "Delete"
+msgstr "मिटाएं"
+
+#: src/app/qml-qt5/CustomUserAgentsPage.qml:94
+#: src/app/qml-qt6/CustomUserAgentsPage.qml:94
+msgid "New User Agent"
+msgstr "नया उपयोगकर्ता एजेंट"
+
+#: src/app/qml-qt5/CustomUserAgentsPage.qml:161
+#: src/app/qml-qt6/CustomUserAgentsPage.qml:161
+msgid "Edit User Agent"
+msgstr "संपादित उपयोगकर्ता एजेंट"
+
+#: src/app/qml-qt5/CustomUserAgentsPage.qml:187
+#: src/app/qml-qt6/CustomUserAgentsPage.qml:187
+msgid "No custom user agents available"
+msgstr "कोई विशेष यूजर एजेंट उपलब्ध नहीं हैं"
+
+#: src/app/qml-qt5/DomainPermissionsPage.qml:54
+#: src/app/qml-qt6/DomainPermissionsPage.qml:54
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:225
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:225
+msgid "Domain blacklist/whitelist"
+msgstr "अभdom blacklist/व्हाइटलिस्ट"
+
+#: src/app/qml-qt5/DomainPermissionsPage.qml:113
+#: src/app/qml-qt5/DomainSettingsPage.qml:113
+#: src/app/qml-qt6/DomainPermissionsPage.qml:113
+#: src/app/qml-qt6/DomainSettingsPage.qml:113
+msgid "Add domain"
+msgstr "दोमेन जोड़"
+
+#: src/app/qml-qt5/DomainPermissionsPage.qml:114
+#: src/app/qml-qt6/DomainPermissionsPage.qml:114
+msgid ""
+"Enter the name of the domain, e.g. example.com (subdomains will be removed)."
+msgstr "डोमेन का नाम दर्ज करें, उदाहरण के लिए.com (subdomains हटाया जाएगा)।"
+
+#: src/app/qml-qt5/DomainPermissionsPage.qml:222
+#: src/app/qml-qt6/DomainPermissionsPage.qml:222
+msgid "Not Set"
+msgstr "निर्धारित नहीं"
+
+#: src/app/qml-qt5/DomainPermissionsPage.qml:232
+#: src/app/qml-qt6/DomainPermissionsPage.qml:232
+msgid "Never allow access"
+msgstr "नहीं कभी अनुमति दें"
+
+#: src/app/qml-qt5/DomainPermissionsPage.qml:243
+#: src/app/qml-qt6/DomainPermissionsPage.qml:243
+msgid "Always allow access"
+msgstr "हमेशा पहुंच की अनुमति दें"
+
+#: src/app/qml-qt5/DomainPermissionsPage.qml:283
+#: src/app/qml-qt6/DomainPermissionsPage.qml:283
+msgid "No sites have been granted special permissions"
+msgstr "कोई भी साइट विशेष अधिकारों को प्राप्त नहीं हुई है"
+
+#: src/app/qml-qt5/DomainSettingsPage.qml:52
+#: src/app/qml-qt6/DomainSettingsPage.qml:52
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:236
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:236
+msgid "Domain specific settings"
+msgstr "नेटवर्क सेटिंग्स"
+
+#: src/app/qml-qt5/DomainSettingsPage.qml:114
+#: src/app/qml-qt6/DomainSettingsPage.qml:114
+msgid "Enter the name of the domain, e.g. m.example.com"
+msgstr "डोमेन का नाम दर्ज करें, उदाहरण के लिए m.example.com"
+
+#: src/app/qml-qt5/DomainSettingsPage.qml:207
+#: src/app/qml-qt6/DomainSettingsPage.qml:207
+msgid "allowed to launch other apps"
+msgstr "अन्य एप्लिकेशन लॉन्च करने की अनुमति देता है"
+
+#: src/app/qml-qt5/DomainSettingsPage.qml:226
+#: src/app/qml-qt6/DomainSettingsPage.qml:226
+msgid "access your location"
+msgstr "Your स्थान पर पहुँच"
+
+#: src/app/qml-qt5/DomainSettingsPage.qml:231
+#: src/app/qml-qt6/DomainSettingsPage.qml:231
+msgid "Ask each time"
+msgstr "प्रत्येक बार"
+
+#: src/app/qml-qt5/DomainSettingsPage.qml:231
+#: src/app/qml-qt6/DomainSettingsPage.qml:231
+msgid "Allowed"
+msgstr "मान्य"
+
+#: src/app/qml-qt5/DomainSettingsPage.qml:231
+#: src/app/qml-qt6/DomainSettingsPage.qml:231
+msgid "Denied"
+msgstr "निन्दित"
+
+#: src/app/qml-qt5/DomainSettingsPage.qml:245
+#: src/app/qml-qt6/DomainSettingsPage.qml:245
+msgid "custom user agent"
+msgstr "विशिष्ट उपयोगकर्ता एजेंट"
+
+#: src/app/qml-qt5/DomainSettingsPage.qml:320
+#: src/app/qml-qt5/DomainSettingsPage.qml:325
+#: src/app/qml-qt6/DomainSettingsPage.qml:320
+#: src/app/qml-qt6/DomainSettingsPage.qml:325
+msgid "Zoom: "
+msgstr "ज़ाम: "
+
+#: src/app/qml-qt5/DomainSettingsPage.qml:325
+#: src/app/qml-qt6/DomainSettingsPage.qml:325
+msgid "not set"
+msgstr "निर्धारित नहीं है"
+
+#: src/app/qml-qt5/DomainSettingsPage.qml:361
+#: src/app/qml-qt6/DomainSettingsPage.qml:361
+msgid "No domain specific settings available"
+msgstr "कोई डोमेन विशिष्ट सेटिंगें नहीं उपलब्ध हैं"
+
+#. TRANSLATORS: %1 is the percentage of the download completed so far
+#: src/app/qml-qt5/DownloadDelegate.qml:105
+#: src/app/qml-qt5/DownloadsDialog.qml:109
+#: src/app/qml-qt6/DownloadDelegate.qml:104
+#: src/app/qml-qt6/DownloadsDialog.qml:109
+#, qt-format
+msgid "%1%"
+msgstr "%१%"
+
+#: src/app/qml-qt5/DownloadDelegate.qml:170
+#: src/app/qml-qt6/DownloadDelegate.qml:169
+msgid "Download failed"
+msgstr "व्यथित डाउनलोड"
+
+#: src/app/qml-qt5/DownloadDelegate.qml:199
+#: src/app/qml-qt6/DownloadDelegate.qml:198
+msgid "Unknown"
+msgstr "अज्ञात"
+
+#. TRANSLATORS: %1 is the number of bytes i.e. 2bytes, 5KB, 1MB
+#: src/app/qml-qt5/DownloadDelegate.qml:207
+#: src/app/qml-qt6/DownloadDelegate.qml:206
+#, qt-format
+msgid "%1/s"
+msgstr "%1/स"
+
+#: src/app/qml-qt5/DownloadDelegate.qml:251
+#: src/app/qml-qt5/SimpleDownloadDelegate.qml:117
+#: src/app/qml-qt6/DownloadDelegate.qml:250
+#: src/app/qml-qt6/SimpleDownloadDelegate.qml:117
+msgid "Delete File"
+msgstr "निकाल निकालना फ़ाइल"
+
+#: src/app/qml-qt5/DownloadDelegate.qml:261
+#: src/app/qml-qt6/DownloadDelegate.qml:260
+msgid "Remove from History"
+msgstr "पिछले इतिहास से हटाएं"
+
+#: src/app/qml-qt5/DownloadDelegate.qml:290
+#: src/app/qml-qt5/SimpleDownloadDelegate.qml:157
+#: src/app/qml-qt6/DownloadDelegate.qml:289
+#: src/app/qml-qt6/SimpleDownloadDelegate.qml:157
+msgid "Copy Download Link"
+msgstr "कॉपी डाउनलोड लिंक"
+
+#: src/app/qml-qt5/DownloadsDialog.qml:68
+#: src/app/qml-qt6/DownloadsDialog.qml:68
+msgid "Recent Downloads"
+msgstr "नयी डाउनलोडें"
+
+#: src/app/qml-qt5/DownloadsDialog.qml:83
+#: src/app/qml-qt6/DownloadsDialog.qml:83
+msgid "No Recent Downloads"
+msgstr "नहीं हाल ही में डाउनलोड किए गए"
+
+#: src/app/qml-qt5/DownloadsDialog.qml:106
+#: src/app/qml-qt6/DownloadsDialog.qml:106
+msgid "Cancelled"
+msgstr "बताया गया है"
+
+#: src/app/qml-qt5/DownloadsDialog.qml:109
+#: src/app/qml-qt6/DownloadsDialog.qml:109
+msgid "Completed"
+msgstr "पूरा"
+
+#: src/app/qml-qt5/DownloadsDialog.qml:169
+#: src/app/qml-qt6/DownloadsDialog.qml:169
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:465
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:487
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:293
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:293
+msgid "Clear"
+msgstr "साफ़"
+
+#: src/app/qml-qt5/DownloadsDialog.qml:179
+#: src/app/qml-qt6/DownloadsDialog.qml:179
+msgid "View All"
+msgstr "दिखाएं सभी"
+
+#: src/app/qml-qt5/DownloadsPage.qml:46 src/app/qml-qt6/DownloadsPage.qml:46
+#: src/app/webbrowser/qml-qt5/Browser.qml:850
+#: src/app/webbrowser/qml-qt6/Browser.qml:869
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:137
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:137
+msgid "Downloads"
+msgstr "ดาวनलॉड्स = Downloads"
+
+#: src/app/qml-qt5/DownloadsPage.qml:60 src/app/qml-qt6/DownloadsPage.qml:60
+msgid "Confirm selection"
+msgstr "पुष्टि करना"
+
+#: src/app/qml-qt5/DownloadsPage.qml:288 src/app/qml-qt6/DownloadsPage.qml:288
+msgid "No downloads available"
+msgstr "नो डाउनलोड उपलब्ध नहीं हैं"
+
+#: src/app/qml-qt5/EditCustomUserAgentDialog.qml:42
+#: src/app/qml-qt6/EditCustomUserAgentDialog.qml:42
+msgid "this user agent name is already taken"
+msgstr "उपयोगकर्ता नाम यह पहले ही लिया गया है"
+
+#: src/app/qml-qt5/EditCustomUserAgentDialog.qml:48
+#: src/app/qml-qt6/EditCustomUserAgentDialog.qml:48
+msgid "Add the name for the user agent"
+msgstr "उपयोगकर्ता एजेंट के लिए नाम जोड़ें"
+
+#: src/app/qml-qt5/EditCustomUserAgentDialog.qml:54
+#: src/app/qml-qt6/EditCustomUserAgentDialog.qml:54
+msgid "enter user agent string..."
+msgstr "उपयोगकर्ता एजेंसी स्ट्रिंग दर्ज करें।"
+
+#: src/app/qml-qt5/ErrorSheet.qml:42 src/app/qml-qt6/ErrorSheet.qml:42
+msgid "Certificate Error"
+msgstr "प्रमाण पत्र त्रुटि"
+
+#: src/app/qml-qt5/ErrorSheet.qml:42 src/app/qml-qt6/ErrorSheet.qml:42
+msgid "Network Error"
+msgstr "नेटवर्क त्रुटि"
+
+#. TRANSLATORS: %1 refers to the URL of the current page
+#: src/app/qml-qt5/ErrorSheet.qml:49 src/app/qml-qt6/ErrorSheet.qml:49
+#, qt-format
+msgid "It appears you are having trouble viewing: %1."
+msgstr "यह स्पष्ट है कि आप देखने में परेशानी कर रहे हैं: %1।"
+
+#: src/app/qml-qt5/ErrorSheet.qml:56 src/app/qml-qt6/ErrorSheet.qml:56
+#, qt-format
+msgid "Error: %1"
+msgstr "त्रुटि: %1"
+
+#: src/app/qml-qt5/ErrorSheet.qml:62
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:173
+#: src/app/qml-qt6/ErrorSheet.qml:62
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:173
+msgid "Back to safety"
+msgstr "सुरक्षित परतने"
+
+#: src/app/qml-qt5/ErrorSheet.qml:70 src/app/qml-qt6/ErrorSheet.qml:70
+msgid "Please check your network settings and try refreshing the page."
+msgstr "नेटवर्क सेटिंग्स की जांच करें और पृष्ठ फिर से अपडेट करने का प्रयास करें।"
+
+#: src/app/qml-qt5/ErrorSheet.qml:77 src/app/qml-qt6/ErrorSheet.qml:77
+msgid "Refresh page"
+msgstr "पुनर्प्राप्ति"
+
+#: src/app/qml-qt5/GeolocationPermissionRequest.qml:29
+#: src/app/qml-qt6/GeolocationPermissionRequest.qml:29
+msgid "Permission Request"
+msgstr "स्वीकृति की अनुमति मांग"
+
+#: src/app/qml-qt5/GeolocationPermissionRequest.qml:30
+#: src/app/qml-qt6/GeolocationPermissionRequest.qml:30
+msgid "This page wants to know your device’s location."
+msgstr "यह पृष्ठ आपके डिवाइस की स्थानीयता जानना चाहता है।"
+
+#: src/app/qml-qt5/GeolocationPermissionRequest.qml:57
+#: src/app/qml-qt6/GeolocationPermissionRequest.qml:57
+msgid "Deny"
+msgstr "नहीं दिया जाना"
+
+#. TRANSLATORS: %1 refers to the URL of the current website and %2 is a string that the website sends with more information about the authentication challenge (technically called "realm")
+#: src/app/qml-qt5/HttpAuthenticationDialog.qml:27
+#: src/app/qml-qt6/HttpAuthenticationDialog.qml:27
+#, qt-format
+msgid "The website at %1 requires authentication. The website says \"%2\""
+msgstr "वेबसाइट पर %1 आवश्यकता है। वेबसाइट कहती है, \"%2\""
+
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:55
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:55
+msgid "This site security certificate is not trusted.\n"
+msgstr "अपने साइट की सुरक्षा प्रमाणपत्र को विश्वसनीय नहीं माना जाता।\n"
+
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:63
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:63
+msgid "Learn more"
+msgstr "सीखने के लिए अधिक"
+
+#. TRANSLATORS: %1 refers to the SSL certificate's serial number
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:87
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:87
+#, qt-format
+msgid ""
+"Serial number:\n"
+"%1"
+msgstr ""
+"सीरियल नंबर: \n"
+"%1"
+
+#. TRANSLATORS: %1 refers to the SSL certificate's subject display name
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:94
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:94
+#, qt-format
+msgid ""
+"Subject:\n"
+"%1"
+msgstr ""
+"विषय:\n"
+"%1"
+
+#. TRANSLATORS: %1 refers to the SSL certificate's subject's address
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:102
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:102
+#, qt-format
+msgid ""
+"Subject address:\n"
+"%1"
+msgstr ""
+"विषय संबंधित पता:\n"
+" %1"
+
+#. TRANSLATORS: %1 refers to the SSL certificate's issuer display name
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:113
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:113
+#, qt-format
+msgid ""
+"Issuer:\n"
+"%1"
+msgstr ""
+"जारीकर्ता:\n"
+"%1"
+
+#. TRANSLATORS: %1 refers to the SSL certificate's issuer's address
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:121
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:121
+#, qt-format
+msgid ""
+"Issuer address:\n"
+"%1"
+msgstr ""
+"जारीकर्ता पता:\n"
+"%1"
+
+#. TRANSLATORS: %1 refers to the SSL certificate's start date
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:132
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:132
+#, qt-format
+msgid ""
+"Valid from:\n"
+"%1"
+msgstr ""
+"प्रभावी है: \n"
+"%1"
+
+#. TRANSLATORS: %1 refers to the SSL certificate's expiry date
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:139
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:139
+#, qt-format
+msgid ""
+"Valid until:\n"
+"%1"
+msgstr ""
+"जब तक मान्य:\n"
+"%1"
+
+#. TRANSLATORS: %1 refers to the SSL certificate's SHA1 fingerprint
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:146
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:146
+#, qt-format
+msgid ""
+"Fingerprint (SHA1):\n"
+"%1"
+msgstr ""
+"अंगूठे की छाप (शेयर हैश):\n"
+"%1"
+
+#: src/app/qml-qt5/InvalidCertificateErrorSheet.qml:153
+#: src/app/qml-qt6/InvalidCertificateErrorSheet.qml:153
+msgid ""
+"You should not proceed, especially if you have never seen this warning "
+"before for this site."
+msgstr ""
+"आपको आगे बढ़ना न चाहिए, खासकर यदि आपको कभी भी इस साइट पर इनसे मिलने वाली यह "
+"सावधानी का अनुभव नहीं हुआ है।"
+
+#: src/app/qml-qt5/MediaAccessDialog.qml:39
+#: src/app/qml-qt6/MediaAccessDialog.qml:39
+msgid "Permission"
+msgstr "अनुमति"
+
+#: src/app/qml-qt5/MediaAccessDialog.qml:46
+#: src/app/qml-qt6/MediaAccessDialog.qml:46
+msgid "Allow this domain to access your camera and microphone?"
+msgstr "अपने कैमरा और माइक्रोफोन को यह डोमेन अपनाने की अनुमति दें?"
+
+#: src/app/qml-qt5/MediaAccessDialog.qml:47
+#: src/app/qml-qt6/MediaAccessDialog.qml:47
+msgid "Allow this domain to access your camera?"
+msgstr "इस डोमेन को अपने कैमरे तक पहुंचने की अनुमति देता है?"
+
+#: src/app/qml-qt5/MediaAccessDialog.qml:48
+#: src/app/qml-qt6/MediaAccessDialog.qml:48
+msgid "Allow this domain to access your microphone?"
+msgstr "इस डोमेन को अपने माइक्रोफोन तक पहुंचने की अनुमति देता है?"
+
+#: src/app/qml-qt5/MediaAccessDialog.qml:77
+#: src/app/qml-qt6/MediaAccessDialog.qml:77
+msgid "Yes"
+msgstr "ज़ीस"
+
+#: src/app/qml-qt5/MediaAccessDialog.qml:85
+#: src/app/qml-qt6/MediaAccessDialog.qml:85
+msgid "No"
+msgstr "नहीं"
+
+#: src/app/qml-qt5/PromptDialog.qml:25 src/app/qml-qt6/PromptDialog.qml:25
+msgid "JavaScript Prompt"
+msgstr "जावा प्रोम्प्ट"
+
+#: src/app/qml-qt5/ProxyAuthenticationDialog.qml:22
+#: src/app/qml-qt6/ProxyAuthenticationDialog.qml:22
+msgid "Proxy authentication required."
+msgstr "सेटेलाइट विश्लेषण में प्रॉक्सी ऑथेंटिकेशन की आवश्यकता है।"
+
+#. TRANSLATORS: %1 refers to the proxy address, %2 refers to the proxy port
+#: src/app/qml-qt5/ProxyAuthenticationDialog.qml:24
+#: src/app/qml-qt6/ProxyAuthenticationDialog.qml:24
+#, qt-format
+msgid "The website %1:%2 requires authentication."
+msgstr "वेबसाइट %1:%2 की पुष्टिकरण आवश्यकता है।"
+
+#: src/app/qml-qt5/SavePageDialog.qml:24 src/app/qml-qt6/SavePageDialog.qml:24
+msgid "Save page as HTML / PDF"
+msgstr "बेछोड़ बिल्ड वेब पेज के रूप में बचाएं / पीडीएफ"
+
+#: src/app/qml-qt5/SavePageDialog.qml:41 src/app/qml-qt6/SavePageDialog.qml:41
+msgid "No save actions are available"
+msgstr "कोई बैकअप लेने की कार्रवाई उपलब्ध नहीं है"
+
+#: src/app/qml-qt5/SavePageDialog.qml:46 src/app/qml-qt6/SavePageDialog.qml:46
+msgid "Save as HTML"
+msgstr "बचाएं के रूप में"
+
+#: src/app/qml-qt5/SavePageDialog.qml:54 src/app/qml-qt6/SavePageDialog.qml:54
+#: src/app/webbrowser/qml-qt5/ContentDownloadDialog.qml:102
+#: src/app/webbrowser/qml-qt6/ContentDownloadDialog.qml:102
+msgid "Download"
+msgstr "डाउनलोड करें"
+
+#: src/app/qml-qt5/SavePageDialog.qml:64 src/app/qml-qt6/SavePageDialog.qml:64
+msgid "Save as PDF"
+msgstr "बचाएं के पीडीएफ में सेव करें"
+
+#: src/app/qml-qt5/SimpleDownloadDelegate.qml:128
+#: src/app/qml-qt6/SimpleDownloadDelegate.qml:128
+msgid "Remove from List"
+msgstr "सूची से निकालें"
+
+#: src/app/qml-qt5/WebViewImpl.qml:702 src/app/qml-qt6/WebViewImpl.qml:756
+#: src/app/webbrowser/qml-qt5/Browser.qml:897
+#: src/app/webbrowser/qml-qt6/Browser.qml:923
+msgid "Zoom"
+msgstr "ज़ूम"
+
+#: src/app/qml-qt5/ZoomControls.qml:61 src/app/qml-qt6/ZoomControls.qml:59
+msgid "Zoom Out"
+msgstr "જોડ (આઉટ)"
+
+#: src/app/qml-qt5/ZoomControls.qml:68 src/app/qml-qt6/ZoomControls.qml:66
+msgid "Reset"
+msgstr "रीसेट करना"
+
+#: src/app/qml-qt5/ZoomControls.qml:68 src/app/qml-qt6/ZoomControls.qml:66
+msgid "fit"
+msgstr "मेंदिमर्दन"
+
+#: src/app/qml-qt5/ZoomControls.qml:75 src/app/qml-qt6/ZoomControls.qml:73
+msgid "Zoom In"
+msgstr "ज़ूम इन"
+
+#: src/app/qml-qt5/ZoomControls.qml:82 src/app/qml-qt6/ZoomControls.qml:80
+#: src/app/webbrowser/qml-qt5/BookmarkOptions.qml:164
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:550
+#: src/app/webbrowser/qml-qt6/BookmarkOptions.qml:164
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:572
+msgid "Save"
+msgstr "बचाए"
+
+#: src/app/qml-qt5/ZoomControls.qml:100 src/app/qml-qt6/ZoomControls.qml:98
+msgid "Current Zoom"
+msgstr "मौजूदा जूम"
+
+#: src/app/qml-qt5/ZoomControls.qml:101 src/app/qml-qt6/ZoomControls.qml:99
+msgid "domain"
+msgstr "दomen"
+
+#: src/app/qml-qt5/ZoomControls.qml:101 src/app/qml-qt6/ZoomControls.qml:99
+msgid "default"
+msgstr "स्थिर"
+
+#: src/app/qml-qt5/ZoomControls.qml:101 src/app/qml-qt6/ZoomControls.qml:99
+msgid "auto-fit"
+msgstr "स्वाभाविक"
+
+#: src/app/qml-qt5/ZoomControls.qml:190 src/app/qml-qt6/ZoomControls.qml:188
+msgid "Save Zoom"
+msgstr "बंद कर दिखाएं"
+
+#: src/app/qml-qt5/ZoomControls.qml:192 src/app/qml-qt6/ZoomControls.qml:190
+msgid "the current web app"
+msgstr "द हाली वेब ऐप"
+
+#: src/app/qml-qt5/ZoomControls.qml:195 src/app/qml-qt6/ZoomControls.qml:193
+#, qt-format
+msgid ""
+"The current zoom level (%1%) can be saved in %2 either for the current "
+"domain or as the default zoom level."
+msgstr ""
+"वर्तमान ज़ूम स्तर (%1%) को वर्तमान डोमेन के लिए या डिफ़ॉल्ट ज़ूम स्तर के रूप में %2 में बचाया "
+"जा सकता है।।"
+
+#: src/app/qml-qt5/ZoomControls.qml:197 src/app/qml-qt6/ZoomControls.qml:195
+#, qt-format
+msgid "The current zoom level (%1%) can be saved in %2 for the current domain."
+msgstr "वर्तमान ज़ूम स्तर (%1%) को वर्तमान डोमेन के लिए %2 में बचाया जा सकता है।।"
+
+#: src/app/qml-qt5/ZoomControls.qml:199 src/app/qml-qt6/ZoomControls.qml:197
+#, qt-format
+msgid ""
+"The current zoom level (%1%) can be saved in %2 as the default zoom level."
+msgstr "वर्तमान ज़ूम स्तर (%1%) को %2 में डिफ़ॉल्ट ज़ूम स्तर के रूप में बचाया जा सकता है।।"
+
+#: src/app/qml-qt5/ZoomControls.qml:206 src/app/qml-qt6/ZoomControls.qml:204
+msgid "Save for domain"
+msgstr "ब्लॉक के लिए सेव करें"
+
+#: src/app/qml-qt5/ZoomControls.qml:219 src/app/qml-qt6/ZoomControls.qml:217
+msgid "Save as default"
+msgstr "बनाने के प्राथमिक विकल्प के रूप में सेव करें"
+
+#: src/app/webbrowser/qml-qt5/AddressBar.qml:287
+#: src/app/webbrowser/qml-qt6/AddressBar.qml:288
+msgid "find in page"
+msgstr "पृष्ठ पर खोज करें"
+
+#: src/app/webbrowser/qml-qt5/AddressBar.qml:288
+#: src/app/webbrowser/qml-qt6/AddressBar.qml:289
+msgid "search or enter an address"
+msgstr "निर्देशिका खोजें या पता दर्ज करें"
+
+#: src/app/webbrowser/qml-qt5/AddressBar.qml:440
+#: src/app/webbrowser/qml-qt6/AddressBar.qml:441
+msgid "Paste and Go"
+msgstr "पेस्ट करें और जाने"
+
+#: src/app/webbrowser/qml-qt5/BookmarkOptions.qml:66
+#: src/app/webbrowser/qml-qt6/BookmarkOptions.qml:66
+msgid "Bookmark Added"
+msgstr "बुकमार्क जोड़ा गया"
+
+#. TRANSLATORS: Field where the title of bookmarked URL can be changed
+#: src/app/webbrowser/qml-qt5/BookmarkOptions.qml:71
+#: src/app/webbrowser/qml-qt6/BookmarkOptions.qml:71
+msgid "Name"
+msgstr "नाम"
+
+#. TRANSLATORS: Field to choose the folder where bookmarked URL will be saved in
+#: src/app/webbrowser/qml-qt5/BookmarkOptions.qml:89
+#: src/app/webbrowser/qml-qt6/BookmarkOptions.qml:89
+msgid "Save in"
+msgstr "बचाएं"
+
+#: src/app/webbrowser/qml-qt5/BookmarkOptions.qml:96
+#: src/app/webbrowser/qml-qt5/BookmarksFoldersView.qml:137
+#: src/app/webbrowser/qml-qt5/BookmarksFoldersViewWide.qml:105
+#: src/app/webbrowser/qml-qt6/BookmarkOptions.qml:96
+#: src/app/webbrowser/qml-qt6/BookmarksFoldersView.qml:137
+#: src/app/webbrowser/qml-qt6/BookmarksFoldersViewWide.qml:105
+msgid "All Bookmarks"
+msgstr "सारे बुकमार्क"
+
+#: src/app/webbrowser/qml-qt5/BookmarkOptions.qml:114
+#: src/app/webbrowser/qml-qt5/BookmarkOptions.qml:154
+#: src/app/webbrowser/qml-qt6/BookmarkOptions.qml:114
+#: src/app/webbrowser/qml-qt6/BookmarkOptions.qml:154
+msgid "New Folder"
+msgstr "नया फ़ोल्डर"
+
+#: src/app/webbrowser/qml-qt5/BookmarkOptions.qml:136
+#: src/app/webbrowser/qml-qt6/BookmarkOptions.qml:136
+msgid "Create new folder"
+msgstr "नया फोल्डर बनाएं"
+
+#: src/app/webbrowser/qml-qt5/BookmarksFoldersView.qml:195
+#: src/app/webbrowser/qml-qt5/BookmarksFoldersViewWide.qml:148
+#: src/app/webbrowser/qml-qt5/NewTabView.qml:252
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:90
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:486
+#: src/app/webbrowser/qml-qt6/BookmarksFoldersView.qml:195
+#: src/app/webbrowser/qml-qt6/BookmarksFoldersViewWide.qml:148
+#: src/app/webbrowser/qml-qt6/NewTabView.qml:251
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:90
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:508
+msgid "Homepage"
+msgstr "घटना पृष्ठ"
+
+#: src/app/webbrowser/qml-qt5/BookmarksView.qml:33
+#: src/app/webbrowser/qml-qt5/BookmarksViewWide.qml:33
+#: src/app/webbrowser/qml-qt5/Browser.qml:831
+#: src/app/webbrowser/qml-qt5/NewTabView.qml:130
+#: src/app/webbrowser/qml-qt5/NewTabViewWide.qml:139
+#: src/app/webbrowser/qml-qt6/BookmarksView.qml:32
+#: src/app/webbrowser/qml-qt6/BookmarksViewWide.qml:32
+#: src/app/webbrowser/qml-qt6/Browser.qml:850
+#: src/app/webbrowser/qml-qt6/NewTabView.qml:129
+#: src/app/webbrowser/qml-qt6/NewTabViewWide.qml:138
+msgid "Bookmarks"
+msgstr "बुकमार्क्स"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:242
+#: src/app/webbrowser/qml-qt6/Browser.qml:242
+#: src/app/webcontainer/qml-qt5/WebViewImplOxide.qml:302
+#: src/app/webcontainer/qml-qt6/WebViewImplOxide.qml:302
+msgid "Blocked domain"
+msgstr "निर्बाध क्षेत्र"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:243
+#: src/app/webbrowser/qml-qt6/Browser.qml:243
+#: src/app/webcontainer/qml-qt5/WebViewImplOxide.qml:303
+#: src/app/webcontainer/qml-qt6/WebViewImplOxide.qml:303
+#, qt-format
+msgid "Blocked navigation request to domain %1."
+msgstr "विलयित नेविगेशन अनुरोध दomenția `%1` के लिए।"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:269
+#: src/app/webbrowser/qml-qt6/Browser.qml:269
+#: src/app/webcontainer/qml-qt5/WebViewImplOxide.qml:329
+#: src/app/webcontainer/qml-qt6/WebViewImplOxide.qml:329
+msgid "Whitelisted domain"
+msgstr "दायर्यित क्षेत्र (Dairyit Kshetri)"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:270
+#: src/app/webbrowser/qml-qt6/Browser.qml:270
+#, qt-format
+msgid ""
+"domain %1 is now whitelisted, it will be active on the next page reload."
+msgstr "दomen है अब व्हाइटलिस्टेड है, इसका उपयोग अगले पेज रिलोड पर सक्षम हो जाएगा।"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:660
+#: src/app/webbrowser/qml-qt6/Browser.qml:679
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:106
+msgid "Done"
+msgstr "Karega."
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:685
+#: src/app/webbrowser/qml-qt6/Browser.qml:704
+msgid "Reopen Tab"
+msgstr "वापस खोलें टेबल"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:811
+#: src/app/webbrowser/qml-qt6/Browser.qml:830
+msgid "New window"
+msgstr "न्यू विंडो"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:817
+#: src/app/webbrowser/qml-qt6/Browser.qml:836
+msgid "New private window"
+msgstr "नया खाली पर्दा"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:837
+#: src/app/webbrowser/qml-qt5/HistoryView.qml:31
+#: src/app/webbrowser/qml-qt5/HistoryViewWide.qml:36
+#: src/app/webbrowser/qml-qt6/Browser.qml:856
+#: src/app/webbrowser/qml-qt6/HistoryView.qml:30
+#: src/app/webbrowser/qml-qt6/HistoryViewWide.qml:35
+msgid "History"
+msgstr "Itihaas"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:857
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:45
+#: src/app/webbrowser/qml-qt6/Browser.qml:876
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:45
+msgid "Settings"
+msgstr "निर्देश"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:863
+#: src/app/webbrowser/qml-qt6/Browser.qml:882
+msgid "View source"
+msgstr "देखें स्रोत"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:876
+#: src/app/webbrowser/qml-qt6/Browser.qml:895
+msgid "Save as HTML / PDF"
+msgstr ""
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:904
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:140
+#: src/app/webbrowser/qml-qt6/Browser.qml:930
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:140
+msgid "Set Desktop mode"
+msgstr "देश्टॉप मोड सेट करें"
+
+#. TRANSLATORS: %1 refers to the current number of tabs opened
+#: src/app/webbrowser/qml-qt5/Browser.qml:1104
+#: src/app/webbrowser/qml-qt5/Browser.qml:1142
+#: src/app/webbrowser/qml-qt6/Browser.qml:1130
+#: src/app/webbrowser/qml-qt6/Browser.qml:1168
+#, qt-format
+msgid "(%1)"
+msgstr "(X1X)"
+
+#: src/app/webbrowser/qml-qt5/Browser.qml:1985
+#: src/app/webbrowser/qml-qt6/Browser.qml:2011
+msgid "the file is already in the downloads folder."
+msgstr "द डाउनलोड फ़ोल्डर में यह फ़ाइल पहले से ही है।"
+
+#: src/app/webbrowser/qml-qt5/ContentDownloadDialog.qml:83
+#: src/app/webbrowser/qml-qt6/ContentDownloadDialog.qml:83
+msgid ""
+"Choose an application to open this file or add it to the downloads folder."
+msgstr "चुनें एक ऐप को इस फ़ाइल को खोलने के लिए या डाउनलोड्स फोल्डर में इसको जोड़ने के लिए।"
+
+#: src/app/webbrowser/qml-qt5/ContentDownloadDialog.qml:89
+#: src/app/webbrowser/qml-qt6/ContentDownloadDialog.qml:89
+msgid "Choose an application"
+msgstr "चुनें एक अनुप्रयोग"
+
+#: src/app/webbrowser/qml-qt5/ExpandedHistoryView.qml:135
+#: src/app/webbrowser/qml-qt6/ExpandedHistoryView.qml:135
+#, qt-format
+msgid "%1 page"
+msgid_plural "%1 pages"
+msgstr[0] "पृष्ठ %1"
+msgstr[1] "पृष्ठ %1"
+
+#: src/app/webbrowser/qml-qt5/HistorySectionDelegate.qml:26
+#: src/app/webbrowser/qml-qt6/HistorySectionDelegate.qml:26
+msgid "Last Visited"
+msgstr "अंतिम देखा"
+
+#: src/app/webbrowser/qml-qt5/HistorySectionDelegate.qml:48
+#: src/app/webbrowser/qml-qt5/HistoryViewWide.qml:258
+#: src/app/webbrowser/qml-qt6/HistorySectionDelegate.qml:48
+#: src/app/webbrowser/qml-qt6/HistoryViewWide.qml:257
+msgid "Yesterday"
+msgstr "कल"
+
+#: src/app/webbrowser/qml-qt5/HistoryViewWide.qml:161
+#: src/app/webbrowser/qml-qt6/HistoryViewWide.qml:160
+msgid "search history"
+msgstr "अनुसंधान की इतिहास"
+
+#: src/app/webbrowser/qml-qt5/HistoryViewWide.qml:242
+#: src/app/webbrowser/qml-qt6/HistoryViewWide.qml:241
+msgid "All History"
+msgstr "इतिहास का सभी"
+
+#: src/app/webbrowser/qml-qt5/HistoryViewWide.qml:256
+#: src/app/webbrowser/qml-qt5/HistoryViewWide.qml:349
+#: src/app/webbrowser/qml-qt6/HistoryViewWide.qml:255
+#: src/app/webbrowser/qml-qt6/HistoryViewWide.qml:348
+msgid "Today"
+msgstr "आज"
+
+#. TRANSLATORS: %1 refers to the current page’s title
+#: src/app/webbrowser/qml-qt5/morph-browser.qml:109
+#: src/app/webbrowser/qml-qt6/morph-browser.qml:108
+#: src/app/webcontainer/qml-qt5/webapp-container.qml:76
+#: src/app/webcontainer/qml-qt6/webapp-container.qml:76
+#, qt-format
+msgid "%1 - Morph Web Browser"
+msgstr "%1 - Morph Web Browser"
+
+#: src/app/webbrowser/qml-qt5/NewPrivateTabView.qml:41
+#: src/app/webbrowser/qml-qt6/NewPrivateTabView.qml:41
+msgid "This is a private tab"
+msgstr "यह एक निजी टैब है"
+
+#: src/app/webbrowser/qml-qt5/NewPrivateTabView.qml:56
+#: src/app/webbrowser/qml-qt6/NewPrivateTabView.qml:56
+msgid ""
+"Pages that you view in this tab won't appear in your browser history.\n"
+"Bookmarks you create will be preserved, however."
+msgstr ""
+"पृष्ठ जो आप इस टैब में देखते हैं, ब्राउज़र इतिहास में नहीं दिखाई देंगे।\n"
+"किताबों को बनाएंगी जिनका संचय होगा, हालांकि।"
+
+#: src/app/webbrowser/qml-qt5/NewTabView.qml:142
+#: src/app/webbrowser/qml-qt6/NewTabView.qml:141
+msgid "Less"
+msgstr "निम्न"
+
+#: src/app/webbrowser/qml-qt5/NewTabView.qml:142
+#: src/app/webbrowser/qml-qt6/NewTabView.qml:141
+msgid "More"
+msgstr "अधिक"
+
+#: src/app/webbrowser/qml-qt5/NewTabView.qml:326
+#: src/app/webbrowser/qml-qt5/NewTabViewWide.qml:138
+#: src/app/webbrowser/qml-qt6/NewTabView.qml:325
+#: src/app/webbrowser/qml-qt6/NewTabViewWide.qml:137
+msgid "Top sites"
+msgstr "टॉप साइट्स"
+
+#: src/app/webbrowser/qml-qt5/NewTabView.qml:357
+#: src/app/webbrowser/qml-qt6/NewTabView.qml:356
+msgid "You haven't visited any site yet"
+msgstr "आप किसी भी साइट का दौरा नहीं कर चुके हैं"
+
+#: src/app/webbrowser/qml-qt5/SadTab.qml:47
+#: src/app/webbrowser/qml-qt6/SadTab.qml:48
+msgid "The rendering process has been closed for this tab."
+msgstr "प्रेरक प्रक्रिया इस टैब के लिए बंद कर दी गई है।"
+
+#: src/app/webbrowser/qml-qt5/SadTab.qml:60
+#: src/app/webbrowser/qml-qt6/SadTab.qml:61
+#, qt-format
+msgid "Something went wrong while displaying %1."
+msgstr "%1 प्रदर्शित करते समय कुछ गलत हो गया।।"
+
+#: src/app/webbrowser/qml-qt5/SadTab.qml:70
+#: src/app/webbrowser/qml-qt6/SadTab.qml:71
+msgid "Close tab"
+msgstr "बंद करें टेब"
+
+#: src/app/webbrowser/qml-qt5/SecurityCertificatePopover.qml:70
+#: src/app/webbrowser/qml-qt6/SecurityCertificatePopover.qml:70
+msgid "This site has insecure content"
+msgstr "इस साइट में अनसेफ कंटेंट है"
+
+#: src/app/webbrowser/qml-qt5/SecurityCertificatePopover.qml:71
+#: src/app/webbrowser/qml-qt6/SecurityCertificatePopover.qml:71
+msgid "Identity Not Verified"
+msgstr "अनिश्चितता के साथ पहचान निर्धारित नहीं हुई है"
+
+#: src/app/webbrowser/qml-qt5/SecurityCertificatePopover.qml:79
+#: src/app/webbrowser/qml-qt6/SecurityCertificatePopover.qml:79
+msgid "The identity of this website has not been verified."
+msgstr "इस वेबसाइट का पहचान पत्र स्थायित्व नहीं है।"
+
+#: src/app/webbrowser/qml-qt5/SecurityCertificatePopover.qml:109
+#: src/app/webbrowser/qml-qt6/SecurityCertificatePopover.qml:109
+#, qt-format
+msgid "You are connected to %1 via HTTPS. The certificate is valid."
+msgstr "आप HTTPS के माध्यम से %1 से जुड़े हुए हैं। प्रमाण पत्र मान्य है।।"
+
+#: src/app/webbrowser/qml-qt5/SettingsDeviceSelector.qml:42
+#: src/app/webbrowser/qml-qt6/SettingsDeviceSelector.qml:42
+msgid "Default"
+msgstr "स्थापित"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:74
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:277
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:74
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:288
+msgid "Search engine"
+msgstr "खोज इंजन"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:91
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:504
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:91
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:526
+msgid "New Tab Page"
+msgstr "नई टैबलेट पृष्ठ"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:119
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:119
+msgid "Restore previous session at startup"
+msgstr "स्टार्टअप पर पिछले सत्र को पुनर्स्थापित करें"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:120
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:120
+msgid "not available because of startup in private mode"
+msgstr "नॉन-एवेलेबिलिटी क्योंकि शुरुआत में निजी प्रारंभिक अवस्था में है"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:159
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:159
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:58
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:58
+msgid "Automatic fit to width"
+msgstr "अनुकूलित फिट टू वाइड"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:160
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:160
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:59
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:59
+msgid "Adjusts the width of the website to the window"
+msgstr "वेबसाइट के आकार को गुद्री में बदल दिया जाता है"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:179
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:179
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:78
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:78
+msgid "Default Zoom"
+msgstr "डिफ़ॉल्ट ज़ूम"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:218
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:218
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:117
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:117
+msgid "Load Images"
+msgstr "चार्ज करें इमेज"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:219
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:219
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:118
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:118
+msgid "Automatically load images on web pages"
+msgstr "स्वचालित रूप से वेब पृष्ठों पर छवियों को लोड करें"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:238
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:320
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:249
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:342
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:151
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:192
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:151
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:192
+msgid "Privacy & permissions"
+msgstr "गोपनीयता और अनुमतियाँ"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:249
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:260
+msgid "Reset browser settings"
+msgstr "ब्राउज़र सेटिंग्स को रीसेट करें"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:334
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:356
+msgid "Start in private mode"
+msgstr "निजी मोड में शुरू"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:358
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:380
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:206
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:206
+msgid "Only allow browsing to whitelisted websites"
+msgstr "केवल श्वेतसूचीबद्ध वेबसाइटों को ब्राउज़ करने की अनुमति देता है"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:398
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:589
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:420
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:611
+msgid "Camera & microphone"
+msgstr "कैमरा और माइक्रोफोन"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:407
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:429
+msgid "Clear browsing history"
+msgstr "স্পষ্ট ব্রাউজিং ইতিহাস মুছে ফেলা"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:411
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:433
+msgid "Clear browsing history?"
+msgstr "साफ़ सर्च रिकॉर्ड क्या करें?"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:419
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:441
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:247
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:247
+msgid "Clear cache"
+msgstr "साफ़ कैश करें"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:422
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:444
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:250
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:250
+msgid "Clear cache?"
+msgstr "साफ़ कैश चाहिए?"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:430
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:452
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:258
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:258
+msgid "Clear all cookies"
+msgstr "मिटाओ सर्वर स्थायी कुकीज"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:433
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:455
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:261
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:261
+msgid "Clear all Cookies?"
+msgstr "मिटाने की इच्छा वाले कुकीज़ को साफ करें?"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:516
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:538
+msgid "Custom homepage"
+msgstr "निर्देशिका"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:601
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:623
+msgid "Microphone"
+msgstr "माइक्रोफ़ोन"
+
+#: src/app/webbrowser/qml-qt5/SettingsPage.qml:622
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:644
+msgid "Camera"
+msgstr "कैमरा"
+
+#: src/app/webbrowser/qml-qt5/TabComponent.qml:285
+#: src/app/webbrowser/qml-qt6/TabComponent.qml:286
+msgid "Swipe Up To Exit Full Screen"
+msgstr "पूर्ण स्क्रीन से बाहर निकलने के लिए स्वाइप करें"
+
+#: src/app/webbrowser/qml-qt5/TabComponent.qml:286
+#: src/app/webbrowser/qml-qt6/TabComponent.qml:287
+msgid "Press ESC To Exit Full Screen"
+msgstr "प्रेस ESC टू एग्जिट फुल स्क्रीन"
+
+#: src/app/webbrowser/qml-qt5/TabPreview.qml:113
+#: src/app/webbrowser/qml-qt6/TabPreview.qml:113
+msgid "Tap to view"
+msgstr "देखने के लिए टैप करें"
+
+#: src/app/webbrowser/qml-qt5/TabsBar.qml:64
+#: src/app/webbrowser/qml-qt5/TabsList.qml:100
+#: src/app/webbrowser/qml-qt6/TabsBar.qml:63
+#: src/app/webbrowser/qml-qt6/TabsList.qml:100
+msgid "New tab"
+msgstr "नई टैब"
+
+#: src/app/webbrowser/qml-qt5/TabsBar.qml:99
+#: src/app/webbrowser/qml-qt6/TabsBar.qml:98
+msgid "Move to New Window"
+msgstr "नया खंड में जाना"
+
+#: src/app/webbrowser/qml-qt5/TabsBar.qml:116
+#: src/app/webbrowser/qml-qt6/TabsBar.qml:115
+msgid "Close Tab"
+msgstr "बंद करें"
+
+#: src/app/webbrowser/qml-qt5/UrlPreviewDelegate.qml:138
+#: src/app/webbrowser/qml-qt6/UrlPreviewDelegate.qml:137
+msgid "Remove"
+msgstr "निकाल लें"
+
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:238
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:32
+msgid "Plugins"
+msgstr ""
+
+#: src/app/webbrowser/qml-qt6/SettingsPage.qml:239
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:79
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:453
+msgid "Widevine"
+msgstr ""
+
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:81
+msgid "DRM content"
+msgstr "DRM content"
+
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:82
+msgid "Widevine package is not available for this architecture"
+msgstr "इस आर्किटेक्चर के लिए Widevine पैकेज उपलब्ध नहीं है"
+
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:142
+msgid "Need to reload the app for changes to take effect."
+msgstr "बदलाव लागू करने के लिए ऐप को रीलोड करना होगा।"
+
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:145
+msgid "Close app now"
+msgstr "अब ऐप बंद करें"
+
+#. TRANSLATORS: Later is in response to "Close the app now"
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:152
+msgid "Later"
+msgstr ""
+
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:166
+msgid "Uninstall Widevine"
+msgstr ""
+
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:167
+msgid "Are you sure you want to uninstall the plugin?"
+msgstr ""
+
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:170
+msgid "Uninstall"
+msgstr ""
+
+#: src/app/webbrowser/qml-qt6/SettingsPluginsPage.qml:193
+msgid "Uninstalling failed."
+msgstr "अनइंस्टॉल करना विफल रहा।"
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:35
+msgid "Widevine install wizard"
+msgstr "Widevine इंस्टाल विज़ार्ड"
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:49
+msgid "Continue"
+msgstr ""
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:76
+msgid "Agree"
+msgstr ""
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:156
+msgid "Install Widevine"
+msgstr "Widevine इंस्टॉल करें"
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:163
+msgid ""
+"Widevine is a plugin that lets you play DRM-protected content, such as music "
+"and movies from streaming services."
+msgstr ""
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:170
+msgid ""
+"Widevine is not licensed for use with Morph Browser. The plugin will be "
+"extracted from a proprietary package. Proceed only if you accept this risk."
+msgstr ""
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:176
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:201
+msgid "Warning!"
+msgstr ""
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:184
+msgid ""
+"Installing Widevine requires downloading about 150 MB of data. A stable "
+"Internet connection is required and the download may take some time."
+msgstr ""
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:193
+#, qt-format
+msgid "The file containing the Widevine plugin will be downloaded from %1."
+msgstr ""
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:212
+msgid ""
+"Download on any data connection (including mobile). Data charges may apply."
+msgstr ""
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:244
+msgid "License agreement"
+msgstr ""
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:251
+msgid ""
+"The download is complete. Please read the following license agreement "
+"carefully before installing Widevine."
+msgstr ""
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:258
+msgid "Widevine license"
+msgstr ""
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:286
+#, fuzzy
+#| msgid "Download"
+msgid "Downloading"
+msgstr "डाउनलोड करें"
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:310
+msgid "Installing"
+msgstr ""
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:338
+msgid "Installation completed."
+msgstr ""
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:345
+msgid "Morph has to be restarted for the changes to take effect."
+msgstr ""
+
+#: src/app/webbrowser/qml-qt6/widevine/WidevineInstallerWizard.qml:442
+msgid "Next"
+msgstr ""
+
+#: src/app/webcontainer/qml-qt5/AccountChooserDialog.qml:62
+#: src/app/webcontainer/qml-qt6/AccountChooserDialog.qml:62
+msgid ""
+"No accounts have been linked to this webapp; press the item below to add an "
+"account."
+msgstr ""
+"कोई खाता इस वेबएप्प के साथ जोड़ा नहीं गया है; नीचे दिए गएアイटम पर दबाएं और एक खाता "
+"जोड़ें।"
+
+#: src/app/webcontainer/qml-qt5/AccountChooserDialog.qml:78
+#: src/app/webcontainer/qml-qt6/AccountChooserDialog.qml:78
+msgid "Add account"
+msgstr "अकाउंट जोड़ें"
+
+#: src/app/webcontainer/qml-qt5/AccountChooserDialog.qml:87
+#: src/app/webcontainer/qml-qt6/AccountChooserDialog.qml:87
+msgid "Don't use an account"
+msgstr "नहीं खाता उपयोग कर"
+
+#: src/app/webcontainer/qml-qt5/AccountErrorScreen.qml:39
+#: src/app/webcontainer/qml-qt6/AccountErrorScreen.qml:39
+msgid "Account error"
+msgstr "खाता विवाद"
+
+#: src/app/webcontainer/qml-qt5/AccountsLogic.qml:63
+#: src/app/webcontainer/qml-qt6/AccountsLogic.qml:63
+msgid ""
+"Account window could not be opened. You can only create one account at a "
+"time; please try again after closing all other account windows."
+msgstr ""
+"कस्टमर विंडो खोलने में असमर्थ है। एक बार केवल एक खाता बनाया जा सकता है; कृपया सभी अन्य "
+"खाता विंदुओं को बंद करके फिर से प्रयास करें।"
+
+#: src/app/webcontainer/qml-qt5/AccountsLogic.qml:214
+#: src/app/webcontainer/qml-qt6/AccountsLogic.qml:214
+msgid "Authentication failed"
+msgstr "पुनर्वार्द्धन नहीं हो सका"
+
+#. TRANSLATORS: %1 refers to the application name, %2 refers to the account provider
+#: src/app/webcontainer/qml-qt5/AccountsSplashScreen.qml:45
+#: src/app/webcontainer/qml-qt6/AccountsSplashScreen.qml:45
+#, qt-format
+msgid "<b>%1</b> needs to access your %2 online account."
+msgstr "<b>%1</b> को आपके %2 ऑनलाइन खाते तक पहुंच की आवश्यकता है।"
+
+#. TRANSLATORS: %1 refers to the application name, %2 refers to the account provider
+#: src/app/webcontainer/qml-qt5/AccountsSplashScreen.qml:55
+#: src/app/webcontainer/qml-qt6/AccountsSplashScreen.qml:55
+#, qt-format
+msgid "<b>%1</b> would like to access your %2 online account."
+msgstr "<b>%1>/b> आपके %2 ऑनलाइन खाते तक पहुंचना चाहेंगे"
+
+#: src/app/webcontainer/qml-qt5/AccountsSplashScreen.qml:64
+#: src/app/webcontainer/qml-qt6/AccountsSplashScreen.qml:64
+msgid ""
+"Choose an account now, or skip this step and choose an online account later."
+msgstr "चुनें एक खाता अब या इस कदम को चुनने से पहले बंद करें और बाद में ऑनलाइन खाता चुनें।"
+
+#: src/app/webcontainer/qml-qt5/AccountsSplashScreen.qml:77
+#: src/app/webcontainer/qml-qt6/AccountsSplashScreen.qml:77
+msgid "Close the app"
+msgstr "ऐप बंद करें"
+
+#: src/app/webcontainer/qml-qt5/AccountsSplashScreen.qml:77
+#: src/app/webcontainer/qml-qt6/AccountsSplashScreen.qml:77
+msgid "Skip"
+msgstr "नीचे देखें"
+
+#: src/app/webcontainer/qml-qt5/AccountsSplashScreen.qml:84
+#: src/app/webcontainer/qml-qt6/AccountsSplashScreen.qml:84
+msgid "Choose account"
+msgstr "वैकल्पिक खाता चुनें"
+
+#: src/app/webcontainer/qml-qt5/SadPage.qml:45
+#: src/app/webcontainer/qml-qt6/SadPage.qml:46
+msgid "Oops, something went wrong."
+msgstr "खेद है, कुछ गलत हुआ।"
+
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:38
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:38
+msgid "WebappContainer Settings"
+msgstr "वेब ऐप कंटेनर सेटिंग्स"
+
+#: src/app/webcontainer/qml-qt5/WebappSettingsPage.qml:163
+#: src/app/webcontainer/qml-qt6/WebappSettingsPage.qml:163
+msgid "Reset webapp settings"
+msgstr "निर्माण वेबएप्स सेटिंग्स को रीसेट करें"
+
+#: src/app/webcontainer/qml-qt5/WebViewImplOxide.qml:330
+#: src/app/webcontainer/qml-qt6/WebViewImplOxide.qml:330
+#, qt-format
+msgid "domain %1 is now whitelisted, please reload the page."
+msgstr "दोमेन %1 अब स्वीकृत है, कृपया पृष्ठ को फिर से लोड करें।"
+
+#~ msgid ""
+#~ "Ubuntu suggests you check your network settings and try refreshing the "
+#~ "page."
+#~ msgstr "उबुन्टु आपको अपने नेटवर्क सेटिंग जाँचने और पृष्ठ ताज़ा करने का सुझाव देता है"
+
+#~ msgid "Please choose a file"
+#~ msgstr "कृपया एक फ़ाइल चुनें"

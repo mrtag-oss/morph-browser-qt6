@@ -1,0 +1,8 @@
+module Morph.Content
+plugin morph-content-plugin
+
+ContentTransferHint 1.0 ContentTransferHint.qml
+ContentTransferHint 2.0 ContentTransferHint.qml
+
+ContentPeerPicker 1.0 ContentPeerPicker.qml
+ContentPeerPicker 2.0 ContentPeerPicker.qml

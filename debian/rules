@@ -1,0 +1,28 @@
+#!/usr/bin/make -f
+# -*- makefile -*-
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+
+BUILDHOME=/tmp/home
+
+%:
+	dh $@
+
+override_dh_auto_configure:
+	dh_auto_configure -- -DWERROR=OFF
+
+override_dh_auto_build:
+	dh_auto_build
+
+override_dh_auto_install:
+	dh_auto_install
+
+override_dh_auto_clean:
+	dh_auto_clean
+
+execute_after_dh_clean:
+	rm -rf $(BUILDHOME)
+
+override_dh_auto_test:
+	mkdir -p $(BUILDHOME)
+	HOME=$(BUILDHOME) dh_auto_test -- ARGS+=-VV

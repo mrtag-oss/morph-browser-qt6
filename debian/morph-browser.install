@@ -1,0 +1,13 @@
+usr/bin/morph-browser
+usr/bin/morph-tab-host
+usr/lib/*/qt6/qml/Morph/Content/
+usr/lib/*/qt6/qml/Morph/Ui/
+usr/share/applications/morph-browser.desktop
+usr/share/locale/*/LC_MESSAGES/morph-browser.mo
+usr/share/morph-browser/*.js
+usr/share/morph-browser/*.qml
+usr/share/morph-browser/*.svg
+usr/share/morph-browser/actions/*.qml
+usr/share/morph-browser/assets/
+usr/share/morph-browser/qmldir
+usr/share/morph-browser/webbrowser/

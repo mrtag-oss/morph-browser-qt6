@@ -1,0 +1,4 @@
+usr/bin/webapp-container
+usr/bin/webapp-container-hook
+usr/share/click/hooks/webapp-container.hook
+usr/share/morph-browser/webcontainer/

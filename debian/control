@@ -1,0 +1,128 @@
+Source: morph-browser
+Standards-Version: 4.7.4
+Maintainer: UBports Developers <developers@ubports.com>
+Uploaders: Mike Gabriel <sunweaver@debian.org>,
+           Marius Gripsgard <marius@debian.org>,
+Section: x11
+Build-Depends: debhelper-compat (= 13),
+               cmake,
+               libpsl-dev,
+               lsb-release,
+               pkgconf,
+               qml6-module-qt-labs-folderlistmodel <!nocheck>,
+               qml6-module-qt-labs-settings <!nocheck>,
+               qml6-module-qtquick <!nocheck>,
+               qml6-module-qtquick-controls <!nocheck>,
+               qml6-module-qtquick-effects <!nocheck>,
+               qml6-module-qtquick-layouts <!nocheck>,
+               qml6-module-qttest <!nocheck>,
+               qml6-module-qtwebengine <!nocheck>,
+               qt6-5compat-dev,
+               qt6-base-dev,
+               qt6-declarative-dev,
+               qt6-documentation-tools | qdoc-qt6,
+               qt6-svg-dev,
+               qt6-tools-dev,
+               qt6-webengine-dev,
+               xauth <!nocheck>,
+               xvfb <!nocheck>,
+Vcs-Browser: https://gitlab.com/ubports/development/core/morph-browser
+Vcs-Git: https://gitlab.com/ubports/development/core/morph-browser.git
+Homepage: https://gitlab.com/ubports/development/core/morph-browser
+
+Package: morph-browser
+Architecture: any
+Multi-Arch: foreign
+Depends: binutils,
+         fonts-liberation,
+         qml6-module-morph-web (= ${binary:Version}),
+         qml6-module-qt-labs-folderlistmodel,
+         qml6-module-qt-labs-settings,
+         qml6-module-qtcore,
+         qml6-module-qtqml-workerscript,
+         qml6-module-qtquick,
+         qml6-module-qtquick-controls,
+         qml6-module-qtquick-effects,
+         qml6-module-qtquick-layouts,
+         qml6-module-qtquick-templates,
+         squashfs-tools,
+         ${misc:Depends},
+         ${shlibs:Depends},
+Replaces: morph-browser-qt6 (<< 1.99.7~),
+Breaks: morph-browser-qt6 (<< 1.99.7~),
+Provides: webbrowser-app, www-browser,
+Description: Pure Qt 6 Web Browser
+ Lightweight web browser built on Qt 6, Qt Quick (Fusion) and Qt WebEngine
+ without Lomiri/Suru dependencies.
+
+Package: morph-browser-qt6
+Architecture: all
+Section: oldlibs
+Depends: morph-browser (= ${binary:Version}),
+         ${misc:Depends},
+Description: Pure Qt 6 Web Browser (transitional package)
+ This is a transitional package to migrate to morph-browser. It can be
+ safely removed.
+
+Package: morph-webapp-container
+Architecture: any
+Multi-Arch: foreign
+Depends: fonts-liberation,
+         libqt6sql6-sqlite,
+         libqt6webengine6-data,
+         libqt6webenginecore6,
+         morph-browser (= ${binary:Version}),
+         qml6-module-morph-web (= ${binary:Version}),
+         qml6-module-qtquick,
+         qml6-module-qtquick-controls,
+         qml6-module-qtquick-effects,
+         ${misc:Depends},
+         ${shlibs:Depends},
+Replaces: morph-webapp-container-qt6 (<< 1.99.7~),
+Breaks: morph-webapp-container-qt6 (<< 1.99.7~),
+Description: Morph web applications container
+ Lightweight webapp container built on Qt 6, Qt Quick and Qt WebEngine.
+
+Package: morph-webapp-container-qt6
+Architecture: all
+Section: oldlibs
+Depends: morph-webapp-container (= ${binary:Version}),
+         ${misc:Depends},
+Description: Morph web applications container (transitional package)
+ This is a transitional package to migrate to morph-webapp-container.
+ It can be safely removed.
+
+Package: qml6-module-morph-web
+Architecture: any
+Multi-Arch: same
+Depends: qml6-module-qtquick,
+         qml6-module-qtquick-controls,
+         qml6-module-qtquick-effects,
+         qml6-module-qtwebengine,
+         qml6-module-qtwebengine-controlsdelegates,
+         ${misc:Depends},
+         ${shlibs:Depends},
+Replaces: qml-module-morph-web (<< 1.99.7~),
+Breaks: qml-module-morph-web (<< 1.99.7~),
+Description: Morph web QML module
+ A standalone QML module that contains the WebView component,
+ in the Morph.Web namespace.
+
+Package: qml-module-morph-web
+Architecture: all
+Section: oldlibs
+Depends: qml6-module-morph-web (= ${binary:Version}),
+         ${misc:Depends},
+Description: Morph web QML module (transitional package)
+ This is a transitional package to migrate to qml6-module-morph-web.
+ It can be safely removed.
+
+Package: qml-module-morph-web-doc
+Architecture: all
+Multi-Arch: foreign
+Section: doc
+Depends: ${misc:Depends},
+Description: Morph web QML module (HTML documentation)
+ A standalone QML module that contains the WebView component,
+ in the Morph.Web namespace. This package contains the public
+ HTML documentation.
